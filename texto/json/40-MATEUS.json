@@ -1,0 +1,6428 @@
+[
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 1,
+  "texto": "O livro da genealogia de Jesus Cristo, o filho de Davi, o filho de Abraão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 2,
+  "texto": "Abraão foi pai de Isaque. Isaque foi pai de Jacó. Jacó foi pai de Judá e dos seus irmãos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 3,
+  "texto": "Judá foi pai de Perez e de Zera, com Tamar. Perez foi pai de Esrom. Esrom foi pai de Rão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 4,
+  "texto": "Rão foi pai de Aminadabe. Aminadabe foi pai de Naassom. Naassom foi pai de Salmom."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 5,
+  "texto": "Salmom foi pai de Boaz, com Raabe. Boaz foi pai de Obede, com Rute. Obede foi pai de Jessé."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 6,
+  "texto": "Jessé foi pai do rei Davi. Davi, o rei, foi pai de Salomão, com aquela que tinha sido mulher de Urias."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 7,
+  "texto": "Salomão foi pai de Roboão. Roboão foi pai de Abias. Abias foi pai de Asa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 8,
+  "texto": "Asa foi pai de Josafá. Josafá foi pai de Jorão. Jorão foi pai de Uzias."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 9,
+  "texto": "Uzias foi pai de Jotão. Jotão foi pai de Acaz. Acaz foi pai de Ezequias."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 10,
+  "texto": "Ezequias foi pai de Manassés. Manassés foi pai de Amom. Amom foi pai de Josias."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 11,
+  "texto": "Josias foi pai de Jeconias e dos seus irmãos, no tempo do exílio na Babilônia."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 12,
+  "texto": "Depois do exílio na Babilônia, Jeconias foi pai de Salatiel. Salatiel foi pai de Zorobabel."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 13,
+  "texto": "Zorobabel foi pai de Abiúde. Abiúde foi pai de Eliaquim. Eliaquim foi pai de Azor."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 14,
+  "texto": "Azor foi pai de Zadoque. Zadoque foi pai de Aquim. Aquim foi pai de Eliúde."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 15,
+  "texto": "Eliúde foi pai de Eleazar. Eleazar foi pai de Matã. Matã foi pai de Jacó."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 16,
+  "texto": "Jacó foi pai de José, o marido de Maria, da qual nasceu Jesus, que é chamado Cristo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 17,
+  "texto": "Assim, todas as gerações, de Abraão até Davi, são catorze gerações; de Davi até o exílio na Babilônia, catorze gerações; e da deportação para a Babilônia até o Cristo, catorze gerações."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 18,
+  "texto": "Agora, o nascimento de Jesus Cristo foi assim: Depois que Maria, mãe Dele, ficou noiva de José, antes de viverem juntos, ela foi achada grávida pelo Espírito Santo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 19,
+  "texto": "José, marido dela, sendo um homem justo e não querendo expô-la publicamente, pensou em deixá-la em segredo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 20,
+  "texto": "Mas, enquanto pensava nessas coisas, eis que um anjo do Senhor lhe apareceu em sonho, dizendo: “José, filho de Davi, não tenha medo de receber Maria como sua mulher, pois o que foi concebido nela é do Espírito Santo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 21,
+  "texto": "Ela dará à luz um filho. Você porá nele o nome de Jesus, pois é Ele que salvará o Seu povo dos pecados deles.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 22,
+  "texto": "Tudo isso aconteceu para que se cumprisse o que foi dito pelo Senhor por meio do profeta, que diz:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 23,
+  "texto": "“Eis que a virgem estará grávida e dará à luz um filho. Eles chamarão o Seu nome de Emanuel”, que, traduzido, é “Deus conosco”."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 24,
+  "texto": "José acordou do seu sono, fez como o anjo do Senhor lhe tinha ordenado e recebeu a sua mulher;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 1,
+  "vers": 25,
+  "texto": "e não a conheceu sexualmente até que ela deu à luz o seu filho primogênito. Ele pôs nele o nome de Jesus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 1,
+  "texto": "Agora, quando Jesus nasceu em Belém da Judeia, nos dias do rei Herodes, eis que sábios do oriente chegaram a Jerusalém, dizendo:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 2,
+  "texto": "“Onde está Aquele que nasceu Rei dos judeus? Pois vimos a Sua estrela no oriente e viemos adorá-Lo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 3,
+  "texto": "Quando o rei Herodes ouviu isso, ficou perturbado, e toda Jerusalém com ele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 4,
+  "texto": "Reunindo todos os chefes dos sacerdotes e escribas do povo, perguntou a eles onde o Cristo havia de nascer."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 5,
+  "texto": "Disseram a ele: “Em Belém da Judeia, pois assim está escrito por meio do profeta:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 6,
+  "texto": "‘Você, Belém, terra de Judá, de modo nenhum é a menor entre os príncipes de Judá; pois de você sairá um governante que será pastor do meu povo, Israel.’”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 7,
+  "texto": "Então Herodes chamou os sábios em segredo e soube deles exatamente em que tempo a estrela tinha aparecido."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 8,
+  "texto": "Enviou-os a Belém e disse: “Vão e procurem com cuidado o menino. Quando O acharem, tragam-me a notícia, para que eu também vá adorá-Lo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 9,
+  "texto": "Eles, tendo ouvido o rei, seguiram o seu caminho; e eis que a estrela que tinham visto no oriente foi adiante deles, até que chegou e parou sobre o lugar onde estava o menino."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 10,
+  "texto": "Quando viram a estrela, se alegraram com uma alegria muito grande."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 11,
+  "texto": "Entraram na casa e viram o menino com Maria, mãe Dele, e se prostraram e O adoraram. Abrindo os seus tesouros, ofereceram a Ele presentes: ouro, incenso e mirra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 12,
+  "texto": "Avisados em sonho para não voltarem a Herodes, voltaram para a sua terra por outro caminho."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 13,
+  "texto": "Agora, quando eles tinham partido, eis que um anjo do Senhor apareceu a José em sonho, dizendo: “Levante-se, pegue o menino e a mãe Dele e fuja para o Egito, e fique lá até que eu diga a você, pois Herodes vai procurar o menino para destruí-Lo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 14,
+  "texto": "Ele se levantou, pegou o menino e a mãe Dele de noite e partiu para o Egito,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 15,
+  "texto": "e ficou lá até a morte de Herodes, para que se cumprisse o que foi dito pelo Senhor por meio do profeta, que diz: “Do Egito chamei o meu Filho.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 16,
+  "texto": "Então Herodes, quando viu que tinha sido feito de bobo pelos sábios, ficou muito irado, e mandou matar todos os meninos que estavam em Belém e em todos os arredores, de dois anos para baixo, conforme o tempo exato que tinha sabido dos sábios."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 17,
+  "texto": "Então se cumpriu o que foi dito pelo profeta Jeremias, que diz:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 18,
+  "texto": "“Uma voz foi ouvida em Ramá, lamento, choro e grande luto, Raquel chorando pelos seus filhos; ela não quis ser consolada, porque eles não existem mais.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 19,
+  "texto": "Mas, quando Herodes morreu, eis que um anjo do Senhor apareceu em sonho a José no Egito, dizendo:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 20,
+  "texto": "“Levante-se, pegue o menino e a mãe Dele, e vá para a terra de Israel, pois os que procuravam a vida do menino estão mortos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 21,
+  "texto": "Ele se levantou, pegou o menino e a mãe Dele, e chegou à terra de Israel."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 22,
+  "texto": "Mas, quando ouviu que Arquelau estava reinando sobre a Judeia no lugar de seu pai, Herodes, teve medo de ir para lá. Avisado em sonho, retirou-se para a região da Galileia,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 2,
+  "vers": 23,
+  "texto": "e chegou e morou numa cidade chamada Nazaré; para que se cumprisse o que foi dito por meio dos profetas, que Ele será chamado nazareno."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 1,
+  "texto": "Naqueles dias, João Batista veio, pregando no deserto da Judeia, dizendo:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 2,
+  "texto": "“Arrependam-se, pois o Reino dos Céus está próximo!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 3,
+  "texto": "Pois este é aquele de quem falou o profeta Isaías, dizendo: “A voz de quem clama no deserto: preparem o caminho do Senhor! Façam retas as Suas veredas!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 4,
+  "texto": "Agora, o próprio João vestia roupa feita de pelos de camelo, com um cinto de couro em volta da cintura. A sua comida eram gafanhotos e mel silvestre."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 5,
+  "texto": "Então o povo de Jerusalém, de toda a Judeia e de toda a região em volta do Jordão saía para ele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 6,
+  "texto": "Eram batizados por ele no Jordão, confessando os seus pecados."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 7,
+  "texto": "Mas, quando viu muitos dos fariseus e dos saduceus vindo para o seu batismo, disse a eles: “Raça de víboras, quem avisou vocês para fugirem da ira que vem?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 8,
+  "texto": "Portanto, produzam fruto digno de arrependimento!"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 9,
+  "texto": "Não pensem entre vocês: ‘Temos Abraão por pai’, pois eu digo a vocês que Deus é capaz de levantar filhos a Abraão destas pedras."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 10,
+  "texto": "Já agora o machado está posto na raiz das árvores. Portanto, toda árvore que não produz bom fruto é cortada e lançada no fogo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 11,
+  "texto": "“De fato, eu batizo vocês em água para arrependimento, mas Aquele que vem depois de mim é mais poderoso do que eu, e eu não sou digno de carregar as Suas sandálias. Ele batizará vocês no Espírito Santo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 12,
+  "texto": "A Sua pá de joeirar está na Sua mão, e Ele limpará completamente a Sua eira. Ele juntará o Seu trigo no celeiro, mas a palha Ele queimará com fogo que não se apaga.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 13,
+  "texto": "Então Jesus veio da Galileia ao Jordão, até João, para ser batizado por ele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 14,
+  "texto": "Mas João queria impedi-Lo, dizendo: “Eu preciso ser batizado por Ti, e Tu vens a mim?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 15,
+  "texto": "Mas Jesus, respondendo, disse a ele: “Permita agora, pois esta é a maneira certa de nós cumprirmos toda a justiça.” Então ele O deixou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 16,
+  "texto": "Jesus, quando foi batizado, subiu logo da água; e eis que os céus se abriram para Ele. Viu o Espírito de Deus descendo como uma pomba e vindo sobre Ele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 3,
+  "vers": 17,
+  "texto": "Eis que uma voz dos céus disse: “Este é o meu Filho amado, em quem eu tenho grande prazer.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 1,
+  "texto": "Então Jesus foi levado pelo Espírito ao deserto para ser tentado pelo diabo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 2,
+  "texto": "Depois de jejuar quarenta dias e quarenta noites, Ele teve fome."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 3,
+  "texto": "O tentador chegou e disse a Ele: “Se Tu és o Filho de Deus, manda que estas pedras se tornem pão.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 4,
+  "texto": "Mas Ele respondeu: “Está escrito: ‘O homem não viverá só de pão, mas de toda palavra que sai da boca de Deus.’”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 5,
+  "texto": "Então o diabo O levou à cidade santa. Colocou-O no pináculo do templo,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 6,
+  "texto": "e disse a Ele: “Se Tu és o Filho de Deus, joga-Te daqui para baixo, pois está escrito: ‘Ele dará ordens aos Seus anjos a Teu respeito’, e: ‘Nas mãos deles Te levarão, para que Tu não machuques o Teu pé numa pedra.’”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 7,
+  "texto": "Jesus disse a ele: “De novo está escrito: ‘Você não porá à prova o Senhor, seu Deus.’”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 8,
+  "texto": "De novo, o diabo O levou a um monte muito alto, e Lhe mostrou todos os reinos do mundo e a glória deles."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 9,
+  "texto": "Disse a Ele: “Eu Te darei todas estas coisas, se Tu Te prostrares e me adorares.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 10,
+  "texto": "Então Jesus disse a ele: “Vá para trás de mim, Satanás! Pois está escrito: ‘Você adorará o Senhor, seu Deus, e você servirá somente a Ele.’”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 11,
+  "texto": "Então o diabo O deixou, e eis que anjos chegaram e O serviram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 12,
+  "texto": "Agora, quando Jesus ouviu que João tinha sido entregue, retirou-se para a Galileia."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 13,
+  "texto": "Deixando Nazaré, chegou e morou em Cafarnaum, que fica junto ao mar, na região de Zebulom e Naftali,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 14,
+  "texto": "para que se cumprisse o que foi dito por meio do profeta Isaías, que diz:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 15,
+  "texto": "“A terra de Zebulom e a terra de Naftali, em direção ao mar, além do Jordão, Galileia dos gentios,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 16,
+  "texto": "o povo que estava sentado nas trevas viu uma grande luz; para os que estavam sentados na região e sombra da morte, para eles a luz raiou.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 17,
+  "texto": "Desde então, Jesus começou a pregar e a dizer: “Arrependam-se! Pois o Reino dos Céus está próximo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 18,
+  "texto": "Andando junto ao mar da Galileia, Ele viu dois irmãos: Simão, que é chamado Pedro, e André, seu irmão, lançando uma rede no mar, pois eram pescadores."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 19,
+  "texto": "Disse a eles: “Venham atrás de mim, e eu farei de vocês pescadores de homens.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 20,
+  "texto": "Logo eles deixaram as suas redes e O seguiram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 21,
+  "texto": "Seguindo adiante dali, viu outros dois irmãos, Tiago, filho de Zebedeu, e João, seu irmão, no barco com Zebedeu, pai deles, consertando as suas redes. Ele os chamou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 22,
+  "texto": "Logo eles deixaram o barco e o pai, e O seguiram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 23,
+  "texto": "Jesus andava por toda a Galileia, ensinando nas sinagogas deles, pregando a Boa Notícia do Reino e curando toda doença e toda enfermidade entre o povo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 24,
+  "texto": "A notícia sobre Ele se espalhou por toda a Síria. Trouxeram a Ele todos os doentes, afligidos por várias doenças e tormentos, possuídos por demônios, epiléticos e paralíticos; e Ele os curou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 4,
+  "vers": 25,
+  "texto": "Grandes multidões da Galileia, da Decápolis, de Jerusalém, da Judeia e de além do Jordão O seguiram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 1,
+  "texto": "Vendo as multidões, Ele subiu ao monte. Quando Se sentou, os Seus discípulos chegaram a Ele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 2,
+  "texto": "Ele abriu a boca e ensinou a eles, dizendo:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 3,
+  "texto": "“Felizes os pobres em espírito, pois deles é o Reino dos Céus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 4,
+  "texto": "Felizes os que lamentam, pois serão consolados."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 5,
+  "texto": "Felizes os mansos, pois herdarão a terra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 6,
+  "texto": "Felizes os que têm fome e sede de justiça, pois serão saciados."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 7,
+  "texto": "Felizes os misericordiosos, pois obterão misericórdia."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 8,
+  "texto": "Felizes os puros de coração, pois verão a Deus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 9,
+  "texto": "Felizes os que promovem a paz, pois serão chamados filhos de Deus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 10,
+  "texto": "Felizes os que foram perseguidos por causa da justiça, pois deles é o Reino dos Céus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 11,
+  "texto": "“Felizes vocês quando as pessoas insultarem vocês, perseguirem vocês e falarem todo tipo de mal contra vocês, falsamente, por minha causa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 12,
+  "texto": "Alegrem-se e fiquem muito contentes, pois grande é a recompensa de vocês no céu. Pois foi assim que perseguiram os profetas que viveram antes de vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 13,
+  "texto": "“Vocês são o sal da terra, mas, se o sal perdeu o sabor, com que será salgado? Então não serve para nada, a não ser para ser jogado fora e pisado pelos pés dos homens."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 14,
+  "texto": "“Vocês são a luz do mundo. Uma cidade situada sobre um monte não pode ficar escondida."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 15,
+  "texto": "Nem se acende uma lâmpada e se coloca debaixo de um cesto de medir, mas num candeeiro; e ela brilha para todos os que estão na casa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 16,
+  "texto": "Assim também brilhe a luz de vocês diante dos homens, para que vejam as boas obras de vocês e glorifiquem o Pai de vocês que está no céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 17,
+  "texto": "“Não pensem que eu vim destruir a Lei ou os profetas. Eu não vim destruir, mas cumprir."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 18,
+  "texto": "Pois, com toda a certeza, eu digo a vocês: até que o céu e a terra passem, nem a menor letra nem um pequeno traço de pena passará da Lei, de modo nenhum, até que tudo se realize."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 19,
+  "texto": "Portanto, quem quebrar um destes menores mandamentos e ensinar outros a fazer o mesmo será chamado o menor no Reino dos Céus; mas quem os cumprir e ensinar será chamado grande no Reino dos Céus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 20,
+  "texto": "Pois eu digo a vocês que, a não ser que a justiça de vocês ultrapasse a dos escribas e fariseus, de modo nenhum vocês entrarão no Reino dos Céus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 21,
+  "texto": "“Vocês ouviram que foi dito aos antigos: ‘Você não cometerá homicídio’; e ‘Quem cometer homicídio estará sujeito ao julgamento.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 22,
+  "texto": "Mas eu digo a vocês que todo aquele que se irar com o seu irmão sem motivo estará sujeito ao julgamento. Quem disser ao seu irmão: ‘Raca!’ estará sujeito ao Conselho. Quem disser: ‘Seu tolo!’ estará sujeito ao fogo da Geena."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 23,
+  "texto": "“Se, portanto, você está oferecendo a sua oferta no altar, e ali se lembra de que o seu irmão tem alguma coisa contra você,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 24,
+  "texto": "deixe a sua oferta ali diante do altar, e vá embora. Primeiro reconcilie-se com o seu irmão, e depois venha e apresente a sua oferta."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 25,
+  "texto": "Entre em acordo depressa com o seu adversário enquanto você está com ele no caminho; para que, talvez, o acusador não entregue você ao juiz, e o juiz ao oficial, e você seja lançado na prisão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 26,
+  "texto": "Com toda a certeza eu digo a você: de modo nenhum você sairá dali até que tenha pago o último centavo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 27,
+  "texto": "“Vocês ouviram que foi dito: ‘Você não cometerá adultério’;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 28,
+  "texto": "mas eu digo a vocês que todo aquele que olha para uma mulher para desejá-la já cometeu adultério com ela no seu coração."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 29,
+  "texto": "Se o seu olho direito fizer você tropeçar, arranque-o e jogue-o longe de você. Pois é mais proveitoso para você que um dos seus membros se perca do que o seu corpo inteiro ser lançado na Geena."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 30,
+  "texto": "Se a sua mão direita fizer você tropeçar, corte-a e jogue-a longe de você. Pois é mais proveitoso para você que um dos seus membros se perca, do que o seu corpo inteiro ser lançado na Geena."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 31,
+  "texto": "“Também foi dito: ‘Quem despedir a sua mulher, dê a ela uma carta de divórcio’,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 32,
+  "texto": "mas eu digo a vocês que quem despede a sua mulher, a não ser por causa de imoralidade sexual, faz dela uma adúltera; e quem se casa com ela, depois de ser despedida, comete adultério."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 33,
+  "texto": "“De novo vocês ouviram que foi dito aos antigos: ‘Você não fará votos falsos, mas cumprirá ao Senhor os seus votos’,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 34,
+  "texto": "mas eu digo a vocês: não jurem de modo nenhum: nem pelo céu, pois é o trono de Deus;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 35,
+  "texto": "nem pela terra, pois é o estrado dos Seus pés; nem por Jerusalém, pois é a cidade do grande Rei."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 36,
+  "texto": "Nem jure pela sua cabeça, pois você não pode fazer branco ou preto um só fio de cabelo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 37,
+  "texto": "Mas que o seu ‘Sim’ seja ‘Sim’ e o seu ‘Não’ seja ‘Não’. Tudo o que passa disso vem do maligno."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 38,
+  "texto": "“Vocês ouviram que foi dito: ‘Olho por olho, e dente por dente.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 39,
+  "texto": "Mas eu digo a vocês: não resistam ao mau; mas, a quem bater em você na face direita, ofereça também a outra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 40,
+  "texto": "Se alguém processar você para tirar a sua túnica, deixe que ele fique também com o seu manto."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 41,
+  "texto": "Quem obrigar você a ir uma milha, vá com ele duas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 42,
+  "texto": "Dê a quem pede a você, e não rejeite quem quer pedir emprestado de você."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 43,
+  "texto": "“Vocês ouviram que foi dito: ‘Você amará o seu próximo e odiará o seu inimigo.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 44,
+  "texto": "Mas eu digo a vocês: amem os seus inimigos, abençoem os que amaldiçoam vocês, façam o bem aos que odeiam vocês, e orem pelos que maltratam e perseguem vocês,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 45,
+  "texto": "para que vocês sejam filhos do Pai de vocês que está no céu. Pois Ele faz nascer o Seu sol sobre os maus e os bons, e envia chuva sobre os justos e os injustos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 46,
+  "texto": "Pois, se vocês amam os que amam vocês, que recompensa vocês têm? Os cobradores de impostos não fazem o mesmo?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 47,
+  "texto": "Se vocês cumprimentam só os seus amigos, o que fazem a mais do que os outros? Os cobradores de impostos não fazem o mesmo?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 5,
+  "vers": 48,
+  "texto": "Portanto, vocês serão perfeitos, assim como o Pai de vocês no céu é perfeito."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 1,
+  "texto": "“Tenham cuidado para não fazerem as suas obras de caridade diante dos homens, para serem vistos por eles, ou então vocês não têm recompensa do Pai de vocês que está no céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 2,
+  "texto": "Portanto, quando você fizer obras de misericórdia, não toque trombeta diante de si, como fazem os hipócritas nas sinagogas e nas ruas, para receberem glória dos homens. Com toda a certeza eu digo a vocês: eles já receberam a sua recompensa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 3,
+  "texto": "Mas, quando você fizer obras de misericórdia, não deixe a sua mão esquerda saber o que faz a direita,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 4,
+  "texto": "para que as suas obras de misericórdia sejam em secreto; então o seu Pai, que vê em secreto, recompensará você abertamente."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 5,
+  "texto": "“Quando você orar, não será como os hipócritas, pois eles gostam de ficar em pé e orar nas sinagogas e nas esquinas das ruas, para serem vistos pelos homens. Com toda a certeza eu digo a vocês: eles já receberam a sua recompensa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 6,
+  "texto": "Mas você, quando orar, entre no seu quarto interno e, tendo fechado a sua porta, ore ao seu Pai que está em secreto; e o seu Pai, que vê em secreto, recompensará você abertamente."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 7,
+  "texto": "Ao orarem, não usem repetições vãs como fazem os gentios; pois eles pensam que serão ouvidos por muito falarem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 8,
+  "texto": "Portanto, não sejam como eles, pois o Pai de vocês sabe de que coisas vocês precisam antes de pedirem a Ele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 9,
+  "texto": "Orem assim: “‘Pai nosso, que estás no céu, que o Teu nome seja santificado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 10,
+  "texto": "Venha o Teu Reino. Seja feita a Tua vontade na terra como é no céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 11,
+  "texto": "Dá-nos hoje o nosso pão de cada dia."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 12,
+  "texto": "Perdoa-nos as nossas dívidas, como nós também perdoamos os nossos devedores."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 13,
+  "texto": "Não nos leves à tentação, mas livra-nos do maligno. Pois Teu é o Reino, o poder e a glória para sempre. Amém.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 14,
+  "texto": "“Pois, se vocês perdoarem aos homens as transgressões deles, o Pai celestial de vocês também perdoará vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 15,
+  "texto": "Mas, se vocês não perdoarem aos homens as transgressões deles, o Pai de vocês também não perdoará as transgressões de vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 16,
+  "texto": "“Além disso, quando vocês jejuarem, não fiquem como os hipócritas, com o rosto triste. Pois eles desfiguram o rosto para serem vistos pelos homens jejuando. Com toda a certeza eu digo a vocês: eles já receberam a sua recompensa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 17,
+  "texto": "Mas você, quando jejuar, unja a sua cabeça e lave o seu rosto,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 18,
+  "texto": "para que você não seja visto pelos homens jejuando, mas pelo seu Pai que está em secreto; e o seu Pai, que vê em secreto, recompensará você."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 19,
+  "texto": "“Não juntem tesouros para vocês na terra, onde a traça e a ferrugem consomem, e onde ladrões arrombam e roubam;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 20,
+  "texto": "mas juntem tesouros para vocês no céu, onde nem a traça nem a ferrugem consomem, e onde ladrões não arrombam nem roubam;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 21,
+  "texto": "pois onde está o seu tesouro, ali também estará o seu coração."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 22,
+  "texto": "“A lâmpada do corpo é o olho. Se, portanto, o seu olho for sadio, todo o seu corpo será cheio de luz."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 23,
+  "texto": "Mas, se o seu olho for mau, todo o seu corpo será cheio de trevas. Se, portanto, a luz que está em você é trevas, como são grandes as trevas!"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 24,
+  "texto": "“Ninguém pode servir a dois senhores, pois ou odiará um e amará o outro, ou então se dedicará a um e desprezará o outro. Vocês não podem servir a Deus e a Mamom."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 25,
+  "texto": "Portanto, eu digo a vocês: não fiquem ansiosos com a vida de vocês: o que vocês comerão ou o que beberão; nem ainda com o corpo de vocês: o que vestirão. A vida não é mais do que a comida, e o corpo mais do que a roupa?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 26,
+  "texto": "Vejam as aves do céu: elas não semeiam, nem colhem, nem juntam em celeiros. O Pai celestial de vocês as alimenta. Vocês não valem muito mais do que elas?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 27,
+  "texto": "“Qual de vocês, por estar ansioso, pode acrescentar um momento ao seu tempo de vida?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 28,
+  "texto": "Por que vocês estão ansiosos com a roupa? Observem os lírios do campo, como crescem. Eles não trabalham, nem fiam,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 29,
+  "texto": "e mesmo assim eu digo a vocês que até Salomão, em toda a sua glória, não se vestiu como um destes."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 30,
+  "texto": "Mas, se Deus veste assim a erva do campo, que hoje existe e amanhã é jogada no forno, Ele não vestirá muito mais vocês, vocês de pouca fé?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 31,
+  "texto": "“Portanto, não fiquem ansiosos, dizendo: ‘O que comeremos?’, ‘O que beberemos?’ ou: ‘Com que nos vestiremos?’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 32,
+  "texto": "Pois os gentios procuram todas essas coisas; pois o Pai celestial de vocês sabe que vocês precisam de todas essas coisas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 33,
+  "texto": "Mas busquem primeiro o Reino de Deus e a Sua justiça; e todas essas coisas serão dadas a vocês também."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 6,
+  "vers": 34,
+  "texto": "Portanto, não fiquem ansiosos com o amanhã, pois o amanhã estará ansioso por si mesmo. O mal próprio de cada dia é suficiente."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 1,
+  "texto": "“Não julguem, para que vocês não sejam julgados."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 2,
+  "texto": "Pois com o julgamento com que vocês julgarem, serão julgados; e com a medida com que medirem, será medido para vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 3,
+  "texto": "Por que você vê o cisco que está no olho do seu irmão, mas não considera a trave que está no seu próprio olho?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 4,
+  "texto": "Ou como você dirá ao seu irmão: ‘Deixe-me tirar o cisco do seu olho’, e eis que a trave está no seu próprio olho?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 5,
+  "texto": "Hipócrita! Primeiro tire a trave do seu próprio olho, e então você poderá enxergar claramente para tirar o cisco do olho do seu irmão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 6,
+  "texto": "“Não deem o que é santo aos cães, nem joguem as suas pérolas diante dos porcos, para que, talvez, não as pisem com os pés e, virando-se, rasguem vocês em pedaços."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 7,
+  "texto": "“Peçam, e será dado a vocês. Busquem, e vocês acharão. Batam, e será aberto para vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 8,
+  "texto": "Pois todo aquele que pede recebe. Quem busca acha. A quem bate será aberto."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 9,
+  "texto": "Ou quem há entre vocês que, se o seu filho pedir pão, lhe dará uma pedra?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 10,
+  "texto": "Ou, se pedir um peixe, quem lhe dará uma serpente?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 11,
+  "texto": "Se vocês, então, sendo maus, sabem dar boas dádivas aos seus filhos, quanto mais o Pai de vocês que está no céu dará coisas boas aos que pedem a Ele!"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 12,
+  "texto": "Portanto, tudo o que vocês desejam que os homens façam a vocês, façam também a eles; pois esta é a Lei e os profetas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 13,
+  "texto": "“Entrem pela porta estreita; pois a porta é larga e o caminho é amplo que leva à destruição, e são muitos os que entram por ela."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 14,
+  "texto": "Como é estreita a porta, e restrito o caminho que leva à vida! São poucos os que o acham."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 15,
+  "texto": "“Cuidado com os falsos profetas, que vêm a vocês com roupa de ovelhas, mas por dentro são lobos devoradores."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 16,
+  "texto": "Vocês os conhecerão pelos seus frutos. Será que se colhem uvas de espinhos ou figos de cardos?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 17,
+  "texto": "Do mesmo modo, toda árvore boa produz bons frutos, mas a árvore corrompida produz frutos maus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 18,
+  "texto": "Uma árvore boa não pode produzir frutos maus, nem uma árvore corrompida pode produzir frutos bons."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 19,
+  "texto": "Toda árvore que não dá bom fruto é cortada e lançada no fogo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 20,
+  "texto": "Portanto, pelos frutos deles vocês os conhecerão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 21,
+  "texto": "“Nem todo aquele que me diz: ‘Senhor, Senhor’ entrará no Reino dos Céus, mas quem faz a vontade do meu Pai que está no céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 22,
+  "texto": "Muitos me dirão naquele dia: ‘Senhor, Senhor, não profetizamos em Teu nome, em Teu nome expulsamos demônios e em Teu nome fizemos muitas obras poderosas?’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 23,
+  "texto": "Então eu direi a eles: ‘Nunca conheci vocês. Afastem-se de mim, vocês que praticam a iniquidade.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 24,
+  "texto": "“Todo aquele, portanto, que ouve estas minhas palavras e as pratica, eu o compararei a um homem sábio que construiu a sua casa sobre a rocha."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 25,
+  "texto": "A chuva desceu, as enchentes vieram, e os ventos sopraram e bateram naquela casa; e ela não caiu, pois estava fundada sobre a rocha."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 26,
+  "texto": "Todo aquele que ouve estas minhas palavras e não as pratica será como um homem tolo que construiu a sua casa sobre a areia."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 27,
+  "texto": "A chuva desceu, as enchentes vieram, e os ventos sopraram e bateram naquela casa; e ela caiu — e a sua queda foi grande.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 28,
+  "texto": "Quando Jesus terminou de dizer estas coisas, as multidões ficaram admiradas com o Seu ensino,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 7,
+  "vers": 29,
+  "texto": "pois Ele as ensinava com autoridade, e não como os escribas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 1,
+  "texto": "Quando Ele desceu do monte, grandes multidões O seguiram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 2,
+  "texto": "Eis que um leproso chegou a Ele e O adorou, dizendo: “Senhor, se Tu quiseres, podes me limpar.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 3,
+  "texto": "Jesus estendeu a mão e tocou nele, dizendo: “Eu quero. Fique limpo.” Logo a lepra dele foi limpa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 4,
+  "texto": "Jesus disse a ele: “Veja que você não conte a ninguém; mas vá, mostre-se ao sacerdote e ofereça a oferta que Moisés ordenou, como testemunho a eles.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 5,
+  "texto": "Quando Ele entrou em Cafarnaum, um centurião chegou a Ele, pedindo ajuda a Ele,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 6,
+  "texto": "dizendo: “Senhor, o meu servo está deitado em casa, paralisado, gravemente atormentado.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 7,
+  "texto": "Jesus disse a ele: “Eu irei e o curarei.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 8,
+  "texto": "O centurião respondeu: “Senhor, eu não sou digno de que Tu entres debaixo do meu teto. Apenas diz a palavra, e o meu servo será curado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 9,
+  "texto": "Pois eu também sou um homem sob autoridade, tendo soldados sob mim. Digo a este: ‘Vá’, e ele vai; e digo a outro: ‘Venha’, e ele vem; e digo ao meu servo: ‘Faça isto’, e ele faz.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 10,
+  "texto": "Quando Jesus ouviu isso, Ele se admirou e disse aos que O seguiam: “Com toda a certeza eu digo a vocês: não achei uma fé tão grande, nem mesmo em Israel."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 11,
+  "texto": "Eu digo a vocês que muitos virão do oriente e do ocidente, e se sentarão com Abraão, Isaque e Jacó no Reino dos Céus,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 12,
+  "texto": "mas os filhos do Reino serão lançados nas trevas de fora. Ali haverá choro e ranger de dentes.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 13,
+  "texto": "Jesus disse ao centurião: “Vá o seu caminho. Que seja feito a você como você creu.” O servo dele foi curado naquela hora."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 14,
+  "texto": "Quando Jesus entrou na casa de Pedro, viu a sogra dele deitada, doente com febre."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 15,
+  "texto": "Ele tocou a mão dela, e a febre a deixou. Então ela se levantou e O serviu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 16,
+  "texto": "Quando chegou o fim da tarde, trouxeram a Ele muitos possuídos por demônios. Ele expulsou os espíritos com uma palavra, e curou todos os que estavam doentes,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 17,
+  "texto": "para que se cumprisse o que foi dito por meio do profeta Isaías, que diz: “Ele tomou as nossas enfermidades e carregou as nossas doenças.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 18,
+  "texto": "Agora, quando Jesus viu grandes multidões ao redor Dele, deu ordem para partirem para o outro lado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 19,
+  "texto": "Um escriba chegou e disse a Ele: “Mestre, eu Te seguirei aonde quer que Tu vás.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 20,
+  "texto": "Jesus disse a ele: “As raposas têm tocas e as aves do céu têm ninhos, mas o Filho do Homem não tem onde deitar a Sua cabeça.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 21,
+  "texto": "Outro dos Seus discípulos disse a Ele: “Senhor, permite-me primeiro ir sepultar o meu pai.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 22,
+  "texto": "Mas Jesus disse a ele: “Siga-me, e deixe os mortos sepultarem os seus próprios mortos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 23,
+  "texto": "Quando Ele entrou num barco, os Seus discípulos O seguiram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 24,
+  "texto": "Eis que uma violenta tempestade se levantou no mar, de modo que o barco era coberto pelas ondas; mas Ele estava dormindo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 25,
+  "texto": "Os discípulos chegaram a Ele e O acordaram, dizendo: “Salva-nos, Senhor! Estamos morrendo!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 26,
+  "texto": "Ele disse a eles: “Por que vocês têm medo, ó vocês de pouca fé?” Então Ele se levantou, repreendeu o vento e o mar, e houve uma grande calmaria."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 27,
+  "texto": "Os homens ficaram admirados, dizendo: “Que tipo de homem é este, que até o vento e o mar Lhe obedecem?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 28,
+  "texto": "Quando Ele chegou ao outro lado, à terra dos gergesenos, duas pessoas possuídas por demônios vieram ao encontro Dele ali, saindo dos túmulos, extremamente ferozes, de modo que ninguém podia passar por aquele caminho."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 29,
+  "texto": "Eis que gritaram, dizendo: “O que temos nós a ver com Ti, Jesus, Filho de Deus? Tu vieste aqui para nos atormentar antes do tempo?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 30,
+  "texto": "Agora havia uma manada de muitos porcos pastando longe deles."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 31,
+  "texto": "Os demônios Lhe imploraram, dizendo: “Se Tu nos expulsas, permite-nos ir para a manada de porcos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 32,
+  "texto": "Ele disse a eles: “Vão!” Eles saíram e entraram na manada de porcos; e eis que toda a manada de porcos se precipitou pelo penhasco no mar e morreu na água."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 33,
+  "texto": "Os que os alimentavam fugiram e foram para a cidade e contaram tudo, inclusive o que tinha acontecido com os que estavam possuídos por demônios."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 8,
+  "vers": 34,
+  "texto": "Eis que toda a cidade saiu ao encontro de Jesus. Quando O viram, imploraram que Ele se retirasse das fronteiras deles."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 1,
+  "texto": "Ele entrou num barco, atravessou e chegou à Sua própria cidade."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 2,
+  "texto": "Veja, trouxeram a Ele um homem paralisado, deitado numa cama. Jesus, vendo a fé deles, disse ao paralítico: “Filho, tenha ânimo! Os seus pecados estão perdoados.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 3,
+  "texto": "Veja, alguns dos escribas disseram entre si: “Este homem blasfema.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 4,
+  "texto": "Jesus, conhecendo os pensamentos deles, disse: “Por que vocês pensam o mal nos seus corações?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 5,
+  "texto": "Pois o que é mais fácil: dizer: ‘Os seus pecados estão perdoados’, ou dizer: ‘Levante-se e ande’?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 6,
+  "texto": "Mas para que vocês saibam que o Filho do Homem tem autoridade na terra para perdoar pecados—” (então Ele disse ao paralítico), “Levante-se, pegue a sua esteira e vá para a sua casa.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 7,
+  "texto": "Levantou-se e partiu para a sua casa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 8,
+  "texto": "Mas quando as multidões viram isso, ficaram admiradas e glorificaram a Deus, que tinha dado tal autoridade aos homens."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 9,
+  "texto": "Quando Jesus passou dali, viu um homem chamado Mateus sentado no posto de cobrança de impostos. Disse a ele: “Siga-me.” Levantou-se e O seguiu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 10,
+  "texto": "Enquanto Ele estava sentado na casa, veja, muitos cobradores de impostos e pecadores vieram e se sentaram com Jesus e com os Seus discípulos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 11,
+  "texto": "Quando os fariseus viram isso, disseram aos Seus discípulos: “Por que o mestre de vocês come com cobradores de impostos e pecadores?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 12,
+  "texto": "Quando Jesus ouviu isso, disse a eles: “Os que estão saudáveis não precisam de médico, mas os que estão doentes, sim."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 13,
+  "texto": "Mas vão e aprendam o que isto significa: ‘Eu desejo misericórdia, e não sacrifício’, pois eu não vim para chamar os justos, mas os pecadores ao arrependimento.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 14,
+  "texto": "Então os discípulos de João vieram a Ele, dizendo: “Por que nós e os fariseus jejuamos muitas vezes, mas os Teus discípulos não jejuam?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 15,
+  "texto": "Jesus disse a eles: “Os amigos do noivo podem ficar de luto enquanto o noivo está com eles? Mas virão os dias em que o noivo será tirado deles, e então jejuarão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 16,
+  "texto": "Ninguém põe um pedaço de pano que não encolheu numa roupa velha, pois o remendo se soltaria da roupa, e se faz um buraco pior."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 17,
+  "texto": "Nem as pessoas põem vinho novo em odres velhos, do contrário os odres estourariam, o vinho se derramaria e os odres se estragariam. Não, elas põem vinho novo em odres novos, e os dois se conservam.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 18,
+  "texto": "Enquanto Ele dizia estas coisas a eles, veja, um chefe veio, O adorou e disse: “A minha filha acabou de morrer, mas vem e põe a Tua mão sobre ela, e ela viverá.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 19,
+  "texto": "Jesus se levantou e o seguiu, assim como os Seus discípulos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 20,
+  "texto": "Veja, uma mulher que havia doze anos tinha um fluxo de sangue veio por trás Dele e tocou a franja do Seu manto;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 21,
+  "texto": "pois ela disse a si mesma: “Se eu apenas tocar no Seu manto, serei curada.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 22,
+  "texto": "Mas Jesus, virando-Se e vendo-a, disse: “Filha, tenha ânimo! A sua fé curou você.” E a mulher foi curada desde aquela hora."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 23,
+  "texto": "Quando Jesus chegou à casa do chefe e viu os flautistas e a multidão em desordem barulhenta,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 24,
+  "texto": "disse a eles: “Abram caminho, porque a menina não está morta, mas dormindo.” Eles zombavam Dele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 25,
+  "texto": "Mas quando a multidão foi mandada para fora, Ele entrou, tomou-a pela mão, e a menina se levantou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 26,
+  "texto": "A notícia disso saiu por toda aquela terra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 27,
+  "texto": "Quando Jesus passou dali, dois cegos O seguiram, gritando e dizendo: “Tem misericórdia de nós, Filho de Davi!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 28,
+  "texto": "Quando Ele entrou na casa, os cegos vieram a Ele. Jesus disse a eles: “Vocês creem que eu sou capaz de fazer isto?” Disseram a Ele: “Sim, Senhor.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 29,
+  "texto": "Então Ele tocou os olhos deles, dizendo: “Que seja feito a vocês de acordo com a fé de vocês.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 30,
+  "texto": "Então os olhos deles foram abertos. Jesus lhes ordenou com rigor, dizendo: “Cuidem para que ninguém saiba disso.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 31,
+  "texto": "Mas eles saíram e espalharam a Sua fama por toda aquela terra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 32,
+  "texto": "Quando eles saíram, veja, trouxeram a Ele um homem mudo que estava endemoninhado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 33,
+  "texto": "Quando o demônio foi expulso, o mudo falou. As multidões ficaram admiradas, dizendo: “Nunca se viu nada como isto em Israel!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 34,
+  "texto": "Mas os fariseus disseram: “Pelo príncipe dos demônios, Ele expulsa demônios.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 35,
+  "texto": "Jesus percorreu todas as cidades e as aldeias, ensinando nas sinagogas deles, pregando a Boa Notícia do Reino e curando toda doença e toda enfermidade entre o povo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 36,
+  "texto": "Mas quando viu as multidões, Ele se comoveu de compaixão por elas, porque estavam atormentadas e dispersas, como ovelhas sem pastor."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 37,
+  "texto": "Então Ele disse aos Seus discípulos: “De fato, a colheita é grande, mas os trabalhadores são poucos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 9,
+  "vers": 38,
+  "texto": "Orem, portanto, para que o Senhor da colheita envie trabalhadores para a Sua colheita.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 1,
+  "texto": "Ele chamou para Si os Seus doze discípulos e deu a eles autoridade sobre os espíritos impuros, para expulsá-los e para curar toda doença e toda enfermidade."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 2,
+  "texto": "Agora, os nomes dos doze apóstolos são estes. O primeiro, Simão, chamado Pedro; André, irmão dele; Tiago, filho de Zebedeu; João, irmão dele;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 3,
+  "texto": "Filipe; Bartolomeu; Tomé; Mateus, o cobrador de impostos; Tiago, filho de Alfeu; Lebeu, que também era chamado Tadeu;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 4,
+  "texto": "Simão, o zelote; e Judas Iscariotes, que também O traiu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 5,
+  "texto": "Jesus enviou estes doze e lhes ordenou, dizendo: “Não vão entre os gentios, e não entrem em nenhuma cidade dos samaritanos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 6,
+  "texto": "Antes, vão às ovelhas perdidas da casa de Israel."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 7,
+  "texto": "Enquanto vão, preguem, dizendo: ‘O Reino do Céu está próximo!’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 8,
+  "texto": "Curem os doentes, purifiquem os leprosos e expulsem demônios. De graça vocês receberam, de graça deem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 9,
+  "texto": "Não levem ouro, prata nem latão nos seus cintos de dinheiro."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 10,
+  "texto": "Não levem sacola para a viagem, nem duas túnicas, nem sandálias, nem cajado; pois o trabalhador é digno do seu alimento."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 11,
+  "texto": "Em qualquer cidade ou aldeia em que vocês entrarem, procurem saber quem nela é digno, e fiquem ali até seguirem viagem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 12,
+  "texto": "Ao entrarem na casa, cumprimentem-na."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 13,
+  "texto": "Se a casa for digna, que a paz de vocês venha sobre ela, mas se não for digna, que a paz de vocês volte para vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 14,
+  "texto": "Quem não receber vocês nem ouvir as suas palavras, ao saírem daquela casa ou daquela cidade, sacudam a poeira dos seus pés."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 15,
+  "texto": "Com toda a certeza eu digo a vocês: será mais tolerável para a terra de Sodoma e Gomorra no dia do juízo do que para aquela cidade."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 16,
+  "texto": "“Vejam, eu envio vocês como ovelhas no meio de lobos. Portanto, sejam sábios como serpentes e inofensivos como pombas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 17,
+  "texto": "Mas cuidado com os homens, pois eles entregarão vocês a conselhos, e nas sinagogas deles açoitarão vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 18,
+  "texto": "Sim, e vocês serão levados diante de governadores e reis por causa de mim, como testemunho a eles e às nações."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 19,
+  "texto": "Mas quando entregarem vocês, não se preocupem com como ou o que vão dizer, pois naquela hora será dado a vocês o que vão dizer."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 20,
+  "texto": "Pois não são vocês que falam, mas o Espírito do Pai de vocês, que fala em vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 21,
+  "texto": "“Irmão entregará irmão à morte, e o pai, o seu filho. Filhos se levantarão contra os pais e os farão ser mortos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 22,
+  "texto": "Vocês serão odiados por todos os homens por causa do meu nome, mas quem suportar até o fim será salvo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 23,
+  "texto": "Mas quando perseguirem vocês nesta cidade, fujam para a seguinte, pois com toda a certeza eu digo a vocês: vocês não terão percorrido as cidades de Israel até que o Filho do Homem tenha vindo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 24,
+  "texto": "“Um discípulo não está acima do seu mestre, nem um servo acima do seu senhor."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 25,
+  "texto": "Basta ao discípulo ser como o seu mestre, e ao servo, como o seu senhor. Se chamaram o senhor da casa de Belzebu, quanto mais os da casa dele!"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 26,
+  "texto": "Portanto, não tenham medo deles, pois não há nada encoberto que não será revelado, nem escondido que não será conhecido."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 27,
+  "texto": "O que eu digo a vocês na escuridão, falem na luz; e o que vocês ouvem sussurrado ao ouvido, proclamem de cima dos telhados."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 28,
+  "texto": "Não tenham medo dos que matam o corpo, mas não são capazes de matar a alma. Antes, temam Aquele que é capaz de destruir tanto a alma quanto o corpo na Geena."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 29,
+  "texto": "“Dois pardais não são vendidos por um asse? Nenhum deles cai no chão sem a vontade do Pai de vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 30,
+  "texto": "Mas até os cabelos da cabeça de vocês estão todos contados."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 31,
+  "texto": "Portanto, não tenham medo. Vocês valem mais do que muitos pardais."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 32,
+  "texto": "Portanto, todo aquele que me confessar diante dos homens, eu também o confessarei diante do meu Pai, que está no céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 33,
+  "texto": "Mas quem me negar diante dos homens, eu também o negarei diante do meu Pai, que está no céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 34,
+  "texto": "“Não pensem que eu vim enviar paz sobre a terra. Eu não vim enviar paz, mas espada."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 35,
+  "texto": "Pois eu vim colocar o homem contra o seu pai, e a filha contra a sua mãe, e a nora contra a sua sogra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 36,
+  "texto": "Os inimigos do homem serão os da sua própria casa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 37,
+  "texto": "Quem ama pai ou mãe mais do que a mim não é digno de mim; e quem ama filho ou filha mais do que a mim não é digno de mim."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 38,
+  "texto": "Quem não toma a sua cruz e vem atrás de mim não é digno de mim."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 39,
+  "texto": "Quem procura a sua vida a perderá; e quem perde a sua vida por causa de mim a encontrará."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 40,
+  "texto": "“Quem recebe vocês recebe a mim, e quem recebe a mim recebe Aquele que me enviou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 41,
+  "texto": "Quem recebe um profeta em nome de profeta receberá a recompensa de profeta. Quem recebe um justo em nome de justo receberá a recompensa de justo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 10,
+  "vers": 42,
+  "texto": "Quem der a um destes pequeninos apenas um copo de água fria para beber, em nome de discípulo, com toda a certeza eu digo a vocês: de modo nenhum perderá a sua recompensa.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 1,
+  "texto": "Quando Jesus terminou de dar instruções aos Seus doze discípulos, partiu dali para ensinar e pregar nas cidades deles."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 2,
+  "texto": "Ora, quando João ouviu falar, na prisão, das obras de Cristo, enviou dois dos seus discípulos"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 3,
+  "texto": "e disse a Ele: “Tu és Aquele que vem, ou devemos esperar outro?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 4,
+  "texto": "Jesus respondeu a eles: “Vão e contem a João as coisas que vocês ouvem e veem:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 5,
+  "texto": "os cegos recuperam a vista, os coxos andam, os leprosos são purificados, os surdos ouvem, os mortos são ressuscitados, e aos pobres é pregada a Boa Notícia."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 6,
+  "texto": "Feliz é aquele que não encontra motivo de tropeço em mim.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 7,
+  "texto": "Enquanto estes seguiam o seu caminho, Jesus começou a dizer às multidões a respeito de João: “O que vocês saíram para ver no deserto? Um caniço agitado pelo vento?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 8,
+  "texto": "Mas o que vocês saíram para ver? Um homem com roupas macias? Vejam, os que vestem roupas macias estão nas casas dos reis."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 9,
+  "texto": "Mas por que vocês saíram? Para ver um profeta? Sim, eu digo a vocês, e muito mais do que um profeta."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 10,
+  "texto": "Pois este é aquele de quem está escrito: ‘Veja, eu envio o meu mensageiro diante da Tua face, que preparará o Teu caminho diante de Ti.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 11,
+  "texto": "Com toda a certeza eu digo a vocês: entre os nascidos de mulheres não surgiu ninguém maior do que João Batista; porém, o menor no Reino do Céu é maior do que ele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 12,
+  "texto": "Desde os dias de João Batista até agora, o Reino do Céu sofre violência, e os violentos o tomam à força."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 13,
+  "texto": "Pois todos os profetas e a Lei profetizaram até João."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 14,
+  "texto": "Se vocês estão dispostos a aceitar, este é Elias, que está para vir."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 15,
+  "texto": "Quem tem ouvidos para ouvir, que ouça."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 16,
+  "texto": "“Mas a que compararei esta geração? É como crianças sentadas nas praças, que chamam os seus companheiros"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 17,
+  "texto": "e dizem: ‘Nós tocamos flauta para vocês, e vocês não dançaram. Nós ficamos de luto por vocês, e vocês não se lamentaram.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 18,
+  "texto": "Pois João veio sem comer nem beber, e dizem: ‘Tem um demônio.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 19,
+  "texto": "O Filho do Homem veio comendo e bebendo, e dizem: ‘Veja, um homem glutão e beberrão, amigo de cobradores de impostos e pecadores!’ Mas a sabedoria é justificada pelos seus filhos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 20,
+  "texto": "Então Ele começou a denunciar as cidades nas quais a maioria das Suas obras poderosas tinha sido realizada, porque elas não se arrependeram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 21,
+  "texto": "“Ai de você, Corazim! Ai de você, Betsaida! Pois se as obras poderosas que foram feitas em você tivessem sido feitas em Tiro e Sidom, há muito tempo elas teriam se arrependido, com pano de saco e cinzas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 22,
+  "texto": "Mas eu digo a vocês: será mais tolerável para Tiro e Sidom no dia do juízo do que para vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 23,
+  "texto": "Você, Cafarnaum, que é exaltada até o céu, descerá ao Hades. Pois se as obras poderosas que foram feitas em você tivessem sido feitas em Sodoma, ela teria permanecido até hoje."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 24,
+  "texto": "Mas eu digo a você que será mais tolerável para a terra de Sodoma no dia do juízo do que para você.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 25,
+  "texto": "Naquele tempo, Jesus respondeu: “Eu Te agradeço, Pai, Senhor do céu e da terra, porque Tu escondeste estas coisas dos sábios e entendidos, e as revelaste aos bebês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 26,
+  "texto": "Sim, Pai, pois assim foi agradável aos Teus olhos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 27,
+  "texto": "Todas as coisas foram entregues a mim pelo meu Pai. Ninguém conhece o Filho, a não ser o Pai; nem alguém conhece o Pai, a não ser o Filho e aquele a quem o Filho deseja revelá-Lo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 28,
+  "texto": "“Venham a mim, todos vocês que trabalham arduamente e estão muito sobrecarregados, e eu darei descanso a vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 29,
+  "texto": "Tomem sobre vocês o meu jugo e aprendam de mim, pois eu sou manso e humilde de coração; e vocês encontrarão descanso para as suas almas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 11,
+  "vers": 30,
+  "texto": "Pois o meu jugo é suave, e o meu fardo é leve.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 1,
+  "texto": "Naquele tempo, Jesus passou pelos campos de grãos no dia de sábado. Os Seus discípulos estavam com fome e começaram a colher espigas e a comer."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 2,
+  "texto": "Mas os fariseus, quando viram isso, disseram a Ele: “Veja, os Teus discípulos fazem o que não é permitido fazer no sábado.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 3,
+  "texto": "Mas Ele disse a eles: “Vocês não leram o que Davi fez quando teve fome, ele e os que estavam com ele:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 4,
+  "texto": "como ele entrou na casa de Deus e comeu os pães da presença, que não era permitido a ele comer, nem aos que estavam com ele, mas somente aos sacerdotes?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 5,
+  "texto": "Ou vocês não leram na Lei que no dia de sábado os sacerdotes no templo profanam o sábado e são inocentes?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 6,
+  "texto": "Mas eu digo a vocês que aqui está alguém maior do que o templo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 7,
+  "texto": "Mas se vocês tivessem conhecido o que isto significa: ‘Eu desejo misericórdia, e não sacrifício’, não teriam condenado os inocentes."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 8,
+  "texto": "Pois o Filho do Homem é Senhor do sábado.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 9,
+  "texto": "Ele partiu dali e foi à sinagoga deles."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 10,
+  "texto": "E veja, havia um homem com a mão atrofiada. Eles perguntaram a Ele: “É permitido curar no dia de sábado?”, para que pudessem acusá-Lo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 11,
+  "texto": "Ele disse a eles: “Qual homem há entre vocês que tem uma ovelha, e se esta cair numa cova no dia de sábado, não vai segurá-la e tirá-la para fora?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 12,
+  "texto": "Quanto mais valor tem então um homem do que uma ovelha! Portanto, é permitido fazer o bem no dia de sábado.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 13,
+  "texto": "Então Ele disse ao homem: “Estenda a sua mão.” Estendeu-a; e ela foi restaurada, sã, como a outra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 14,
+  "texto": "Mas os fariseus saíram e conspiraram contra Ele, sobre como poderiam destruí-Lo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 15,
+  "texto": "Jesus, percebendo isso, retirou-Se dali. Grandes multidões O seguiram; e Ele curou todos eles,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 16,
+  "texto": "e ordenou a eles que não O tornassem conhecido,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 17,
+  "texto": "para que se cumprisse o que foi dito por meio do profeta Isaías, dizendo:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 18,
+  "texto": "“Veja, o meu servo, a quem escolhi, o meu amado, em quem a minha alma tem prazer. Porei o meu Espírito sobre Ele. Ele proclamará justiça às nações."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 19,
+  "texto": "Ele não disputará, nem gritará, nem alguém ouvirá a Sua voz nas ruas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 20,
+  "texto": "Ele não quebrará um caniço machucado. Ele não apagará um linho que fumega, até conduzir a justiça à vitória."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 21,
+  "texto": "Em Seu nome, as nações terão esperança.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 22,
+  "texto": "Então foi trazido a Ele um possuído por um demônio, cego e mudo; e Ele o curou, de modo que o cego e mudo tanto falou quanto viu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 23,
+  "texto": "Todas as multidões ficaram espantadas e disseram: “Será que este é o Filho de Davi?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 24,
+  "texto": "Mas quando os fariseus ouviram isso, disseram: “Este homem não expulsa demônios, a não ser por Belzebu, o príncipe dos demônios.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 25,
+  "texto": "Conhecendo os pensamentos deles, Jesus disse a eles: “Todo reino dividido contra si mesmo é levado à desolação, e toda cidade ou casa dividida contra si mesma não se manterá de pé."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 26,
+  "texto": "Se Satanás expulsa Satanás, está dividido contra si mesmo. Como, então, o seu reino se manterá de pé?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 27,
+  "texto": "Se eu expulso demônios por Belzebu, por quem os filhos de vocês os expulsam? Portanto, eles serão os juízes de vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 28,
+  "texto": "Mas se eu expulso demônios pelo Espírito de Deus, então o Reino de Deus chegou até vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 29,
+  "texto": "Ou como alguém pode entrar na casa do homem forte e saquear os seus bens, a não ser que primeiro amarre o homem forte? Então saqueará a casa dele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 30,
+  "texto": "“Quem não está comigo está contra mim, e quem não ajunta comigo, espalha."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 31,
+  "texto": "Portanto eu digo a vocês: todo pecado e blasfêmia serão perdoados aos homens, mas a blasfêmia contra o Espírito não será perdoada aos homens."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 32,
+  "texto": "Quem falar uma palavra contra o Filho do Homem, isso será perdoado a ele; mas quem falar contra o Espírito Santo, isso não será perdoado a ele, nem nesta era, nem na que está por vir."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 33,
+  "texto": "“Ou façam a árvore boa e o seu fruto bom, ou façam a árvore corrompida e o seu fruto corrompido; pois a árvore é conhecida pelo seu fruto."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 34,
+  "texto": "Raça de víboras, como vocês podem, sendo maus, falar coisas boas? Pois da abundância do coração a boca fala."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 35,
+  "texto": "O homem bom, do seu bom tesouro, tira coisas boas, e o homem mau, do seu mau tesouro, tira coisas más."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 36,
+  "texto": "Eu digo a vocês que, de toda palavra inútil que os homens falarem, eles prestarão contas no dia do juízo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 37,
+  "texto": "Pois por suas palavras vocês serão justificados, e por suas palavras vocês serão condenados.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 38,
+  "texto": "Então alguns dos escribas e fariseus responderam: “Mestre, queremos ver um sinal da Tua parte.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 39,
+  "texto": "Mas Ele respondeu a eles: “Uma geração má e adúltera procura um sinal, mas nenhum sinal lhe será dado, a não ser o sinal do profeta Jonas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 40,
+  "texto": "Pois assim como Jonas ficou três dias e três noites no ventre do grande peixe, assim o Filho do Homem ficará três dias e três noites no coração da terra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 41,
+  "texto": "Os homens de Nínive se levantarão no juízo com esta geração e a condenarão, pois se arrependeram com a pregação de Jonas; e veja, aqui está alguém maior do que Jonas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 42,
+  "texto": "A Rainha do Sul se levantará no juízo com esta geração e a condenará, pois veio das extremidades da terra para ouvir a sabedoria de Salomão; e veja, aqui está alguém maior do que Salomão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 43,
+  "texto": "“Quando um espírito impuro tiver saído de um homem, ele passa por lugares sem água, procurando descanso, e não o encontra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 44,
+  "texto": "Então diz: ‘Voltarei para a minha casa, de onde vim’; e quando volta, a encontra vazia, varrida e arrumada."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 45,
+  "texto": "Então vai e leva consigo outros sete espíritos piores do que ele, e eles entram e moram ali. O último estado daquele homem se torna pior do que o primeiro. Assim também será com esta geração má.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 46,
+  "texto": "Enquanto Ele ainda falava às multidões, veja, a Sua mãe e os Seus irmãos estavam do lado de fora, procurando falar com Ele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 47,
+  "texto": "Alguém disse a Ele: “Veja, a Tua mãe e os Teus irmãos estão do lado de fora, procurando falar Contigo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 48,
+  "texto": "Mas Ele respondeu ao que falou com Ele: “Quem é a minha mãe? Quem são os meus irmãos?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 49,
+  "texto": "Ele estendeu a Sua mão em direção aos Seus discípulos e disse: “Vejam, a minha mãe e os meus irmãos!"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 12,
+  "vers": 50,
+  "texto": "Pois todo aquele que faz a vontade do meu Pai, que está no céu, esse é meu irmão, e irmã, e mãe.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 1,
+  "texto": "Naquele dia, Jesus saiu da casa e sentou-Se à beira do mar."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 2,
+  "texto": "Grandes multidões se reuniram a Ele, de modo que Ele entrou num barco e sentou-Se; e toda a multidão ficou em pé na praia."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 3,
+  "texto": "Ele falou a eles muitas coisas em parábolas, dizendo: “Veja, um agricultor saiu para semear."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 4,
+  "texto": "Enquanto semeava, algumas sementes caíram à beira do caminho, e as aves vieram e as devoraram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 5,
+  "texto": "Outras caíram em terreno rochoso, onde não tinham muita terra, e logo brotaram, porque não tinham profundidade de terra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 6,
+  "texto": "Quando o sol nasceu, foram queimadas. Como não tinham raiz, secaram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 7,
+  "texto": "Outras caíram entre espinhos. Os espinhos cresceram e as sufocaram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 8,
+  "texto": "Outras caíram em boa terra e deram fruto: umas cem vezes mais, outras sessenta e outras trinta."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 9,
+  "texto": "Quem tem ouvidos para ouvir, que ouça.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 10,
+  "texto": "Os discípulos vieram e disseram a Ele: “Por que Tu falas a eles em parábolas?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 11,
+  "texto": "Ele respondeu a eles: “A vocês é dado conhecer os mistérios do Reino do Céu, mas a eles não é dado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 12,
+  "texto": "Pois a quem tem, será dado, e terá em abundância; mas a quem não tem, até aquilo que tem será tirado dele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 13,
+  "texto": "Por isso eu falo a eles em parábolas, porque vendo, não veem, e ouvindo, não ouvem, nem entendem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 14,
+  "texto": "Neles se cumpre a profecia de Isaías, que diz: ‘Ao ouvir, vocês ouvirão e de modo nenhum entenderão; ao ver, vocês verão e de modo nenhum perceberão;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 15,
+  "texto": "pois o coração deste povo endureceu, os seus ouvidos estão embotados para ouvir, e eles fecharam os seus olhos; do contrário, talvez percebessem com os olhos, ouvissem com os ouvidos, entendessem com o coração e se voltassem de novo, e eu os curasse.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 16,
+  "texto": "“Mas felizes são os olhos de vocês, porque veem; e os ouvidos de vocês, porque ouvem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 17,
+  "texto": "Pois com toda a certeza eu digo a vocês que muitos profetas e justos desejaram ver as coisas que vocês veem, e não viram; e ouvir as coisas que vocês ouvem, e não ouviram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 18,
+  "texto": "“Ouçam, então, a parábola do agricultor."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 19,
+  "texto": "Quando alguém ouve a palavra do Reino e não a entende, o maligno vem e arrebata aquilo que foi semeado no seu coração. Este é o que foi semeado à beira do caminho."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 20,
+  "texto": "O que foi semeado nos lugares rochosos, este é aquele que ouve a palavra e logo a recebe com alegria;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 21,
+  "texto": "contudo, não tem raiz em si mesmo, mas dura por pouco tempo. Quando surge opressão ou perseguição por causa da palavra, logo ele tropeça."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 22,
+  "texto": "O que foi semeado entre os espinhos, este é aquele que ouve a palavra, mas as preocupações desta era e o engano das riquezas sufocam a palavra, e ele se torna infrutífero."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 23,
+  "texto": "O que foi semeado na boa terra, este é aquele que ouve a palavra e a entende, que com toda a certeza dá fruto e produz, alguns cem vezes mais, outros sessenta e outros trinta.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 24,
+  "texto": "Ele apresentou a eles outra parábola, dizendo: “O Reino do Céu é como um homem que semeou boa semente no seu campo,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 25,
+  "texto": "mas enquanto as pessoas dormiam, o inimigo dele veio, semeou joio também no meio do trigo e foi embora."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 26,
+  "texto": "Mas quando o broto cresceu e produziu grão, então o joio também apareceu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 27,
+  "texto": "Os servos do dono da casa vieram e disseram a ele: ‘Senhor, o senhor não semeou boa semente no seu campo? De onde veio este joio?’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 28,
+  "texto": "“Ele disse a eles: ‘Um inimigo fez isto.’ “Os servos perguntaram a ele: ‘O senhor quer que nós vamos juntá-los?’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 29,
+  "texto": "“Mas ele disse: ‘Não, para que talvez vocês não arranquem o trigo junto com o joio, enquanto o juntam."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 30,
+  "texto": "Deixem os dois crescerem juntos até a colheita, e no tempo da colheita eu direi aos ceifeiros: “Primeiro, juntem o joio e amarrem em feixes para queimá-lo; mas recolham o trigo no meu celeiro.”’”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 31,
+  "texto": "Ele apresentou a eles outra parábola, dizendo: “O Reino do Céu é como um grão de semente de mostarda que um homem pegou e semeou no seu campo,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 32,
+  "texto": "que de fato é menor do que todas as sementes. Mas quando cresce, é maior do que as ervas e se torna uma árvore, de modo que as aves do céu vêm e pousam nos seus ramos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 33,
+  "texto": "Ele contou a eles outra parábola. “O Reino do Céu é como o fermento que uma mulher pegou e escondeu em três medidas de farinha, até que tudo ficou fermentado.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 34,
+  "texto": "Jesus falou todas estas coisas em parábolas às multidões; e sem parábola, Ele não falou a elas,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 35,
+  "texto": "para que se cumprisse o que foi dito por meio do profeta, dizendo: “Abrirei a minha boca em parábolas; proferirei coisas escondidas desde a fundação do mundo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 36,
+  "texto": "Então Jesus mandou as multidões embora e entrou na casa. Os Seus discípulos vieram a Ele, dizendo: “Explica-nos a parábola do joio do campo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 37,
+  "texto": "Ele respondeu a eles: “Aquele que semeia a boa semente é o Filho do Homem,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 38,
+  "texto": "o campo é o mundo, as boas sementes são os filhos do Reino, e o joio são os filhos do maligno."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 39,
+  "texto": "O inimigo que os semeou é o diabo. A colheita é o fim da era, e os ceifeiros são anjos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 40,
+  "texto": "Portanto, assim como o joio é juntado e queimado no fogo, assim será no fim desta era."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 41,
+  "texto": "O Filho do Homem enviará os Seus anjos, e eles juntarão do Seu Reino todas as coisas que causam tropeço e os que praticam a iniquidade,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 42,
+  "texto": "e os lançarão na fornalha de fogo. Haverá choro e ranger de dentes."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 43,
+  "texto": "Então os justos brilharão como o sol no Reino do Pai deles. Quem tem ouvidos para ouvir, que ouça."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 44,
+  "texto": "“De novo, o Reino do Céu é como um tesouro escondido no campo, que um homem encontrou e escondeu. Na sua alegria, ele vai, vende tudo o que tem e compra aquele campo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 45,
+  "texto": "“De novo, o Reino do Céu é como um homem que é comerciante e procura pérolas finas,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 46,
+  "texto": "que, tendo encontrado uma pérola de grande preço, foi, vendeu tudo o que tinha e a comprou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 47,
+  "texto": "“De novo, o Reino do Céu é como uma rede de arrasto que foi lançada ao mar e juntou peixes de todo tipo,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 48,
+  "texto": "que, quando ficou cheia, os pescadores puxaram para a praia. Eles se sentaram e juntaram os bons em recipientes, mas os ruins jogaram fora."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 49,
+  "texto": "Assim será no fim do mundo. Os anjos virão e separarão os maus do meio dos justos,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 50,
+  "texto": "e os lançarão na fornalha de fogo. Haverá choro e ranger de dentes.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 51,
+  "texto": "Jesus disse a eles: “Vocês entenderam todas estas coisas?” Eles responderam a Ele: “Sim, Senhor.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 52,
+  "texto": "Ele disse a eles: “Portanto, todo escriba que foi feito discípulo no Reino do Céu é como um homem que é dono de casa, que tira do seu tesouro coisas novas e velhas.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 53,
+  "texto": "Quando Jesus terminou estas parábolas, partiu dali."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 54,
+  "texto": "Chegando à Sua própria terra, Ele ensinou a eles na sinagoga deles, de modo que ficaram admirados e disseram: “De onde este homem tirou esta sabedoria e estas obras poderosas?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 55,
+  "texto": "Não é este o filho do carpinteiro? A Sua mãe não se chama Maria, e os Seus irmãos, Tiago, José, Simão e Judas?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 56,
+  "texto": "Todas as Suas irmãs não estão conosco? De onde então este homem tirou todas estas coisas?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 57,
+  "texto": "Eles se ofenderam com Ele. Mas Jesus disse a eles: “Um profeta não fica sem honra, a não ser na sua própria terra e na sua própria casa.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 13,
+  "vers": 58,
+  "texto": "Ele não fez muitas obras poderosas ali por causa da incredulidade deles."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 1,
+  "texto": "Naquele tempo, Herodes, o tetrarca, ouviu a notícia a respeito de Jesus,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 2,
+  "texto": "e disse aos seus servos: “Este é João Batista. Ele ressuscitou dos mortos. É por isso que esses poderes operam nele.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 3,
+  "texto": "Pois Herodes tinha prendido João, o amarrou e o colocou na prisão por causa de Herodias, mulher do seu irmão Filipe."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 4,
+  "texto": "Pois João disse a ele: “Não é permitido que o senhor a tenha.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 5,
+  "texto": "Quando ele queria matá-lo, temeu a multidão, porque o consideravam profeta."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 6,
+  "texto": "Mas quando chegou o aniversário de Herodes, a filha de Herodias dançou no meio deles e agradou a Herodes."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 7,
+  "texto": "Por isso ele prometeu com juramento dar a ela tudo o que pedisse."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 8,
+  "texto": "Ela, instigada pela sua mãe, disse: “Dê-me aqui num prato a cabeça de João Batista.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 9,
+  "texto": "O rei ficou entristecido, mas por causa dos seus juramentos e dos que estavam sentados à mesa com ele, ordenou que fosse dada,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 10,
+  "texto": "e mandou decapitar João na prisão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 11,
+  "texto": "A cabeça dele foi trazida num prato e entregue à moça; e ela a levou à sua mãe."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 12,
+  "texto": "Os discípulos dele vieram, pegaram o corpo e o sepultaram. Depois foram e contaram a Jesus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 13,
+  "texto": "Quando Jesus ouviu isso, Ele se retirou dali num barco para um lugar deserto, à parte. Quando as multidões ouviram, O seguiram a pé, vindas das cidades."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 14,
+  "texto": "Jesus saiu e viu uma grande multidão. Ele teve compaixão deles e curou os doentes deles."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 15,
+  "texto": "Quando chegou o fim da tarde, os Seus discípulos se aproximaram Dele, dizendo: “Este lugar é deserto, e a hora já está avançada. Despede as multidões, para que vão aos povoados e comprem comida para si.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 16,
+  "texto": "Mas Jesus disse a eles: “Eles não precisam ir embora. Vocês, deem a eles algo para comer.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 17,
+  "texto": "Eles disseram a Ele: “Nós só temos aqui cinco pães e dois peixes.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 18,
+  "texto": "Ele disse: “Tragam-nos aqui para mim.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 19,
+  "texto": "Ele ordenou que as multidões se sentassem na grama; e pegou os cinco pães e os dois peixes e, olhando para o céu, abençoou, partiu e deu os pães aos discípulos; e os discípulos deram às multidões."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 20,
+  "texto": "Todos comeram e ficaram satisfeitos. Recolheram doze cestos cheios do que sobrou dos pedaços partidos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 21,
+  "texto": "Os que comeram eram cerca de cinco mil homens, além de mulheres e crianças."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 22,
+  "texto": "Logo Jesus fez os discípulos entrarem no barco e irem adiante Dele para o outro lado, enquanto Ele mandava as multidões embora."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 23,
+  "texto": "Depois de mandar as multidões embora, Ele subiu ao monte, sozinho, para orar. Quando chegou o fim da tarde, estava ali só."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 24,
+  "texto": "Mas o barco já estava no meio do mar, castigado pelas ondas, pois o vento era contrário."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 25,
+  "texto": "Na quarta vigília da noite, Jesus foi até eles, andando sobre o mar."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 26,
+  "texto": "Quando os discípulos O viram andando sobre o mar, ficaram perturbados, dizendo: “É um fantasma!” e gritaram de medo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 27,
+  "texto": "Mas logo Jesus falou com eles, dizendo: “Coragem! Sou eu! Não tenham medo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 28,
+  "texto": "Pedro Lhe respondeu e disse: “Senhor, se és Tu, manda que eu vá até Ti sobre as águas.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 29,
+  "texto": "Ele disse: “Venha!” Pedro desceu do barco e andou sobre as águas para ir até Jesus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 30,
+  "texto": "Mas quando viu que o vento estava forte, teve medo e, começando a afundar, gritou: “Senhor, salva-me!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 31,
+  "texto": "Logo Jesus estendeu a Sua mão, o segurou e disse a ele: “Você, de pouca fé, por que duvidou?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 32,
+  "texto": "Quando subiram no barco, o vento cessou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 33,
+  "texto": "Os que estavam no barco se aproximaram, O adoraram e disseram: “Tu és verdadeiramente o Filho de Deus!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 34,
+  "texto": "Quando atravessaram, chegaram à terra de Genesaré."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 35,
+  "texto": "Quando as pessoas daquele lugar O reconheceram, mandaram a toda aquela região ao redor e trouxeram a Ele todos os que estavam doentes;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 14,
+  "vers": 36,
+  "texto": "e Lhe suplicaram que pudessem apenas tocar a borda da Sua veste. Todos os que tocaram nela ficaram curados."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 1,
+  "texto": "Então fariseus e escribas vieram de Jerusalém até Jesus, dizendo:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 2,
+  "texto": "“Por que os Teus discípulos desobedecem à tradição dos anciãos? Pois eles não lavam as mãos quando comem pão.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 3,
+  "texto": "Ele respondeu a eles: “Por que vocês também desobedecem ao mandamento de Deus por causa da tradição de vocês?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 4,
+  "texto": "Pois Deus ordenou: ‘Honre seu pai e sua mãe,’ e: ‘Quem falar mal de pai ou de mãe, que seja morto.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 5,
+  "texto": "Mas vocês dizem: ‘Quem disser a seu pai ou a sua mãe: “Qualquer ajuda que você poderia ter recebido de mim é um presente dedicado a Deus,”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 6,
+  "texto": "ele não honrará seu pai ou sua mãe.’ Vocês anularam o mandamento de Deus por causa da tradição de vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 7,
+  "texto": "Hipócritas! Bem profetizou Isaías sobre vocês, dizendo:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 8,
+  "texto": "‘Este povo se aproxima de mim com a sua boca e me honra com os seus lábios; mas o coração deles está longe de mim."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 9,
+  "texto": "E em vão me adoram, ensinando como doutrina regras feitas por homens.’”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 10,
+  "texto": "Ele chamou a multidão e disse a eles: “Ouçam e entendam."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 11,
+  "texto": "O que entra na boca não contamina o homem; mas o que sai da boca, isso contamina o homem.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 12,
+  "texto": "Então os discípulos vieram e disseram a Ele: “Tu sabes que os fariseus se ofenderam quando ouviram essa palavra?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 13,
+  "texto": "Mas Ele respondeu: “Toda planta que meu Pai celestial não plantou será arrancada pela raiz."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 14,
+  "texto": "Deixem-nos em paz. Eles são guias cegos de cegos. Se um cego guia outro cego, os dois cairão numa cova.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 15,
+  "texto": "Pedro Lhe respondeu: “Explica-nos a parábola.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 16,
+  "texto": "Então Jesus disse: “Vocês também ainda não entendem?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 17,
+  "texto": "Não entendem que tudo o que entra na boca passa para a barriga e depois sai do corpo?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 18,
+  "texto": "Mas as coisas que saem da boca vêm do coração, e elas contaminam o homem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 19,
+  "texto": "Pois do coração vêm maus pensamentos, assassinatos, adultérios, pecados sexuais, roubos, falso testemunho e blasfêmias."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 20,
+  "texto": "Estas são as coisas que contaminam o homem; mas comer com as mãos sem lavar não contamina o homem.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 21,
+  "texto": "Jesus saiu dali e se retirou para a região de Tiro e Sidom."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 22,
+  "texto": "Veja, uma mulher cananeia saiu daquelas fronteiras e clamou, dizendo: “Tem misericórdia de mim, Senhor, Filho de Davi! Minha filha está gravemente possuída por um demônio!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 23,
+  "texto": "Mas Ele não lhe respondeu uma palavra. Os Seus discípulos se aproximaram e Lhe suplicaram, dizendo: “Manda-a embora, pois ela grita atrás de nós.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 24,
+  "texto": "Mas Ele respondeu: “Eu não fui enviado a ninguém, a não ser às ovelhas perdidas da casa de Israel.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 25,
+  "texto": "Mas ela veio, O adorou e disse: “Senhor, ajuda-me.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 26,
+  "texto": "Mas Ele respondeu: “Não é apropriado pegar o pão dos filhos e jogá-lo aos cachorros.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 27,
+  "texto": "Mas ela disse: “Sim, Senhor, mas até os cachorros comem as migalhas que caem da mesa dos seus senhores.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 28,
+  "texto": "Então Jesus respondeu a ela: “Mulher, grande é a sua fé! Que seja feito a você conforme você deseja.” E a filha dela foi curada daquela hora."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 29,
+  "texto": "Jesus partiu dali e chegou perto do mar da Galileia; e subiu ao monte e se sentou ali."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 30,
+  "texto": "Grandes multidões vieram a Ele, trazendo consigo os coxos, cegos, mudos, mutilados e muitos outros, e os colocaram aos Seus pés. Ele os curou,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 31,
+  "texto": "de modo que a multidão se admirou ao ver os mudos falando, os feridos curados, os coxos andando e os cegos vendo — e glorificaram o Deus de Israel."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 32,
+  "texto": "Jesus chamou os Seus discípulos e disse: “Tenho compaixão da multidão, porque já faz três dias que estão comigo e não têm nada para comer. Não quero mandá-los embora em jejum, senão podem desmaiar no caminho.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 33,
+  "texto": "Os discípulos disseram a Ele: “De onde poderíamos conseguir tantos pães num lugar deserto para saciar uma multidão tão grande?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 34,
+  "texto": "Jesus disse a eles: “Quantos pães vocês têm?” Eles disseram: “Sete e alguns peixinhos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 35,
+  "texto": "Ele ordenou que a multidão se sentasse no chão;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 36,
+  "texto": "e pegou os sete pães e os peixes. Deu graças e os partiu, e deu aos discípulos, e os discípulos às multidões."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 37,
+  "texto": "Todos comeram e ficaram satisfeitos. Recolheram sete cestos cheios dos pedaços partidos que sobraram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 38,
+  "texto": "Os que comeram eram quatro mil homens, além de mulheres e crianças."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 15,
+  "vers": 39,
+  "texto": "Então Ele mandou embora as multidões, entrou no barco e chegou às fronteiras de Magdala."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 1,
+  "texto": "Os fariseus e saduceus vieram e, testando-O, pediram a Ele que mostrasse a eles um sinal do céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 2,
+  "texto": "Mas Ele respondeu a eles: “Quando é fim da tarde, vocês dizem: ‘Vai fazer tempo bom, pois o céu está vermelho.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 3,
+  "texto": "De manhã: ‘Hoje vai fazer tempo ruim, pois o céu está vermelho e ameaçador.’ Hipócritas! Vocês sabem discernir a aparência do céu, mas não conseguem discernir os sinais dos tempos!"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 4,
+  "texto": "Uma geração má e adúltera procura um sinal, e nenhum sinal será dado a ela, exceto o sinal do profeta Jonas.” Ele os deixou e foi embora."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 5,
+  "texto": "Os discípulos chegaram ao outro lado e tinham esquecido de levar pão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 6,
+  "texto": "Jesus disse a eles: “Fiquem atentos e tenham cuidado com o fermento dos fariseus e saduceus.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 7,
+  "texto": "Eles raciocinavam entre si, dizendo: “Não trouxemos pão.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 8,
+  "texto": "Jesus, percebendo isso, disse: “Por que vocês raciocinam entre si, vocês de pouca fé, porque não trouxeram pão?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 9,
+  "texto": "Vocês ainda não percebem nem se lembram dos cinco pães para os cinco mil, e quantos cestos vocês recolheram,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 10,
+  "texto": "ou dos sete pães para os quatro mil, e quantos cestos vocês recolheram?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 11,
+  "texto": "Como é que vocês não percebem que eu não falei a vocês a respeito de pão? Mas tenham cuidado com o fermento dos fariseus e saduceus.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 12,
+  "texto": "Então entenderam que Ele não disse a eles para terem cuidado com o fermento de pão, mas com o ensino dos fariseus e saduceus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 13,
+  "texto": "Quando Jesus chegou às regiões de Cesareia de Filipe, perguntou aos Seus discípulos, dizendo: “Quem os homens dizem que eu, o Filho do Homem, sou?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 14,
+  "texto": "Eles disseram: “Alguns dizem João Batista, outros, Elias, e outros, Jeremias ou um dos profetas.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 15,
+  "texto": "Ele disse a eles: “Mas quem vocês dizem que eu sou?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 16,
+  "texto": "Simão Pedro respondeu: “Tu és o Cristo, o Filho do Deus vivo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 17,
+  "texto": "Jesus respondeu a ele: “Feliz é você, Simão Barjonas, pois carne e sangue não revelaram isto a você, mas meu Pai, que está no céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 18,
+  "texto": "Eu também digo a você que você é Pedro, e sobre esta rocha edificarei a minha igreja, e as portas do Hades não prevalecerão contra ela."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 19,
+  "texto": "Eu darei a você as chaves do Reino dos Céus, e tudo o que você ligar na terra terá sido ligado no céu; e tudo o que você soltar na terra terá sido solto no céu.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 20,
+  "texto": "Então Ele ordenou aos discípulos que não contassem a ninguém que Ele era Jesus, o Cristo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 21,
+  "texto": "Desde aquele tempo, Jesus começou a mostrar aos Seus discípulos que Ele tinha de ir a Jerusalém e sofrer muitas coisas da parte dos anciãos, dos chefes dos sacerdotes e dos escribas, ser morto e, no terceiro dia, ser ressuscitado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 22,
+  "texto": "Pedro O levou à parte e começou a repreendê-Lo, dizendo: “Que isso esteja longe de Ti, Senhor! Isto nunca será feito a Ti.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 23,
+  "texto": "Mas Ele se virou e disse a Pedro: “Vá para trás de mim, Satanás! Você é uma pedra de tropeço para mim, pois você não está pondo a mente nas coisas de Deus, mas nas coisas dos homens.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 24,
+  "texto": "Então Jesus disse aos Seus discípulos: “Se alguém deseja vir após mim, negue a si mesmo, tome a sua cruz e siga-me."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 25,
+  "texto": "Pois quem deseja salvar a sua vida vai perdê-la, e quem perder a sua vida por causa de mim vai encontrá-la."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 26,
+  "texto": "Pois que lucro terá um homem se ganhar o mundo inteiro e perder a sua vida? Ou o que um homem dará em troca da sua vida?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 27,
+  "texto": "Pois o Filho do Homem virá na glória do Seu Pai, com os Seus anjos, e então dará a cada um conforme as suas obras."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 16,
+  "vers": 28,
+  "texto": "Com toda a certeza eu digo a vocês: há alguns que estão aqui em pé que de modo nenhum provarão a morte até verem o Filho do Homem vindo no Seu Reino.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 1,
+  "texto": "Depois de seis dias, Jesus levou consigo Pedro, Tiago e João, irmão dele, e os levou a um monte alto, sozinhos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 2,
+  "texto": "Ele foi transformado diante deles. O Seu rosto brilhou como o sol, e as Suas vestes ficaram brancas como a luz."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 3,
+  "texto": "Veja, Moisés e Elias apareceram a eles, conversando com Ele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 4,
+  "texto": "Pedro respondeu e disse a Jesus: “Senhor, é bom estarmos aqui. Se Tu queres, façamos aqui três tendas: uma para Ti, uma para Moisés e uma para Elias.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 5,
+  "texto": "Enquanto Ele ainda falava, veja, uma nuvem brilhante os cobriu com sua sombra. Veja, uma voz saiu da nuvem, dizendo: “Este é o meu Filho amado, em quem eu me agrado. Ouçam-No.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 6,
+  "texto": "Quando os discípulos ouviram isso, caíram com o rosto no chão e ficaram com muito medo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 7,
+  "texto": "Jesus se aproximou, tocou neles e disse: “Levantem-se e não tenham medo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 8,
+  "texto": "Levantando os olhos, não viram ninguém, a não ser Jesus sozinho."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 9,
+  "texto": "Quando desciam do monte, Jesus ordenou a eles, dizendo: “Não contem a ninguém o que vocês viram, até que o Filho do Homem tenha ressuscitado dos mortos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 10,
+  "texto": "Os Seus discípulos Lhe perguntaram, dizendo: “Então por que os escribas dizem que Elias deve vir primeiro?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 11,
+  "texto": "Jesus respondeu a eles: “De fato, Elias vem primeiro e restaurará todas as coisas;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 12,
+  "texto": "mas eu digo a vocês que Elias já veio, e eles não o reconheceram, mas fizeram com ele tudo o que quiseram. Assim também o Filho do Homem sofrerá da parte deles.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 13,
+  "texto": "Então os discípulos entenderam que Ele falou a eles de João Batista."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 14,
+  "texto": "Quando chegaram à multidão, um homem se aproximou Dele, ajoelhando-se diante Dele e dizendo:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 15,
+  "texto": "“Senhor, tem misericórdia do meu filho, pois ele é epiléptico e sofre muito; pois muitas vezes cai no fogo e muitas vezes na água."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 16,
+  "texto": "Então eu o trouxe aos Teus discípulos, e eles não puderam curá-lo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 17,
+  "texto": "Jesus respondeu: “Geração sem fé e perversa! Até quando eu estarei com vocês? Até quando eu suportarei vocês? Tragam-no aqui para mim.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 18,
+  "texto": "Jesus repreendeu o demônio, e ele saiu dele, e o menino foi curado daquela hora."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 19,
+  "texto": "Então os discípulos se aproximaram de Jesus em particular e disseram: “Por que não conseguimos expulsá-lo?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 20,
+  "texto": "Ele disse a eles: “Por causa da incredulidade de vocês. Pois com toda a certeza eu digo a vocês, se vocês têm fé como um grão de mostarda, dirão a este monte: ‘Mude-se daqui para lá,’ e ele se mudará; e nada será impossível para vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 21,
+  "texto": "Mas esta espécie não sai, a não ser por oração e jejum.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 22,
+  "texto": "Enquanto estavam na Galileia, Jesus disse a eles: “O Filho do Homem está prestes a ser entregue nas mãos de homens,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 23,
+  "texto": "e eles O matarão, e no terceiro dia Ele será ressuscitado.” Eles ficaram extremamente tristes."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 24,
+  "texto": "Quando chegaram a Cafarnaum, os que cobravam as moedas de didracma vieram a Pedro e disseram: “O Mestre de vocês não paga o didracma?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 25,
+  "texto": "Ele disse: “Sim.” Quando ele entrou em casa, Jesus Se adiantou a ele, dizendo: “O que você acha, Simão? De quem os reis da terra recebem pedágio ou tributo? De seus filhos ou dos estranhos?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 26,
+  "texto": "Pedro disse a Ele: “Dos estranhos.” Jesus disse a ele: “Portanto os filhos estão isentos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 17,
+  "vers": 27,
+  "texto": "Mas, para que não os façamos tropeçar, vá ao mar, lance um anzol e pegue o primeiro peixe que subir. Quando você abrir a boca dele, vai encontrar uma moeda estáter. Pegue-a e dê a eles por mim e por você.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 1,
+  "texto": "Naquela hora os discípulos vieram a Jesus, dizendo: “Quem então é o maior no Reino dos Céus?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 2,
+  "texto": "Jesus chamou para junto de Si uma criancinha e a colocou no meio deles"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 3,
+  "texto": "e disse: “Com toda a certeza eu digo a vocês: se vocês não se converterem e se tornarem como criancinhas, de modo nenhum entrarão no Reino dos Céus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 4,
+  "texto": "Portanto, quem se humilhar como esta criancinha, esse é o maior no Reino dos Céus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 5,
+  "texto": "Quem receber uma criancinha assim em meu nome recebe a mim,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 6,
+  "texto": "mas quem fizer tropeçar um destes pequeninos que creem em mim, seria melhor para ele que uma enorme pedra de moinho fosse pendurada no seu pescoço e que ele fosse afundado nas profundezas do mar."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 7,
+  "texto": "“Ai do mundo por causa das ocasiões de tropeço! Pois é preciso que as ocasiões venham, mas ai daquela pessoa por quem a ocasião vem!"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 8,
+  "texto": "Se a sua mão ou o seu pé faz você tropeçar, corte-o e lance-o para longe de você. É melhor para você entrar na vida mutilado ou aleijado, do que, tendo duas mãos ou dois pés, ser lançado no fogo eterno."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 9,
+  "texto": "Se o seu olho faz você tropeçar, arranque-o e lance-o para longe de você. É melhor para você entrar na vida com um olho só, do que, tendo dois olhos, ser lançado na Geena de fogo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 10,
+  "texto": "Vejam que vocês não desprezem um destes pequeninos, pois eu digo a vocês que no céu os anjos deles sempre veem a face do meu Pai que está no céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 11,
+  "texto": "Pois o Filho do Homem veio para salvar o que estava perdido."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 12,
+  "texto": "“O que vocês acham? Se um homem tem cem ovelhas, e uma delas se desgarra, ele não deixa as noventa e nove, vai aos montes e procura a que se desgarrou?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 13,
+  "texto": "Se ele a encontra, com toda a certeza eu digo a vocês, ele se alegra mais por ela do que pelas noventa e nove que não se desgarraram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 14,
+  "texto": "Do mesmo modo, não é a vontade do Pai de vocês, que está no céu, que um destes pequeninos se perca."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 15,
+  "texto": "“Se o seu irmão pecar contra você, vá, mostre a ele a falta dele, entre você e ele a sós. Se ele ouvir você, você ganhou de volta o seu irmão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 16,
+  "texto": "Mas se ele não ouvir, leve com você mais um ou dois, para que pela boca de duas ou três testemunhas toda palavra seja estabelecida."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 17,
+  "texto": "Se ele se recusar a ouvi-los, conte à igreja. Se ele se recusar a ouvir também a igreja, que seja para você como um gentio ou um cobrador de impostos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 18,
+  "texto": "Com toda a certeza eu digo a vocês: tudo o que vocês ligarem na terra terá sido ligado no céu, e tudo o que vocês soltarem na terra terá sido solto no céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 19,
+  "texto": "De novo, com certeza eu digo a vocês que, se dois de vocês concordarem na terra sobre qualquer coisa que pedirem, isso será feito para eles pelo meu Pai que está no céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 20,
+  "texto": "Pois onde dois ou três estão reunidos em meu nome, ali eu estou no meio deles.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 21,
+  "texto": "Então Pedro se aproximou e disse a Ele: “Senhor, quantas vezes meu irmão pecará contra mim e eu o perdoarei? Até sete vezes?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 22,
+  "texto": "Jesus disse a ele: “Eu não digo a você até sete vezes, mas até setenta vezes sete."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 23,
+  "texto": "Portanto o Reino dos Céus é como um certo rei que queria acertar contas com os seus servos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 24,
+  "texto": "Quando começou a acertar, foi trazido a ele um que lhe devia dez mil talentos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 25,
+  "texto": "Mas, como ele não podia pagar, o seu senhor mandou que fosse vendido, com a sua mulher, os seus filhos e tudo o que tinha, e que o pagamento fosse feito."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 26,
+  "texto": "O servo, portanto, caiu e se ajoelhou diante dele, dizendo: ‘Senhor, tenha paciência comigo, e eu pagarei tudo ao senhor!’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 27,
+  "texto": "O senhor daquele servo, movido de compaixão, o soltou e perdoou a ele a dívida."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 28,
+  "texto": "“Mas aquele servo saiu e encontrou um dos seus companheiros servos que lhe devia cem denários, e o agarrou e o apertou pela garganta, dizendo: ‘Pague o que você me deve!’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 29,
+  "texto": "“Então o seu companheiro servo caiu aos pés dele e suplicou, dizendo: ‘Tenha paciência comigo, e eu pagarei a você!’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 30,
+  "texto": "Ele não quis, mas foi e o lançou na prisão até que pagasse o que era devido."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 31,
+  "texto": "Quando os seus companheiros servos viram o que foi feito, ficaram extremamente tristes, e vieram e contaram ao seu senhor tudo o que foi feito."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 32,
+  "texto": "Então o seu senhor o chamou e disse a ele: ‘Servo mau! Eu perdoei a você toda aquela dívida porque você me suplicou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 33,
+  "texto": "Você também não deveria ter tido misericórdia do seu companheiro servo, assim como eu tive misericórdia de você?’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 34,
+  "texto": "O seu senhor ficou irado e o entregou aos atormentadores até que pagasse tudo o que lhe era devido."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 18,
+  "vers": 35,
+  "texto": "Assim também o meu Pai celestial fará com vocês, se cada um de vocês não perdoar o seu irmão, dos seus corações, as más ações dele.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 1,
+  "texto": "Quando Jesus terminou estas palavras, Ele partiu da Galileia e chegou às fronteiras da Judeia, além do Jordão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 2,
+  "texto": "Grandes multidões O seguiram, e Ele as curou ali."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 3,
+  "texto": "Fariseus se aproximaram Dele, testando-O e dizendo: “É permitido a um homem se divorciar da sua mulher por qualquer motivo?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 4,
+  "texto": "Ele respondeu: “Vocês não leram que aquele que os fez desde o princípio os fez homem e mulher,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 5,
+  "texto": "e disse: ‘Por esta razão o homem deixará seu pai e sua mãe, e se unirá à sua mulher; e os dois se tornarão uma só carne’?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 6,
+  "texto": "De modo que já não são dois, mas uma só carne. Portanto, o que Deus juntou, que o homem não separe.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 7,
+  "texto": "Eles perguntaram a Ele: “Então por que Moisés mandou que déssemos a ela uma certidão de divórcio e nos divorciássemos dela?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 8,
+  "texto": "Ele disse a eles: “Moisés, por causa da dureza dos corações de vocês, permitiu que vocês se divorciassem das suas mulheres, mas desde o princípio não foi assim."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 9,
+  "texto": "Eu digo a vocês que quem se divorciar da sua mulher, exceto por imoralidade sexual, e se casar com outra, comete adultério; e quem se casa com ela quando ela está divorciada comete adultério.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 10,
+  "texto": "Os Seus discípulos disseram a Ele: “Se este é o caso do homem com a sua mulher, não convém casar.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 11,
+  "texto": "Mas Ele disse a eles: “Nem todos os homens podem receber esta palavra, mas somente aqueles a quem é dado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 12,
+  "texto": "Pois há eunucos que nasceram assim desde o ventre da mãe, e há eunucos que foram feitos eunucos por homens; e há eunucos que se fizeram eunucos por causa do Reino dos Céus. Quem é capaz de receber isto, que receba.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 13,
+  "texto": "Então trouxeram a Ele criancinhas para que Ele pusesse as mãos sobre elas e orasse; e os discípulos as repreenderam."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 14,
+  "texto": "Mas Jesus disse: “Deixem as criancinhas, e não as impeçam de vir a mim; pois o Reino dos Céus pertence aos que são como estas.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 15,
+  "texto": "Ele pôs as mãos sobre elas e partiu dali."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 16,
+  "texto": "Veja, um veio a Ele e disse: “Bom Mestre, que coisa boa eu farei, para que eu tenha a vida eterna?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 17,
+  "texto": "Ele disse a ele: “Por que você me chama de bom? Ninguém é bom, a não ser um só, isto é, Deus. Mas se você quer entrar na vida, guarde os mandamentos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 18,
+  "texto": "Ele disse a Ele: “Quais?” Jesus disse: “‘Você não matará.’ ‘Você não cometerá adultério.’ ‘Você não roubará.’ ‘Você não dará falso testemunho.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 19,
+  "texto": "‘Honre seu pai e sua mãe.’ E: ‘Você amará o seu próximo como a si mesmo.’”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 20,
+  "texto": "O jovem disse a Ele: “Todas essas coisas eu tenho observado desde a minha juventude. O que ainda me falta?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 21,
+  "texto": "Jesus disse a ele: “Se você quer ser perfeito, vá, venda o que você tem e dê aos pobres, e você terá tesouro no céu; e venha, siga-me.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 22,
+  "texto": "Mas quando o jovem ouviu isso, foi embora triste, pois era alguém que tinha grandes posses."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 23,
+  "texto": "Jesus disse aos Seus discípulos: “Com toda a certeza eu digo a vocês: um homem rico entrará no Reino dos Céus com dificuldade."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 24,
+  "texto": "De novo eu digo a vocês: é mais fácil um camelo passar pelo olho de uma agulha do que um homem rico entrar no Reino de Deus.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 25,
+  "texto": "Quando os discípulos ouviram isso, ficaram extremamente admirados, dizendo: “Então quem pode ser salvo?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 26,
+  "texto": "Olhando para eles, Jesus disse: “Para os homens isso é impossível, mas para Deus todas as coisas são possíveis.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 27,
+  "texto": "Então Pedro respondeu: “Veja, nós deixamos tudo e Te seguimos. O que, então, teremos?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 28,
+  "texto": "Jesus disse a eles: “Com toda a certeza eu digo a vocês que vocês que me seguiram, na regeneração, quando o Filho do Homem se sentar no trono da Sua glória, vocês também se sentarão em doze tronos, julgando as doze tribos de Israel."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 29,
+  "texto": "Todo aquele que deixou casas, ou irmãos, ou irmãs, ou pai, ou mãe, ou mulher, ou filhos, ou terras, por causa do meu nome, receberá cem vezes e herdará a vida eterna."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 19,
+  "vers": 30,
+  "texto": "Mas muitos que são os primeiros serão os últimos, e os que são os últimos serão os primeiros."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 1,
+  "texto": "“Pois o Reino dos Céus é como um homem que era o senhor de uma casa, que saiu de manhã cedo para contratar trabalhadores para a sua vinha."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 2,
+  "texto": "Quando combinou com os trabalhadores um denário por dia, os mandou para a sua vinha."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 3,
+  "texto": "Saiu por volta da terceira hora e viu outros parados, ociosos, na praça."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 4,
+  "texto": "Disse a eles: ‘Vocês também vão para a vinha, e o que for justo eu darei a vocês.’ E eles seguiram o seu caminho."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 5,
+  "texto": "De novo saiu por volta da sexta e da nona hora, e fez o mesmo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 6,
+  "texto": "Por volta da décima primeira hora saiu e encontrou outros parados, ociosos. Disse a eles: ‘Por que vocês ficam parados aqui o dia inteiro, ociosos?’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 7,
+  "texto": "“Eles disseram a ele: ‘Porque ninguém nos contratou.’ “Ele disse a eles: ‘Vocês também vão para a vinha, e vocês receberão o que for justo.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 8,
+  "texto": "“Quando chegou o fim da tarde, o senhor da vinha disse ao seu administrador: ‘Chame os trabalhadores e pague a eles o salário, começando dos últimos até os primeiros.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 9,
+  "texto": "“Quando vieram os que foram contratados por volta da décima primeira hora, cada um recebeu um denário."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 10,
+  "texto": "Quando vieram os primeiros, supuseram que receberiam mais; e igualmente cada um deles recebeu um denário."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 11,
+  "texto": "Quando o receberam, murmuraram contra o senhor da casa,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 12,
+  "texto": "dizendo: ‘Estes últimos gastaram uma hora, e o senhor os fez iguais a nós, que suportamos o peso do dia e o calor ardente!’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 13,
+  "texto": "“Mas ele respondeu a um deles: ‘Amigo, não estou fazendo mal nenhum a você. Você não combinou comigo um denário?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 14,
+  "texto": "Pegue o que é seu e vá embora. É meu desejo dar a este último tanto quanto a você."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 15,
+  "texto": "Não é permitido a mim fazer o que eu quero com o que é meu? Ou o seu olho é mau porque eu sou bom?’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 16,
+  "texto": "Assim os últimos serão primeiros, e os primeiros, últimos. Pois muitos são chamados, mas poucos são escolhidos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 17,
+  "texto": "Quando Jesus ia subindo para Jerusalém, chamou à parte os doze discípulos e, no caminho, disse a eles:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 18,
+  "texto": "“Veja, estamos subindo para Jerusalém, e o Filho do Homem será entregue aos chefes dos sacerdotes e escribas, e eles O condenarão à morte,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 19,
+  "texto": "e O entregarão aos gentios para zombarem, para açoitarem e para crucificarem; e no terceiro dia Ele será ressuscitado.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 20,
+  "texto": "Então a mãe dos filhos de Zebedeu veio a Ele com os seus filhos, ajoelhando-se e pedindo a Ele uma certa coisa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 21,
+  "texto": "Ele disse a ela: “O que você quer?” Ela disse a Ele: “Manda que estes, meus dois filhos, se sentem, um à Tua mão direita e um à Tua mão esquerda, no Teu Reino.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 22,
+  "texto": "Mas Jesus respondeu: “Vocês não sabem o que estão pedindo. Vocês podem beber o cálice que eu estou prestes a beber e ser batizados com o batismo com que eu sou batizado?” Eles disseram a Ele: “Podemos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 23,
+  "texto": "Ele disse a eles: “De fato vocês beberão o meu cálice e serão batizados com o batismo com que eu sou batizado; mas sentar à minha mão direita e à minha mão esquerda não é meu para dar, mas é para aqueles para quem foi preparado pelo meu Pai.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 24,
+  "texto": "Quando os dez ouviram, ficaram indignados com os dois irmãos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 25,
+  "texto": "Mas Jesus os chamou e disse: “Vocês sabem que os governantes das nações dominam sobre elas, e os seus grandes exercem autoridade sobre elas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 26,
+  "texto": "Não será assim entre vocês; mas quem desejar tornar-se grande entre vocês será servo de vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 27,
+  "texto": "Quem desejar ser o primeiro entre vocês será servo de vocês,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 28,
+  "texto": "assim como o Filho do Homem não veio para ser servido, mas para servir e para dar a Sua vida em resgate por muitos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 29,
+  "texto": "Quando saíam de Jericó, uma grande multidão O seguiu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 30,
+  "texto": "Veja, dois cegos sentados à beira do caminho, quando ouviram que Jesus estava passando, gritaram: “Senhor, tem misericórdia de nós, Filho de Davi!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 31,
+  "texto": "A multidão os repreendeu, dizendo que ficassem quietos, mas eles gritaram ainda mais: “Senhor, tem misericórdia de nós, Filho de Davi!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 32,
+  "texto": "Jesus parou, chamou-os e perguntou: “O que vocês querem que eu faça por vocês?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 33,
+  "texto": "Eles disseram a Ele: “Senhor, que os nossos olhos sejam abertos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 20,
+  "vers": 34,
+  "texto": "Jesus, movido de compaixão, tocou os olhos deles; e logo os olhos deles recobraram a visão, e eles O seguiram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 1,
+  "texto": "Quando chegaram perto de Jerusalém e vieram a Betfagé, ao Monte das Oliveiras, então Jesus enviou dois discípulos,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 2,
+  "texto": "dizendo a eles: “Vão ao povoado que está em frente a vocês, e logo vocês vão encontrar uma jumenta amarrada, e um jumentinho com ela. Soltem-nos e tragam-nos para mim."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 3,
+  "texto": "Se alguém disser alguma coisa a vocês, vocês dirão: ‘O Senhor precisa deles’, e logo Ele os enviará.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 4,
+  "texto": "Tudo isso aconteceu para que se cumprisse o que foi dito por meio do profeta, dizendo:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 5,
+  "texto": "“Digam à filha de Sião: Vejam, o seu Rei vem a vocês, humilde, e montado num jumento, num jumentinho, filhote de jumento.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 6,
+  "texto": "Os discípulos foram e fizeram exatamente como Jesus ordenou a eles,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 7,
+  "texto": "e trouxeram a jumenta e o jumentinho e puseram as suas roupas sobre eles; e Ele se sentou sobre eles."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 8,
+  "texto": "Uma multidão muito grande estendeu as suas roupas na estrada. Outros cortaram ramos das árvores e os estenderam na estrada."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 9,
+  "texto": "As multidões que iam à frente Dele, e as que seguiam, não paravam de gritar: “Hosana ao Filho de Davi! Bendito é o que vem em nome do Senhor! Hosana nas alturas!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 10,
+  "texto": "Quando Ele entrou em Jerusalém, toda a cidade se agitou, dizendo: “Quem é este?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 11,
+  "texto": "As multidões diziam: “Este é o profeta, Jesus, de Nazaré da Galileia.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 12,
+  "texto": "Jesus entrou no templo de Deus e expulsou todos os que vendiam e compravam no templo, e derrubou as mesas dos cambistas e os bancos dos que vendiam as pombas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 13,
+  "texto": "Ele disse a eles: “Está escrito: ‘A minha casa será chamada casa de oração’, mas vocês fizeram dela um covil de ladrões!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 14,
+  "texto": "Os coxos e os cegos vieram a Ele no templo, e Ele os curou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 15,
+  "texto": "Mas quando os chefes dos sacerdotes e os escribas viram as coisas maravilhosas que Ele fazia, e as crianças que gritavam no templo e diziam: “Hosana ao Filho de Davi!”, ficaram indignados,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 16,
+  "texto": "e disseram a Ele: “Tu ouves o que estes estão dizendo?” Jesus disse a eles: “Sim. Vocês nunca leram: ‘Da boca de crianças e de bebês de peito Tu aperfeiçoaste o louvor’?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 17,
+  "texto": "Ele os deixou e saiu da cidade para Betânia, e acampou ali."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 18,
+  "texto": "Ora, de manhã, quando voltava para a cidade, Ele teve fome."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 19,
+  "texto": "Vendo uma figueira à beira da estrada, Ele foi até ela e não encontrou nada nela, a não ser folhas. Disse a ela: “Que não haja fruto de você para sempre!” Logo a figueira secou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 20,
+  "texto": "Quando os discípulos viram isso, ficaram admirados, dizendo: “Como foi que a figueira secou logo?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 21,
+  "texto": "Jesus respondeu a eles: “Com toda a certeza eu digo a vocês: se vocês tiverem fé e não duvidarem, não só farão o que foi feito à figueira, mas até se dissessem a este monte: ‘Seja levantado e lançado ao mar’, isso seria feito."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 22,
+  "texto": "Todas as coisas, tudo o que vocês pedirem em oração, crendo, vocês receberão.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 23,
+  "texto": "Quando Ele entrou no templo, os chefes dos sacerdotes e os anciãos do povo vieram a Ele enquanto Ele ensinava, e disseram: “Com que autoridade Tu fazes estas coisas? Quem Te deu esta autoridade?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 24,
+  "texto": "Jesus respondeu a eles: “Eu também farei a vocês uma pergunta, e se vocês me disserem a resposta, eu igualmente direi a vocês com que autoridade faço estas coisas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 25,
+  "texto": "O batismo de João, de onde era? Do céu ou dos homens?” Eles raciocinavam entre si, dizendo: “Se dissermos: ‘Do céu’, Ele nos perguntará: ‘Então por que vocês não creram nele?’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 26,
+  "texto": "Mas se dissermos: ‘Dos homens’, temos medo da multidão, pois todos têm João como profeta.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 27,
+  "texto": "Eles responderam a Jesus e disseram: “Não sabemos.” Ele também disse a eles: “Nem eu direi a vocês com que autoridade faço estas coisas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 28,
+  "texto": "Mas o que vocês acham? Um homem tinha dois filhos, e chegou ao primeiro e disse: ‘Filho, vá trabalhar hoje na minha vinha.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 29,
+  "texto": "Ele respondeu: ‘Não vou’, mas depois mudou de ideia e foi."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 30,
+  "texto": "Chegou ao segundo e disse a mesma coisa. Ele respondeu: ‘Eu vou, senhor’, mas não foi."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 31,
+  "texto": "Qual dos dois fez a vontade do pai?” Eles disseram a Ele: “O primeiro.” Jesus disse a eles: “Com toda a certeza eu digo a vocês que os cobradores de impostos e as prostitutas estão entrando no Reino de Deus antes de vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 32,
+  "texto": "Pois João veio a vocês no caminho da justiça, e vocês não creram nele; mas os cobradores de impostos e as prostitutas creram nele. Quando vocês viram isso, nem mesmo depois se arrependeram, para que cressem nele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 33,
+  "texto": "“Ouçam outra parábola. Havia um homem que era senhor de uma casa, que plantou uma vinha, pôs uma cerca ao redor dela, cavou nela um lagar, construiu uma torre, arrendou-a a agricultores e foi para outro país."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 34,
+  "texto": "Quando se aproximou a estação do fruto, enviou os seus servos aos agricultores para receber o seu fruto."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 35,
+  "texto": "Os agricultores pegaram os servos dele, espancaram um, mataram outro e apedrejaram outro."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 36,
+  "texto": "De novo, enviou outros servos, mais do que os primeiros; e eles os trataram do mesmo modo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 37,
+  "texto": "Mas depois enviou a eles o seu filho, dizendo: ‘Eles respeitarão o meu filho.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 38,
+  "texto": "Mas os agricultores, quando viram o filho, disseram entre si: ‘Este é o herdeiro. Venham, vamos matá-lo e tomar a herança dele.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 39,
+  "texto": "Então o pegaram, o jogaram para fora da vinha e depois o mataram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 40,
+  "texto": "Portanto, quando vier o senhor da vinha, o que ele fará com aqueles agricultores?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 41,
+  "texto": "Eles disseram a Ele: “Ele destruirá miseravelmente aqueles homens miseráveis e arrendará a vinha a outros agricultores, que darão a ele o fruto na sua estação.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 42,
+  "texto": "Jesus disse a eles: “Vocês nunca leram nas Escrituras: ‘A pedra que os construtores rejeitaram foi feita a cabeça do canto. Isso veio do Senhor. É maravilhoso aos nossos olhos’?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 43,
+  "texto": "“Por isso eu digo a vocês: o Reino de Deus será tirado de vocês e será dado a uma nação que produz o seu fruto."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 44,
+  "texto": "Quem cair sobre esta pedra será despedaçado, mas aquele sobre quem ela cair, ela o espalhará como pó.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 45,
+  "texto": "Quando os chefes dos sacerdotes e os fariseus ouviram as parábolas Dele, perceberam que Ele falava deles."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 21,
+  "vers": 46,
+  "texto": "Quando procuravam prendê-Lo, tiveram medo das multidões, porque consideravam que Ele era um profeta."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 1,
+  "texto": "Jesus respondeu e falou a eles de novo em parábolas, dizendo:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 2,
+  "texto": "“O Reino dos Céus é como um certo rei, que fez uma festa de casamento para o seu filho,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 3,
+  "texto": "e enviou os seus servos para chamar os que foram convidados para a festa de casamento, mas eles não quiseram vir."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 4,
+  "texto": "De novo enviou outros servos, dizendo: ‘Digam aos convidados: “Olhem, eu preparei o meu jantar. Os meus bois e os meus animais gordos foram mortos, e tudo está pronto. Venham à festa de casamento!”’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 5,
+  "texto": "Mas eles não deram importância e seguiram os seus caminhos, um para a sua própria fazenda, outro para as suas mercadorias;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 6,
+  "texto": "e os outros agarraram os servos dele, trataram-nos de modo vergonhoso e os mataram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 7,
+  "texto": "Quando o rei ouviu isso, ficou furioso, e enviou os seus exércitos, destruiu aqueles assassinos e queimou a cidade deles."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 8,
+  "texto": "“Então ele disse aos seus servos: ‘O casamento está pronto, mas os que foram convidados não eram dignos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 9,
+  "texto": "Portanto, vão aos cruzamentos das estradas, e a todos que vocês encontrarem, convidem para a festa de casamento.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 10,
+  "texto": "Aqueles servos saíram para as estradas e reuniram todos os que encontraram, tanto maus como bons. O casamento ficou cheio de convidados."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 11,
+  "texto": "“Mas quando o rei entrou para ver os convidados, viu ali um homem que não estava com roupa de casamento,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 12,
+  "texto": "e disse a ele: ‘Amigo, como você entrou aqui sem estar com roupa de casamento?’ Ele ficou sem palavras."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 13,
+  "texto": "Então o rei disse aos servos: ‘Amarrem-no de mãos e pés, levem-no embora e joguem-no nas trevas de fora. É ali que haverá o choro e o ranger de dentes.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 14,
+  "texto": "Pois muitos são chamados, mas poucos escolhidos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 15,
+  "texto": "Então os fariseus foram e se aconselharam sobre como poderiam pegá-Lo numa armadilha na Sua fala."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 16,
+  "texto": "Enviaram a Ele os seus discípulos, junto com os herodianos, dizendo: “Mestre, sabemos que Tu és sincero e ensinas o caminho de Deus na verdade, não importa a quem ensines; pois Tu não és parcial com ninguém."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 17,
+  "texto": "Dize-nos, portanto, o que Tu achas: é permitido pagar impostos a César, ou não?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 18,
+  "texto": "Mas Jesus percebeu a maldade deles e disse: “Por que vocês me testam, hipócritas?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 19,
+  "texto": "Mostrem-me a moeda do imposto.” Eles trouxeram a Ele um denário."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 20,
+  "texto": "Ele perguntou a eles: “De quem é esta imagem e esta inscrição?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 21,
+  "texto": "Eles disseram a Ele: “De César.” Então Ele disse a eles: “Deem, portanto, a César as coisas que são de César, e a Deus as coisas que são de Deus.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 22,
+  "texto": "Quando ouviram isso, ficaram admirados, e O deixaram e foram embora."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 23,
+  "texto": "Naquele dia vieram a Ele saduceus (os que dizem que não há ressurreição). Eles perguntaram a Ele,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 24,
+  "texto": "dizendo: “Mestre, Moisés disse: ‘Se um homem morrer sem ter filhos, o irmão dele se casará com a mulher dele e dará descendência ao seu irmão.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 25,
+  "texto": "Ora, havia entre nós sete irmãos. O primeiro se casou e morreu, e, não tendo deixado descendência, deixou a sua mulher para o seu irmão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 26,
+  "texto": "Do mesmo modo, o segundo também, e o terceiro, até o sétimo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 27,
+  "texto": "Depois de todos eles, a mulher morreu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 28,
+  "texto": "Na ressurreição, portanto, de qual dos sete ela será mulher? Pois todos eles a tiveram.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 29,
+  "texto": "Mas Jesus respondeu a eles: “Vocês estão enganados, não conhecendo as Escrituras nem o poder de Deus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 30,
+  "texto": "Pois na ressurreição eles nem se casam nem são dados em casamento, mas são como os anjos de Deus no céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 31,
+  "texto": "Mas a respeito da ressurreição dos mortos, vocês não leram o que foi dito a vocês por Deus, dizendo:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 32,
+  "texto": "‘Eu sou o Deus de Abraão, o Deus de Isaque e o Deus de Jacó’? Deus não é o Deus dos mortos, mas dos vivos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 33,
+  "texto": "Quando as multidões ouviram isso, ficaram admiradas com o ensino Dele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 34,
+  "texto": "Mas os fariseus, quando ouviram que Ele tinha calado os saduceus, se reuniram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 35,
+  "texto": "Um deles, um especialista na Lei, fez uma pergunta a Ele, para testá-Lo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 36,
+  "texto": "“Mestre, qual é o maior mandamento na Lei?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 37,
+  "texto": "Jesus disse a ele: “‘Você amará o Senhor, seu Deus, com todo o seu coração, com toda a sua alma e com toda a sua mente.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 38,
+  "texto": "Este é o primeiro e grande mandamento."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 39,
+  "texto": "O segundo é semelhante a este: ‘Você amará o seu próximo como a si mesmo.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 40,
+  "texto": "Toda a Lei e os profetas dependem destes dois mandamentos.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 41,
+  "texto": "Ora, enquanto os fariseus estavam reunidos, Jesus fez uma pergunta a eles,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 42,
+  "texto": "dizendo: “O que vocês acham do Cristo? De quem Ele é filho?” Eles disseram a Ele: “De Davi.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 43,
+  "texto": "Ele disse a eles: “Então como Davi, no Espírito, O chama de Senhor, dizendo:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 44,
+  "texto": "‘O Senhor disse ao meu Senhor: Senta-Te à minha direita, até que eu faça dos Teus inimigos um estrado para os Teus pés’?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 45,
+  "texto": "“Se então Davi O chama de Senhor, como Ele é filho dele?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 22,
+  "vers": 46,
+  "texto": "Ninguém conseguiu responder a Ele uma palavra, nem homem algum ousou fazer mais perguntas a Ele daquele dia em diante."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 1,
+  "texto": "Então Jesus falou às multidões e aos Seus discípulos,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 2,
+  "texto": "dizendo: “Os escribas e os fariseus se sentam na cadeira de Moisés."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 3,
+  "texto": "Portanto, tudo o que eles disserem a vocês para observar, observem e façam, mas não façam as obras deles; pois eles dizem e não fazem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 4,
+  "texto": "Pois eles amarram fardos pesados, difíceis de carregar, e os põem sobre os ombros dos homens; mas eles mesmos não levantam um dedo para ajudá-los."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 5,
+  "texto": "Mas fazem todas as suas obras para serem vistos pelos homens. Fazem largos os seus filactérios e aumentam as franjas das suas vestes,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 6,
+  "texto": "e amam o lugar de honra nas festas, os melhores assentos nas sinagogas,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 7,
+  "texto": "as saudações nas praças, e ser chamados de ‘Rabi, Rabi’ pelos homens."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 8,
+  "texto": "Mas vocês não devem ser chamados de ‘Rabi’, pois um só é o mestre de vocês, o Cristo, e todos vocês são irmãos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 9,
+  "texto": "Não chamem de pai a nenhum homem na terra, pois um só é o Pai de vocês, Aquele que está no céu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 10,
+  "texto": "Nem sejam chamados de mestres, pois um só é o mestre de vocês, o Cristo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 11,
+  "texto": "Mas o maior entre vocês será o servo de vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 12,
+  "texto": "Quem se exaltar será humilhado, e quem se humilhar será exaltado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 13,
+  "texto": "“Ai de vocês, escribas e fariseus, hipócritas! Pois vocês devoram as casas das viúvas e, como pretexto, fazem longas orações. Por isso vocês receberão maior condenação."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 14,
+  "texto": "“Mas ai de vocês, escribas e fariseus, hipócritas! Porque vocês fecham o Reino dos Céus diante dos homens; pois vocês mesmos não entram, nem deixam entrar os que estão entrando."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 15,
+  "texto": "Ai de vocês, escribas e fariseus, hipócritas! Pois vocês viajam por mar e por terra para fazer um prosélito; e quando ele se torna um, vocês o fazem duas vezes mais filho da Geena do que vocês mesmos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 16,
+  "texto": "“Ai de vocês, guias cegos, que dizem: ‘Quem jurar pelo templo, isso não é nada; mas quem jurar pelo ouro do templo, esse está obrigado.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 17,
+  "texto": "Tolos cegos! Pois qual é maior: o ouro ou o templo que santifica o ouro?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 18,
+  "texto": "E: ‘Quem jurar pelo altar, isso não é nada; mas quem jurar pela oferta que está sobre ele, esse está obrigado.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 19,
+  "texto": "Tolos cegos! Pois qual é maior: a oferta, ou o altar que santifica a oferta?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 20,
+  "texto": "Portanto, quem jura pelo altar, jura por ele e por tudo o que está sobre ele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 21,
+  "texto": "Quem jura pelo templo, jura por ele e por Aquele que tem habitado nele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 22,
+  "texto": "Quem jura pelo céu, jura pelo trono de Deus e por Aquele que se senta nele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 23,
+  "texto": "“Ai de vocês, escribas e fariseus, hipócritas! Pois vocês dão o dízimo da hortelã, do endro e do cominho, e deixaram sem fazer as coisas mais importantes da Lei: a justiça, a misericórdia e a fé. Mas vocês deviam ter feito estas, e não ter deixado as outras sem fazer."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 24,
+  "texto": "Guias cegos, que coam um mosquito e engolem um camelo!"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 25,
+  "texto": "“Ai de vocês, escribas e fariseus, hipócritas! Pois vocês limpam o lado de fora do copo e do prato, mas por dentro estão cheios de extorsão e injustiça."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 26,
+  "texto": "Fariseu cego, primeiro limpe o lado de dentro do copo e do prato, para que o lado de fora também fique limpo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 27,
+  "texto": "“Ai de vocês, escribas e fariseus, hipócritas! Pois vocês são como túmulos pintados de branco, que por fora parecem bonitos, mas por dentro estão cheios de ossos de homens mortos e de toda impureza."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 28,
+  "texto": "Assim também vocês, por fora parecem justos aos homens, mas por dentro estão cheios de hipocrisia e iniquidade."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 29,
+  "texto": "“Ai de vocês, escribas e fariseus, hipócritas! Pois vocês constroem os túmulos dos profetas e enfeitam os túmulos dos justos,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 30,
+  "texto": "e dizem: ‘Se tivéssemos vivido nos dias dos nossos pais, não teríamos sido participantes com eles no sangue dos profetas.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 31,
+  "texto": "Portanto vocês testemunham a vocês mesmos que são filhos dos que mataram os profetas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 32,
+  "texto": "Encham, então, a medida dos pais de vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 33,
+  "texto": "Serpentes, raça de víboras, como vocês escaparão do julgamento da Geena?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 34,
+  "texto": "Por isso, vejam, eu envio a vocês profetas, sábios e escribas. A alguns deles vocês matarão e crucificarão; e a alguns deles vocês açoitarão nas suas sinagogas e perseguirão de cidade em cidade,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 35,
+  "texto": "para que venha sobre vocês todo o sangue justo derramado na terra, desde o sangue do justo Abel até o sangue de Zacarias, filho de Baraquias, a quem vocês mataram entre o santuário e o altar."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 36,
+  "texto": "Com toda a certeza eu digo a vocês: todas estas coisas virão sobre esta geração."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 37,
+  "texto": "“Jerusalém, Jerusalém, a cidade que mata os profetas e apedreja os que são enviados a ela! Quantas vezes eu quis reunir os seus filhos, como a galinha reúne os seus pintinhos debaixo das asas, e vocês não quiseram!"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 38,
+  "texto": "Vejam, a casa de vocês é deixada a vocês deserta."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 23,
+  "vers": 39,
+  "texto": "Pois eu digo a vocês: vocês não me verão de agora em diante, até que digam: ‘Bendito é o que vem em nome do Senhor!’”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 1,
+  "texto": "Jesus saiu do templo e seguia o Seu caminho. Os Seus discípulos vieram a Ele para mostrar a Ele os edifícios do templo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 2,
+  "texto": "Mas Ele respondeu a eles: “Vocês veem todas estas coisas, não é? Com toda a certeza eu digo a vocês: não ficará aqui pedra sobre pedra que não seja derrubada.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 3,
+  "texto": "Quando Ele estava sentado no Monte das Oliveiras, os discípulos vieram a Ele em particular, dizendo: “Dize-nos, quando serão estas coisas? Qual é o sinal da Tua vinda e do fim da era?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 4,
+  "texto": "Jesus respondeu a eles: “Cuidem para que ninguém desvie vocês."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 5,
+  "texto": "Pois muitos virão em meu nome, dizendo: ‘Eu sou o Cristo’, e desviarão muitos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 6,
+  "texto": "Vocês ouvirão falar de guerras e de rumores de guerras. Olhem para não ficarem perturbados, pois tudo isso tem de acontecer, mas ainda não é o fim."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 7,
+  "texto": "Pois nação se levantará contra nação, e reino contra reino; e haverá fomes, pestes e terremotos em vários lugares."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 8,
+  "texto": "Mas todas estas coisas são o começo das dores de parto."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 9,
+  "texto": "“Então eles entregarão vocês à opressão e matarão vocês. Vocês serão odiados por todas as nações por causa do meu nome."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 10,
+  "texto": "Então muitos tropeçarão, entregarão uns aos outros e odiarão uns aos outros."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 11,
+  "texto": "Muitos falsos profetas se levantarão e desviarão muitos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 12,
+  "texto": "Porque a iniquidade se multiplicará, o amor de muitos esfriará."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 13,
+  "texto": "Mas quem suportar até o fim será salvo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 14,
+  "texto": "Esta Boa Notícia do Reino será pregada no mundo inteiro como testemunho a todas as nações, e então virá o fim."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 15,
+  "texto": "“Portanto, quando vocês virem a abominação da desolação, da qual falou o profeta Daniel, estando no lugar santo (que o leitor entenda),"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 16,
+  "texto": "então os que estiverem na Judeia fujam para os montes."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 17,
+  "texto": "Quem estiver no terraço não desça para tirar as coisas que estão na sua casa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 18,
+  "texto": "Quem estiver no campo não volte para trás para pegar as suas roupas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 19,
+  "texto": "Mas ai das grávidas e das mães que amamentam naqueles dias!"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 20,
+  "texto": "Orem para que a fuga de vocês não seja no inverno nem num sábado,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 21,
+  "texto": "pois então haverá grande sofrimento, como não houve desde o princípio do mundo até agora, nem nunca haverá."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 22,
+  "texto": "Se aqueles dias não tivessem sido encurtados, ninguém teria sido salvo. Mas por causa dos eleitos, aqueles dias serão encurtados."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 23,
+  "texto": "“Então, se alguém disser a vocês: ‘Vejam, aqui está o Cristo!’ ou: ‘Ali!’, não creiam."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 24,
+  "texto": "Pois falsos cristos e falsos profetas se levantarão e mostrarão grandes sinais e maravilhas, de modo a desviar, se possível, até os eleitos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 25,
+  "texto": "“Vejam, eu disse a vocês de antemão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 26,
+  "texto": "“Se, portanto, eles disserem a vocês: ‘Vejam, Ele está no deserto’, não saiam; ou ‘Vejam, Ele está nos aposentos de dentro’, não creiam."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 27,
+  "texto": "Pois, assim como o relâmpago brilha do leste e é visto até no oeste, assim será a vinda do Filho do Homem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 28,
+  "texto": "Pois onde estiver o cadáver, é ali que os abutres se reúnem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 29,
+  "texto": "“Mas logo depois do sofrimento daqueles dias, o sol escurecerá, a lua não dará a sua luz, as estrelas cairão do céu e os poderes dos céus serão abalados;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 30,
+  "texto": "e então o sinal do Filho do Homem aparecerá no céu. Então todas as tribos da terra se lamentarão, e verão o Filho do Homem vindo sobre as nuvens do céu com poder e grande glória."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 31,
+  "texto": "Ele enviará os Seus anjos com um grande som de trombeta, e eles reunirão os Seus eleitos dos quatro ventos, de uma extremidade do céu à outra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 32,
+  "texto": "“Agora, aprendam esta parábola da figueira: Quando o seu ramo já está tenro e brota as suas folhas, vocês sabem que o verão está perto."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 33,
+  "texto": "Assim também vocês, quando virem todas estas coisas, saibam que Ele está perto, às portas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 34,
+  "texto": "Com toda a certeza eu digo a vocês: esta geração não passará até que todas estas coisas sejam cumpridas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 35,
+  "texto": "O céu e a terra passarão, mas as minhas palavras não passarão."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 36,
+  "texto": "“Mas ninguém sabe daquele dia e hora, nem os anjos do céu, mas só o meu Pai."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 37,
+  "texto": "Como foram os dias de Noé, assim será a vinda do Filho do Homem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 38,
+  "texto": "Pois como nos dias que eram antes do dilúvio eles comiam e bebiam, se casavam e davam em casamento, até o dia em que Noé entrou na embarcação,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 39,
+  "texto": "e não souberam até que veio o dilúvio e levou todos embora, assim será a vinda do Filho do Homem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 40,
+  "texto": "Então dois homens estarão no campo: um será levado e um será deixado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 41,
+  "texto": "Duas mulheres estarão moendo no moinho: uma será levada e uma será deixada."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 42,
+  "texto": "Vigiem, portanto, pois vocês não sabem em que hora o seu Senhor vem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 43,
+  "texto": "Mas saibam isto: se o senhor da casa soubesse em que vigília da noite o ladrão viria, teria vigiado e não teria permitido que a sua casa fosse arrombada."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 44,
+  "texto": "Portanto, também estejam prontos, pois numa hora em que vocês não esperam, o Filho do Homem virá."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 45,
+  "texto": "“Quem então é o servo fiel e sábio, a quem o seu senhor pôs sobre a sua casa, para dar a eles o seu alimento no tempo devido?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 46,
+  "texto": "Feliz é aquele servo a quem o seu senhor, quando vier, encontrar fazendo assim."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 47,
+  "texto": "Com toda a certeza eu digo a vocês que ele o porá sobre tudo o que tem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 48,
+  "texto": "Mas se aquele servo mau disser no seu coração: ‘O meu senhor está demorando a vir’,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 49,
+  "texto": "e começar a espancar os seus companheiros de serviço, e a comer e beber com os bêbados,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 50,
+  "texto": "o senhor daquele servo virá num dia em que ele não espera e numa hora que ele não sabe,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 24,
+  "vers": 51,
+  "texto": "e o cortará em pedaços e porá a sua parte com os hipócritas. É ali que haverá o choro e o ranger de dentes."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 1,
+  "texto": "“Então o Reino dos Céus será como dez virgens que pegaram as suas lâmpadas e saíram para encontrar o noivo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 2,
+  "texto": "Cinco delas eram tolas, e cinco eram sábias."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 3,
+  "texto": "As tolas, quando pegaram as suas lâmpadas, não levaram óleo com elas,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 4,
+  "texto": "mas as sábias levaram óleo nas suas vasilhas com as suas lâmpadas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 5,
+  "texto": "Ora, como o noivo demorou, todas elas cochilaram e dormiram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 6,
+  "texto": "Mas à meia-noite houve um grito: ‘Vejam! O noivo está vindo! Saiam para encontrá-lo!’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 7,
+  "texto": "Então todas aquelas virgens se levantaram e ajeitaram as suas lâmpadas."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 8,
+  "texto": "As tolas disseram às sábias: ‘Deem-nos um pouco do óleo de vocês, pois as nossas lâmpadas estão se apagando.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 9,
+  "texto": "Mas as sábias responderam, dizendo: ‘E se não houver o bastante para nós e para vocês? Vão antes aos que vendem e comprem para vocês mesmas.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 10,
+  "texto": "Enquanto elas foram comprar, o noivo chegou, e as que estavam prontas entraram com ele para a festa de casamento, e a porta foi fechada."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 11,
+  "texto": "Depois vieram também as outras virgens, dizendo: ‘Senhor, Senhor, abra para nós.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 12,
+  "texto": "Mas ele respondeu: ‘Com toda a certeza eu digo a vocês: eu não conheço vocês.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 13,
+  "texto": "Vigiem, portanto, pois vocês não sabem o dia nem a hora em que o Filho do Homem vem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 14,
+  "texto": "“Pois é como um homem que vai para outro país, que chamou os seus próprios servos e confiou a eles os seus bens."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 15,
+  "texto": "A um deu cinco talentos, a outro dois, a outro um, a cada um conforme a sua própria capacidade. Então ele partiu em viagem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 16,
+  "texto": "Logo aquele que recebeu os cinco talentos foi, negociou com eles e ganhou outros cinco talentos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 17,
+  "texto": "Do mesmo modo, aquele que recebeu os dois também ganhou outros dois."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 18,
+  "texto": "Mas aquele que recebeu um talento foi embora, cavou na terra e escondeu o dinheiro do seu senhor."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 19,
+  "texto": "“Depois de muito tempo, o senhor daqueles servos veio e acertou contas com eles."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 20,
+  "texto": "Aquele que recebeu os cinco talentos veio e trouxe outros cinco talentos, dizendo: ‘Senhor, o senhor me entregou cinco talentos. Veja, ganhei outros cinco talentos além deles.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 21,
+  "texto": "“O seu senhor disse a ele: ‘Muito bem, servo bom e fiel. Você foi fiel sobre poucas coisas, eu porei você sobre muitas. Entre na alegria do seu senhor.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 22,
+  "texto": "“Aquele que recebeu os dois talentos também veio e disse: ‘Senhor, o senhor me entregou dois talentos. Veja, ganhei outros dois talentos além deles.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 23,
+  "texto": "“O seu senhor disse a ele: ‘Muito bem, servo bom e fiel. Você foi fiel sobre poucas coisas. Eu porei você sobre muitas. Entre na alegria do seu senhor.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 24,
+  "texto": "“Aquele que tinha recebido um talento também veio e disse: ‘Senhor, eu conhecia o senhor, que é um homem duro, que colhe onde não semeou e ajunta onde não espalhou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 25,
+  "texto": "Tive medo, fui embora e escondi o talento do senhor na terra. Veja, o senhor tem o que é seu.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 26,
+  "texto": "“Mas o seu senhor respondeu a ele: ‘Servo mau e preguiçoso. Você sabia que eu colho onde não semeei e ajunto onde não espalhei."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 27,
+  "texto": "Portanto você devia ter depositado o meu dinheiro com os banqueiros, e na minha vinda eu teria recebido de volta o que é meu com juros."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 28,
+  "texto": "Portanto, tirem dele o talento e deem àquele que tem os dez talentos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 29,
+  "texto": "Pois a todo aquele que tem será dado, e ele terá em abundância, mas daquele que não tem, até o que tem será tirado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 30,
+  "texto": "Joguem fora o servo inútil nas trevas de fora, onde haverá choro e ranger de dentes.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 31,
+  "texto": "“Mas quando o Filho do Homem vier na Sua glória, e todos os santos anjos com Ele, então Ele se sentará no trono da Sua glória."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 32,
+  "texto": "Diante Dele todas as nações serão reunidas, e Ele as separará umas das outras, como o pastor separa as ovelhas dos bodes."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 33,
+  "texto": "Ele colocará as ovelhas à Sua direita, mas os bodes à esquerda."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 34,
+  "texto": "Então o Rei dirá aos que estão à Sua direita: ‘Venham, abençoados do meu Pai, herdem o Reino preparado para vocês desde a fundação do mundo;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 35,
+  "texto": "pois tive fome e vocês me deram comida para comer. Tive sede e vocês me deram bebida. Fui estrangeiro e vocês me receberam."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 36,
+  "texto": "Estive nu e vocês me vestiram. Estive doente e vocês me visitaram. Estive na prisão e vocês vieram a mim.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 37,
+  "texto": "“Então os justos responderão a Ele, dizendo: ‘Senhor, quando Te vimos com fome e Te alimentamos, ou com sede e Te demos de beber?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 38,
+  "texto": "Quando Te vimos como estrangeiro e Te recebemos, ou nu e Te vestimos?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 39,
+  "texto": "Quando Te vimos doente ou na prisão e viemos a Ti?’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 40,
+  "texto": "“O Rei responderá a eles: ‘Com toda a certeza eu digo a vocês: porque vocês fizeram isso a um dos menores destes meus irmãos, vocês fizeram a mim.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 41,
+  "texto": "Então Ele dirá também aos que estão à esquerda: ‘Afastem-se de mim, malditos, para o fogo eterno que está preparado para o diabo e os anjos dele;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 42,
+  "texto": "pois tive fome, e vocês não me deram comida para comer; tive sede, e vocês não me deram bebida;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 43,
+  "texto": "fui estrangeiro, e vocês não me receberam; nu, e vocês não me vestiram; doente e na prisão, e vocês não me visitaram.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 44,
+  "texto": "“Então eles também responderão, dizendo: ‘Senhor, quando Te vimos com fome, ou com sede, ou estrangeiro, ou nu, ou doente, ou na prisão, e não Te ajudamos?’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 45,
+  "texto": "“Então Ele responderá a eles, dizendo: ‘Com toda a certeza eu digo a vocês: porque vocês não fizeram isso a um dos menores destes, vocês não fizeram a mim.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 25,
+  "vers": 46,
+  "texto": "Estes irão embora para o castigo eterno, mas os justos para a vida eterna.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 1,
+  "texto": "Quando Jesus terminou todas essas palavras, disse aos Seus discípulos:"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 2,
+  "texto": "“Vocês sabem que daqui a dois dias vem a Páscoa, e o Filho do Homem será entregue para ser crucificado.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 3,
+  "texto": "Então os chefes dos sacerdotes, os escribas e os anciãos do povo se reuniram no pátio do sumo sacerdote, que se chamava Caifás."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 4,
+  "texto": "Eles se aconselharam juntos para prender Jesus com engano e matá-Lo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 5,
+  "texto": "Mas diziam: “Não durante a festa, para que não aconteça um tumulto entre o povo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 6,
+  "texto": "Quando Jesus estava em Betânia, na casa de Simão, o leproso,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 7,
+  "texto": "uma mulher veio a Ele com um frasco de alabastro de perfume muito caro, e o derramou sobre a Sua cabeça enquanto Ele estava sentado à mesa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 8,
+  "texto": "Mas, quando os Seus discípulos viram isso, ficaram indignados e disseram: “Para que este desperdício?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 9,
+  "texto": "Pois este perfume poderia ter sido vendido por muito e dado aos pobres.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 10,
+  "texto": "Porém, sabendo disso, Jesus disse a eles: “Por que vocês incomodam a mulher? Ela fez uma boa obra para mim."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 11,
+  "texto": "Pois vocês sempre têm os pobres com vocês, mas nem sempre têm a mim."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 12,
+  "texto": "Pois, ao derramar este perfume sobre o meu corpo, ela o fez para me preparar para o sepultamento."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 13,
+  "texto": "Com toda a certeza eu digo a vocês: onde quer que esta Boa Notícia seja pregada no mundo inteiro, o que esta mulher fez também será falado como lembrança dela.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 14,
+  "texto": "Então um dos doze, que se chamava Judas Iscariotes, foi aos chefes dos sacerdotes"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 15,
+  "texto": "e disse: “O que os senhores querem me dar se eu O entregar aos senhores?” Então pesaram para ele trinta moedas de prata."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 16,
+  "texto": "Daquele tempo em diante, ele procurava uma oportunidade para traí-Lo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 17,
+  "texto": "No primeiro dia dos pães sem fermento, os discípulos vieram a Jesus e disseram a Ele: “Onde Tu queres que preparemos para Ti comeres a Páscoa?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 18,
+  "texto": "Ele disse: “Vão à cidade, a certa pessoa, e digam a ela: ‘O Mestre diz: “O meu tempo está próximo. Vou celebrar a Páscoa na sua casa com os meus discípulos.”’”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 19,
+  "texto": "Os discípulos fizeram como Jesus ordenou a eles, e prepararam a Páscoa."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 20,
+  "texto": "Quando chegou o fim da tarde, Ele estava reclinado à mesa com os doze discípulos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 21,
+  "texto": "Enquanto comiam, Ele disse: “Com toda a certeza eu digo a vocês que um de vocês vai me trair.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 22,
+  "texto": "Eles ficaram extremamente tristes, e cada um começou a perguntar a Ele: “Não sou eu, não é, Senhor?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 23,
+  "texto": "Ele respondeu: “Aquele que molhou a mão comigo no prato vai me trair."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 24,
+  "texto": "O Filho do Homem vai, como está escrito Dele, mas ai daquele homem por meio de quem o Filho do Homem é traído! Seria melhor para aquele homem se não tivesse nascido.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 25,
+  "texto": "Judas, que O traiu, respondeu: “Não sou eu, não é, Rabi?” Ele disse a ele: “Você disse isso.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 26,
+  "texto": "Enquanto comiam, Jesus pegou o pão, deu graças por ele e o partiu. Deu aos discípulos e disse: “Tomem, comam; isto é o meu corpo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 27,
+  "texto": "Pegou o cálice, deu graças e deu a eles, dizendo: “Todos vocês bebam dele,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 28,
+  "texto": "pois este é o meu sangue da nova aliança, que é derramado por muitos para o perdão dos pecados."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 29,
+  "texto": "Mas eu digo a vocês que, de agora em diante, não beberei deste fruto da videira, até aquele dia em que o beber de novo com vocês no Reino do meu Pai.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 30,
+  "texto": "Depois de cantarem um hino, saíram para o Monte das Oliveiras."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 31,
+  "texto": "Então Jesus disse a eles: “Todos vocês vão tropeçar por minha causa esta noite, pois está escrito: ‘Ferirei o pastor, e as ovelhas do rebanho se espalharão.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 32,
+  "texto": "Mas, depois que eu for ressuscitado, irei adiante de vocês para a Galileia.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 33,
+  "texto": "Mas Pedro respondeu a Ele: “Mesmo que todos tropecem por causa de Ti, eu nunca tropeçarei.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 34,
+  "texto": "Jesus disse a ele: “Com toda a certeza eu digo a você que esta noite, antes que o galo cante, você me negará três vezes.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 35,
+  "texto": "Pedro disse a Ele: “Mesmo que eu tenha de morrer Contigo, não Te negarei.” Todos os discípulos também disseram da mesma forma."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 36,
+  "texto": "Então Jesus veio com eles a um lugar chamado Getsêmani, e disse aos Seus discípulos: “Sentem-se aqui, enquanto eu vou ali e oro.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 37,
+  "texto": "Levou Consigo Pedro e os dois filhos de Zebedeu, e começou a ficar triste e gravemente perturbado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 38,
+  "texto": "Então Jesus disse a eles: “A minha alma está extremamente triste, até a morte. Fiquem aqui e vigiem comigo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 39,
+  "texto": "Foi um pouco mais adiante, caiu de rosto e orou, dizendo: “Meu Pai, se é possível, que este cálice passe de mim; no entanto, não o que eu desejo, mas o que Tu desejas.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 40,
+  "texto": "Veio aos discípulos e os achou dormindo, e disse a Pedro: “O quê, vocês não puderam vigiar comigo por uma hora?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 41,
+  "texto": "Vigiem e orem, para que vocês não entrem em tentação. O espírito, de fato, está pronto, mas a carne é fraca.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 42,
+  "texto": "De novo, pela segunda vez, foi embora e orou, dizendo: “Meu Pai, se este cálice não pode passar de mim sem que eu o beba, seja feito o Teu desejo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 43,
+  "texto": "Veio de novo e os achou dormindo, pois os olhos deles estavam pesados."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 44,
+  "texto": "Deixou-os de novo, foi embora e orou pela terceira vez, dizendo as mesmas palavras."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 45,
+  "texto": "Então veio aos Seus discípulos e disse a eles: “Vocês ainda estão dormindo e descansando? Vejam, a hora está próxima, e o Filho do Homem é entregue nas mãos de pecadores."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 46,
+  "texto": "Levantem-se, vamos indo. Vejam, aquele que me trai está próximo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 47,
+  "texto": "Enquanto Ele ainda falava, veja, Judas, um dos doze, chegou, e com ele uma grande multidão com espadas e paus, da parte dos chefes dos sacerdotes e dos anciãos do povo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 48,
+  "texto": "Aquele que O traía já tinha dado a eles um sinal, dizendo: “Aquele que eu beijar, esse é Ele. Prendam-No.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 49,
+  "texto": "Logo veio a Jesus e disse: “Saudações, Rabi!” e O beijou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 50,
+  "texto": "Jesus disse a ele: “Amigo, por que você está aqui?” Então vieram, puseram as mãos em Jesus e O prenderam."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 51,
+  "texto": "Veja, um dos que estavam com Jesus estendeu a mão, puxou a sua espada, golpeou o servo do sumo sacerdote e cortou a orelha dele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 52,
+  "texto": "Então Jesus disse a ele: “Coloque a sua espada de volta no lugar dela, pois todos os que pegam a espada morrerão pela espada."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 53,
+  "texto": "Ou você acha que eu não poderia pedir ao meu Pai, e Ele agora mesmo me enviaria mais de doze legiões de anjos?"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 54,
+  "texto": "Então como se cumpririam as Escrituras, de que assim tem de ser?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 55,
+  "texto": "Naquela hora Jesus disse às multidões: “Vocês saíram como contra um ladrão, com espadas e paus, para me prender? Eu me sentava todos os dias no templo, ensinando, e vocês não me prenderam."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 56,
+  "texto": "Mas tudo isto aconteceu para que as Escrituras dos profetas se cumprissem.” Então todos os discípulos O deixaram e fugiram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 57,
+  "texto": "Os que tinham prendido Jesus O levaram embora a Caifás, o sumo sacerdote, onde os escribas e os anciãos estavam reunidos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 58,
+  "texto": "Mas Pedro O seguia de longe até o pátio do sumo sacerdote, e entrou, e se sentou com os guardas, para ver o fim."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 59,
+  "texto": "Os chefes dos sacerdotes, os anciãos e todo o Conselho procuravam um falso testemunho contra Jesus, para poderem levá-Lo à morte,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 60,
+  "texto": "e não acharam nenhum. Embora muitas testemunhas falsas se apresentassem, não acharam nenhum. Mas, por fim, duas testemunhas falsas se apresentaram"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 61,
+  "texto": "e disseram: “Este homem disse: ‘Eu sou capaz de destruir o templo de Deus e de construí-lo em três dias.’”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 62,
+  "texto": "O sumo sacerdote se levantou e disse a Ele: “Tu não tens resposta? O que é isto que estes testemunham contra Ti?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 63,
+  "texto": "Mas Jesus ficou em silêncio. O sumo sacerdote respondeu a Ele: “Eu Te conjuro pelo Deus vivo que nos digas se Tu és o Cristo, o Filho de Deus.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 64,
+  "texto": "Jesus disse a ele: “O senhor disse isso. No entanto, eu digo ao senhor: depois disto, o senhor verá o Filho do Homem sentado à direita do Poder e vindo sobre as nuvens do céu.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 65,
+  "texto": "Então o sumo sacerdote rasgou as suas roupas, dizendo: “Ele falou blasfêmia! Por que precisamos de mais testemunhas? Vejam, agora vocês ouviram a blasfêmia Dele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 66,
+  "texto": "O que vocês acham?” Eles responderam: “Ele é digno de morte!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 67,
+  "texto": "Então cuspiram no Seu rosto, bateram Nele com os punhos, e alguns deram tapas Nele,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 68,
+  "texto": "dizendo: “Profetiza para nós, Tu, Cristo! Quem Te bateu?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 69,
+  "texto": "Pedro estava sentado do lado de fora, no pátio, e uma empregada veio a ele e disse: “Você também estava com Jesus, o galileu!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 70,
+  "texto": "Mas ele negou diante de todos, dizendo: “Não sei do que você está falando.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 71,
+  "texto": "Quando ele saiu para o pórtico, outra pessoa o viu e disse aos que ali estavam: “Este homem também estava com Jesus de Nazaré.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 72,
+  "texto": "De novo ele negou, com juramento: “Não conheço o homem.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 73,
+  "texto": "Depois de um pouco, os que estavam por perto vieram e disseram a Pedro: “Com certeza você também é um deles, pois a sua fala faz você ser conhecido.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 74,
+  "texto": "Então ele começou a amaldiçoar e a jurar: “Não conheço o homem!” Logo o galo cantou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 26,
+  "vers": 75,
+  "texto": "Pedro se lembrou da palavra que Jesus tinha dito a ele: “Antes que o galo cante, você me negará três vezes.” Então saiu e chorou amargamente."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 1,
+  "texto": "Quando chegou a manhã, todos os chefes dos sacerdotes e os anciãos do povo se aconselharam contra Jesus para matá-Lo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 2,
+  "texto": "Eles O amarraram, levaram-No embora e O entregaram a Pôncio Pilatos, o governador."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 3,
+  "texto": "Então Judas, que O traiu, quando viu que Jesus foi condenado, sentiu remorso e devolveu as trinta moedas de prata aos chefes dos sacerdotes e anciãos,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 4,
+  "texto": "dizendo: “Pequei ao trair sangue inocente.” Mas eles disseram: “O que é isso para nós? Você é que veja.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 5,
+  "texto": "Ele jogou as moedas de prata no santuário e se retirou. Depois foi embora e se enforcou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 6,
+  "texto": "Os chefes dos sacerdotes pegaram as moedas de prata e disseram: “Não é permitido por lei colocá-las no tesouro, pois é preço de sangue.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 7,
+  "texto": "Eles se aconselharam e compraram com elas o campo do oleiro, para sepultar estrangeiros nele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 8,
+  "texto": "Por isso aquele campo tem sido chamado “O Campo de Sangue” até hoje."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 9,
+  "texto": "Então se cumpriu o que foi falado por meio de Jeremias, o profeta, dizendo: “Pegaram as trinta moedas de prata, o preço Daquele sobre quem foi posto um preço, a quem alguns dos filhos de Israel puseram preço,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 10,
+  "texto": "e as deram pelo campo do oleiro, como o Senhor me ordenou.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 11,
+  "texto": "Jesus estava diante do governador, e o governador perguntou a Ele: “Tu és o Rei dos Judeus?” Jesus disse a ele: “Assim o senhor diz.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 12,
+  "texto": "Quando foi acusado pelos chefes dos sacerdotes e anciãos, não respondeu nada."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 13,
+  "texto": "Então Pilatos disse a Ele: “Tu não ouves quantas coisas testemunham contra Ti?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 14,
+  "texto": "Ele não deu a ele nenhuma resposta, nem uma só palavra, de modo que o governador ficou muito admirado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 15,
+  "texto": "Ora, na festa o governador costumava soltar à multidão um prisioneiro que eles quisessem."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 16,
+  "texto": "Eles tinham então um prisioneiro notável chamado Barrabás."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 17,
+  "texto": "Quando, portanto, eles se reuniram, Pilatos disse a eles: “Quem vocês querem que eu solte para vocês? Barrabás, ou Jesus, que é chamado Cristo?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 18,
+  "texto": "Pois sabia que eles O tinham entregado por inveja."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 19,
+  "texto": "Enquanto ele estava sentado no tribunal, a sua mulher mandou dizer a ele: “Que o senhor não tenha nada a ver com esse homem justo, pois hoje sofri muitas coisas em sonho por causa Dele.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 20,
+  "texto": "Os chefes dos sacerdotes e os anciãos convenceram as multidões a pedir Barrabás e destruir Jesus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 21,
+  "texto": "Mas o governador respondeu a eles: “Qual dos dois vocês querem que eu solte para vocês?” Eles disseram: “Barrabás!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 22,
+  "texto": "Pilatos disse a eles: “Então o que farei com Jesus, que é chamado Cristo?” Todos disseram a ele: “Que Ele seja crucificado!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 23,
+  "texto": "Mas o governador disse: “Por quê? Que mal Ele fez?” Mas eles gritaram demais, dizendo: “Que Ele seja crucificado!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 24,
+  "texto": "Então, quando Pilatos viu que nada estava sendo ganho, mas que um tumulto estava começando, pegou água e lavou as mãos diante da multidão, dizendo: “Eu sou inocente do sangue desta pessoa justa. Vejam vocês.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 25,
+  "texto": "Todo o povo respondeu: “Que o Seu sangue esteja sobre nós e sobre os nossos filhos!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 26,
+  "texto": "Então soltou Barrabás a eles, mas açoitou Jesus e O entregou para ser crucificado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 27,
+  "texto": "Então os soldados do governador levaram Jesus ao Pretório e reuniram toda a tropa contra Ele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 28,
+  "texto": "Eles O despiram e puseram sobre Ele um manto escarlate."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 29,
+  "texto": "Trançaram uma coroa de espinhos e a puseram sobre a Sua cabeça, e um caniço na Sua mão direita; e se ajoelharam diante Dele e zombaram Dele, dizendo: “Salve, Rei dos Judeus!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 30,
+  "texto": "Cuspiram Nele, pegaram o caniço e bateram na Sua cabeça."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 31,
+  "texto": "Quando zombaram Dele, tiraram o manto Dele, vestiram as roupas Nele e O levaram embora para crucificá-Lo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 32,
+  "texto": "Quando saíam, encontraram um homem de Cirene, chamado Simão, e o obrigaram a ir com eles, para que carregasse a Sua cruz."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 33,
+  "texto": "Quando chegaram a um lugar chamado “Gólgota”, isto é, “O lugar de uma caveira,”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 34,
+  "texto": "deram a Ele vinho azedo para beber misturado com fel. Quando o provou, não quis beber."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 35,
+  "texto": "Quando O crucificaram, dividiram a Sua roupa entre eles, lançando sortes,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 36,
+  "texto": "e se sentaram e O vigiaram ali."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 37,
+  "texto": "Colocaram sobre a Sua cabeça a acusação contra Ele, escrita: “ESTE É JESUS, O REI DOS JUDEUS.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 38,
+  "texto": "Então dois ladrões foram crucificados com Ele, um à Sua mão direita e outro à esquerda."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 39,
+  "texto": "Os que passavam blasfemavam contra Ele, balançando a cabeça"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 40,
+  "texto": "e dizendo: “Tu, que destróis o templo e o constróis em três dias, salva a Ti mesmo! Se Tu és o Filho de Deus, desce da cruz!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 41,
+  "texto": "Da mesma forma, os chefes dos sacerdotes também zombavam, junto com os escribas, os fariseus e os anciãos, e diziam,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 42,
+  "texto": "“Ele salvou outros, mas não pode salvar a Si mesmo. Se Ele é o Rei de Israel, que desça da cruz agora, e nós creremos Nele."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 43,
+  "texto": "Ele confia em Deus. Que Deus O livre agora, se O quer; pois Ele disse: ‘Eu sou o Filho de Deus.’”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 44,
+  "texto": "Os ladrões que também foram crucificados com Ele lançaram sobre Ele o mesmo insulto."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 45,
+  "texto": "Da hora sexta houve escuridão sobre toda a terra até a hora nona."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 46,
+  "texto": "Por volta da hora nona Jesus gritou em alta voz: “Eli, Eli, lima sabactâni?” Isto é: “Meu Deus, meu Deus, por que me abandonaste?”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 47,
+  "texto": "Alguns dos que estavam ali, quando ouviram isso, disseram: “Este homem está chamando Elias.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 48,
+  "texto": "Logo um deles correu, pegou uma esponja, encheu-a de vinagre, pôs num caniço e deu a Ele de beber."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 49,
+  "texto": "Os outros disseram: “Deixem-No. Vejamos se Elias vem salvá-Lo.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 50,
+  "texto": "Jesus gritou de novo em alta voz e entregou o Seu espírito."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 51,
+  "texto": "Veja, o véu do templo se rasgou em dois, de cima a baixo. A terra tremeu e as rochas se partiram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 52,
+  "texto": "Os túmulos se abriram, e muitos corpos dos santos que tinham adormecido foram ressuscitados;"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 53,
+  "texto": "e, saindo dos túmulos depois da ressurreição Dele, entraram na cidade santa e apareceram a muitos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 54,
+  "texto": "O centurião e os que estavam com ele vigiando Jesus, quando viram o terremoto e as coisas que foram feitas, ficaram aterrorizados e disseram: “De verdade, este era o Filho de Deus!”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 55,
+  "texto": "Muitas mulheres estavam ali, observando de longe, as quais tinham seguido Jesus desde a Galileia, servindo-O."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 56,
+  "texto": "Entre elas estavam Maria Madalena, Maria, mãe de Tiago e de José, e a mãe dos filhos de Zebedeu."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 57,
+  "texto": "Quando chegou o fim da tarde, veio um homem rico de Arimateia, chamado José, que também era, ele mesmo, discípulo de Jesus."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 58,
+  "texto": "Este homem foi a Pilatos e pediu o corpo de Jesus. Então Pilatos mandou que o corpo fosse entregue."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 59,
+  "texto": "José pegou o corpo e o envolveu num pano de linho limpo"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 60,
+  "texto": "e o colocou no seu próprio túmulo novo, que ele tinha cavado na rocha. Então rolou uma grande pedra contra a porta do túmulo e se retirou."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 61,
+  "texto": "Maria Madalena e a outra Maria estavam ali, sentadas em frente ao túmulo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 62,
+  "texto": "No dia seguinte, que era o dia depois do Dia da Preparação, os chefes dos sacerdotes e os fariseus se reuniram junto a Pilatos,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 63,
+  "texto": "dizendo: “Senhor, nós nos lembramos do que aquele enganador disse quando ainda estava vivo: ‘Depois de três dias eu ressuscitarei.’"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 64,
+  "texto": "Portanto, ordene que o túmulo seja guardado em segurança até o terceiro dia, para que talvez os Seus discípulos não venham de noite, O roubem e digam ao povo: ‘Ele ressuscitou dos mortos’; e o último engano será pior que o primeiro.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 65,
+  "texto": "Pilatos disse a eles: “Vocês têm uma guarda. Vão, deixem-no tão seguro quanto puderem.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 27,
+  "vers": 66,
+  "texto": "Então foram com a guarda e deixaram o túmulo seguro, selando a pedra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 1,
+  "texto": "Depois do sábado, quando começava a amanhecer no primeiro dia da semana, Maria Madalena e a outra Maria vieram ver o túmulo."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 2,
+  "texto": "Veja, houve um grande terremoto, pois um anjo do Senhor desceu do céu, veio, rolou a pedra da porta e se sentou sobre ela."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 3,
+  "texto": "A sua aparência era como um relâmpago, e a sua roupa branca como a neve."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 4,
+  "texto": "Por medo dele, os guardas tremeram e ficaram como mortos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 5,
+  "texto": "O anjo respondeu às mulheres: “Não tenham medo, pois sei que vocês procuram Jesus, que foi crucificado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 6,
+  "texto": "Ele não está aqui, pois ressuscitou, como Ele disse. Venham, vejam o lugar onde o Senhor estava deitado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 7,
+  "texto": "Vão depressa e digam aos Seus discípulos: ‘Ele ressuscitou dos mortos, e veja, Ele vai adiante de vocês para a Galileia; ali vocês O verão.’ Vejam, eu disse a vocês.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 8,
+  "texto": "Elas saíram depressa do túmulo, com medo e grande alegria, e correram para levar a notícia aos Seus discípulos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 9,
+  "texto": "Enquanto iam contar aos Seus discípulos, veja, Jesus veio ao encontro delas, dizendo: “Alegrem-se!” Elas se aproximaram, seguraram os Seus pés e O adoraram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 10,
+  "texto": "Então Jesus disse a elas: “Não tenham medo. Vão contar aos meus irmãos que devem ir para a Galileia, e ali me verão.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 11,
+  "texto": "Enquanto elas iam, veja, alguns dos guardas entraram na cidade e contaram aos chefes dos sacerdotes todas as coisas que tinham acontecido."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 12,
+  "texto": "Quando se reuniram com os anciãos e se aconselharam, deram uma grande quantidade de prata aos soldados,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 13,
+  "texto": "dizendo: “Digam que os Seus discípulos vieram de noite e O roubaram enquanto nós dormíamos."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 14,
+  "texto": "Se isto chegar aos ouvidos do governador, nós o convenceremos e deixaremos vocês livres de preocupação.”"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 15,
+  "texto": "Então eles pegaram o dinheiro e fizeram como foram instruídos. Isso que disseram se espalhou entre os judeus e continua até hoje."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 16,
+  "texto": "Mas os onze discípulos foram para a Galileia, ao monte onde Jesus os tinha mandado."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 17,
+  "texto": "Quando O viram, se curvaram diante Dele; mas alguns duvidaram."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 18,
+  "texto": "Jesus veio a eles e falou com eles, dizendo: “Toda autoridade foi dada a mim no céu e na terra."
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 19,
+  "texto": "Vão e façam discípulos de todas as nações, batizando-os em nome do Pai e do Filho e do Espírito Santo,"
+ },
+ {
+  "livro": "Mateus",
+  "cap": 28,
+  "vers": 20,
+  "texto": "ensinando-os a obedecer a todas as coisas que eu ordenei a vocês. Veja, eu estou com vocês sempre, até o fim da era.” Amém."
+ }
+]

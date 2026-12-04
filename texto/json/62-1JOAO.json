@@ -1,0 +1,632 @@
+[
+ {
+  "livro": "1 João",
+  "cap": 1,
+  "vers": 1,
+  "texto": "Aquilo que era desde o princípio, aquilo que ouvimos, aquilo que vimos com os nossos olhos, aquilo que vimos, e as nossas mãos tocaram, a respeito da Palavra da vida"
+ },
+ {
+  "livro": "1 João",
+  "cap": 1,
+  "vers": 2,
+  "texto": "(e a vida foi revelada, e nós a vimos, e testemunhamos, e anunciamos a vocês a vida, a vida eterna, que estava com o Pai e foi revelada a nós);"
+ },
+ {
+  "livro": "1 João",
+  "cap": 1,
+  "vers": 3,
+  "texto": "aquilo que vimos e ouvimos nós anunciamos a vocês, para que vocês também tenham comunhão conosco. Sim, e a nossa comunhão é com o Pai e com o Seu Filho, Jesus Cristo."
+ },
+ {
+  "livro": "1 João",
+  "cap": 1,
+  "vers": 4,
+  "texto": "E escrevemos estas coisas a vocês, para que a nossa alegria seja completa."
+ },
+ {
+  "livro": "1 João",
+  "cap": 1,
+  "vers": 5,
+  "texto": "Esta é a mensagem que ouvimos Dele e anunciamos a vocês: que Deus é luz, e Nele não há treva alguma."
+ },
+ {
+  "livro": "1 João",
+  "cap": 1,
+  "vers": 6,
+  "texto": "Se dizemos que temos comunhão com Ele e andamos na escuridão, mentimos e não dizemos a verdade."
+ },
+ {
+  "livro": "1 João",
+  "cap": 1,
+  "vers": 7,
+  "texto": "Mas se andamos na luz como Ele está na luz, temos comunhão uns com os outros, e o sangue de Jesus Cristo, Seu Filho, nos purifica de todo pecado."
+ },
+ {
+  "livro": "1 João",
+  "cap": 1,
+  "vers": 8,
+  "texto": "Se dizemos que não temos pecado, enganamos a nós mesmos, e a verdade não está em nós."
+ },
+ {
+  "livro": "1 João",
+  "cap": 1,
+  "vers": 9,
+  "texto": "Se confessamos os nossos pecados, Ele é fiel e justo para nos perdoar os pecados e nos purificar de toda injustiça."
+ },
+ {
+  "livro": "1 João",
+  "cap": 1,
+  "vers": 10,
+  "texto": "Se dizemos que não pecamos, fazemos Dele um mentiroso, e a Sua palavra não está em nós."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 1,
+  "texto": "Meus filhinhos, escrevo estas coisas a vocês para que não pequem. Se alguém peca, temos um Conselheiro junto ao Pai, Jesus Cristo, o justo."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 2,
+  "texto": "E Ele é o sacrifício de expiação pelos nossos pecados, e não só pelos nossos, mas também pelos do mundo inteiro."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 3,
+  "texto": "É assim que sabemos que O conhecemos: se guardamos os Seus mandamentos."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 4,
+  "texto": "Quem diz: “Eu O conheço”, e não guarda os Seus mandamentos, é mentiroso, e a verdade não está nele."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 5,
+  "texto": "Mas o amor de Deus, com toda a certeza, foi aperfeiçoado em quem guarda a Sua palavra. É assim que sabemos que estamos Nele:"
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 6,
+  "texto": "quem diz que permanece Nele deve também andar assim como Ele andou."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 7,
+  "texto": "Irmãos, não escrevo a vocês um mandamento novo, mas um mandamento antigo que vocês tinham desde o princípio. O mandamento antigo é a palavra que vocês ouviram desde o princípio."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 8,
+  "texto": "De novo, escrevo a vocês um mandamento novo, que é verdadeiro Nele e em vocês, porque a escuridão está passando e a verdadeira luz já brilha."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 9,
+  "texto": "Quem diz que está na luz e odeia o seu irmão está na escuridão até agora."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 10,
+  "texto": "Quem ama o seu irmão permanece na luz, e não há nele ocasião de tropeço."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 11,
+  "texto": "Mas quem odeia o seu irmão está na escuridão, e anda na escuridão, e não sabe para onde vai, porque a escuridão cegou os seus olhos."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 12,
+  "texto": "Escrevo a vocês, filhinhos, porque os seus pecados são perdoados por causa do Seu nome."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 13,
+  "texto": "Escrevo a vocês, pais, porque vocês conhecem Aquele que é desde o princípio. Escrevo a vocês, jovens, porque vocês venceram o maligno. Escrevo a vocês, filhinhos, porque vocês conhecem o Pai."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 14,
+  "texto": "Escrevi a vocês, pais, porque vocês conhecem Aquele que é desde o princípio. Escrevi a vocês, jovens, porque vocês são fortes, e a palavra de Deus permanece em vocês, e vocês venceram o maligno."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 15,
+  "texto": "Não amem o mundo nem as coisas que há no mundo. Se alguém ama o mundo, o amor do Pai não está nele."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 16,
+  "texto": "Pois tudo o que há no mundo—o desejo da carne, o desejo dos olhos e o orgulho da vida—não é do Pai, mas é do mundo."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 17,
+  "texto": "O mundo está passando com os seus desejos, mas quem faz a vontade de Deus permanece para sempre."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 18,
+  "texto": "Filhinhos, estes são os últimos tempos, e como vocês ouviram que o Anticristo vem, mesmo agora muitos anticristos surgiram. Por isso sabemos que é a última hora."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 19,
+  "texto": "Eles saíram de nós, mas não pertenciam a nós; pois se tivessem pertencido a nós, teriam continuado conosco. Mas saíram, para que fosse revelado que nenhum deles pertence a nós."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 20,
+  "texto": "Vocês têm uma unção do Santo, e todos vocês têm conhecimento."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 21,
+  "texto": "Eu não escrevi a vocês porque não conhecem a verdade, mas porque a conhecem, e porque nenhuma mentira é da verdade."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 22,
+  "texto": "Quem é o mentiroso senão aquele que nega que Jesus é o Cristo? Este é o Anticristo, aquele que nega o Pai e o Filho."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 23,
+  "texto": "Quem nega o Filho não tem o Pai. Quem confessa o Filho tem também o Pai."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 24,
+  "texto": "Portanto, quanto a vocês, que permaneça em vocês aquilo que ouviram desde o princípio. Se aquilo que ouviram desde o princípio permanece em vocês, também vocês permanecerão no Filho e no Pai."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 25,
+  "texto": "Esta é a promessa que Ele nos prometeu: a vida eterna."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 26,
+  "texto": "Estas coisas eu escrevi a vocês a respeito dos que os levariam ao erro."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 27,
+  "texto": "Quanto a vocês, a unção que receberam Dele permanece em vocês, e vocês não precisam que ninguém os ensine. Mas como a Sua unção ensina a vocês a respeito de todas as coisas, e é verdadeira, e não é mentira, e assim como ela ensinou vocês, permanecerão Nele."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 28,
+  "texto": "Agora, filhinhos, permaneçam Nele, para que, quando Ele aparecer, tenhamos confiança e não sejamos envergonhados diante Dele na Sua vinda."
+ },
+ {
+  "livro": "1 João",
+  "cap": 2,
+  "vers": 29,
+  "texto": "Se vocês sabem que Ele é justo, sabem que todo aquele que pratica a justiça nasceu Dele."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 1,
+  "texto": "Vejam que grande amor o Pai nos deu, para que sejamos chamados filhos de Deus! Por isso o mundo não nos conhece, porque não O conheceu."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 2,
+  "texto": "Amados, agora somos filhos de Deus. Ainda não foi revelado o que seremos; mas sabemos que, quando Ele for revelado, seremos como Ele, pois O veremos assim como Ele é."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 3,
+  "texto": "Todo aquele que tem esta esperança posta Nele purifica a si mesmo, assim como Ele é puro."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 4,
+  "texto": "Todo aquele que peca também comete iniquidade. O pecado é iniquidade."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 5,
+  "texto": "Vocês sabem que Ele foi revelado para tirar os nossos pecados, e nenhum pecado há Nele."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 6,
+  "texto": "Quem permanece Nele não peca. Quem peca não O viu e não O conhece."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 7,
+  "texto": "Filhinhos, que ninguém leve vocês ao erro. Quem pratica a justiça é justo, assim como Ele é justo."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 8,
+  "texto": "Quem peca é do diabo, pois o diabo peca desde o princípio. Para este fim o Filho de Deus foi revelado: para destruir as obras do diabo."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 9,
+  "texto": "Quem nasceu de Deus não comete pecado, porque a Sua semente permanece nele, e não pode pecar, porque nasceu de Deus."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 10,
+  "texto": "Nisto são revelados os filhos de Deus e os filhos do diabo. Quem não pratica a justiça não é de Deus, nem quem não ama o seu irmão."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 11,
+  "texto": "Pois esta é a mensagem que vocês ouviram desde o princípio: que amemos uns aos outros—"
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 12,
+  "texto": "diferentes de Caim, que era do maligno e matou o seu irmão. Por que o matou? Porque as suas obras eram más, e as do seu irmão eram justas."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 13,
+  "texto": "Não se surpreendam, meus irmãos, se o mundo odeia vocês."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 14,
+  "texto": "Sabemos que passamos da morte para a vida, porque amamos os irmãos. Quem não ama o seu irmão permanece na morte."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 15,
+  "texto": "Quem odeia o seu irmão é assassino, e vocês sabem que nenhum assassino tem a vida eterna permanecendo nele."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 16,
+  "texto": "Por isto conhecemos o amor: porque Ele deu a Sua vida por nós. E nós devemos dar as nossas vidas pelos irmãos."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 17,
+  "texto": "Mas quem tem os bens do mundo e vê o seu irmão em necessidade, e então fecha contra ele o seu coração de compaixão, como o amor de Deus permanece nele?"
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 18,
+  "texto": "Meus filhinhos, não amemos só de palavra, nem só com a língua, mas em ação e em verdade."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 19,
+  "texto": "E por isto sabemos que somos da verdade e convencemos os nossos corações diante Dele,"
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 20,
+  "texto": "porque se o nosso coração nos condena, Deus é maior do que o nosso coração, e sabe todas as coisas."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 21,
+  "texto": "Amados, se os nossos corações não nos condenam, temos confiança diante de Deus;"
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 22,
+  "texto": "de modo que tudo o que pedimos, recebemos Dele, porque guardamos os Seus mandamentos e fazemos as coisas que agradam à vista Dele."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 23,
+  "texto": "Este é o Seu mandamento: que creiamos no nome do Seu Filho, Jesus Cristo, e amemos uns aos outros, assim como Ele mandou."
+ },
+ {
+  "livro": "1 João",
+  "cap": 3,
+  "vers": 24,
+  "texto": "Quem guarda os Seus mandamentos permanece Nele, e Ele nele. Por isto sabemos que Ele permanece em nós: pelo Espírito que Ele nos deu."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 1,
+  "texto": "Amados, não creiam em todo espírito, mas testem os espíritos, para ver se são de Deus, porque muitos falsos profetas saíram pelo mundo."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 2,
+  "texto": "Por isto vocês conhecem o Espírito de Deus: todo espírito que confessa que Jesus Cristo veio na carne é de Deus,"
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 3,
+  "texto": "e todo espírito que não confessa que Jesus Cristo veio na carne não é de Deus; e este é o espírito do Anticristo, do qual vocês ouviram que vem. Agora ele já está no mundo."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 4,
+  "texto": "Vocês são de Deus, filhinhos, e venceram esses, porque maior é Aquele que está em vocês do que aquele que está no mundo."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 5,
+  "texto": "Eles são do mundo. Por isso falam do mundo, e o mundo os ouve."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 6,
+  "texto": "Nós somos de Deus. Quem conhece a Deus nos ouve. Quem não é de Deus não nos ouve. Por isto conhecemos o espírito da verdade e o espírito do erro."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 7,
+  "texto": "Amados, amemos uns aos outros, pois o amor é de Deus; e todo aquele que ama nasceu de Deus e conhece a Deus."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 8,
+  "texto": "Quem não ama não conhece a Deus, pois Deus é amor."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 9,
+  "texto": "Por isto o amor de Deus foi revelado em nós: que Deus enviou o Seu Filho unigênito ao mundo para que vivamos por meio Dele."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 10,
+  "texto": "Nisto está o amor: não que nós amamos a Deus, mas que Ele nos amou e enviou o Seu Filho como sacrifício de expiação pelos nossos pecados."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 11,
+  "texto": "Amados, se Deus nos amou assim, nós também devemos amar uns aos outros."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 12,
+  "texto": "Ninguém jamais viu a Deus. Se amamos uns aos outros, Deus permanece em nós, e o Seu amor foi aperfeiçoado em nós."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 13,
+  "texto": "Por isto sabemos que permanecemos Nele e Ele em nós, porque Ele nos deu do Seu Espírito."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 14,
+  "texto": "Nós vimos e testemunhamos que o Pai enviou o Filho como o Salvador do mundo."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 15,
+  "texto": "Todo aquele que confessa que Jesus é o Filho de Deus, Deus permanece nele, e ele em Deus."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 16,
+  "texto": "Nós conhecemos e cremos no amor que Deus tem por nós. Deus é amor, e quem permanece no amor permanece em Deus, e Deus permanece nele."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 17,
+  "texto": "Nisto o amor foi aperfeiçoado entre nós, para que tenhamos confiança no dia do julgamento, porque como Ele é, assim também somos nós neste mundo."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 18,
+  "texto": "Não há medo no amor; mas o amor perfeito lança fora o medo, porque o medo tem castigo. Quem tem medo não foi aperfeiçoado no amor."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 19,
+  "texto": "Nós O amamos, porque Ele nos amou primeiro."
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 20,
+  "texto": "Se alguém diz: “Eu amo a Deus”, e odeia o seu irmão, é mentiroso; pois quem não ama o seu irmão, a quem viu, como pode amar a Deus, a quem não viu?"
+ },
+ {
+  "livro": "1 João",
+  "cap": 4,
+  "vers": 21,
+  "texto": "Este mandamento nós temos Dele: que quem ama a Deus também ame o seu irmão."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 1,
+  "texto": "Quem crê que Jesus é o Cristo nasceu de Deus. Quem ama o Pai também ama o filho que nasceu Dele."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 2,
+  "texto": "Por isto sabemos que amamos os filhos de Deus, quando amamos a Deus e guardamos os Seus mandamentos."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 3,
+  "texto": "Pois isto é amar a Deus: que guardemos os Seus mandamentos. Os Seus mandamentos não são pesados."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 4,
+  "texto": "Pois tudo o que nasce de Deus vence o mundo. Esta é a vitória que venceu o mundo: a fé de vocês."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 5,
+  "texto": "Quem é aquele que vence o mundo, senão aquele que crê que Jesus é o Filho de Deus?"
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 6,
+  "texto": "Este é Ele, que veio por água e sangue, Jesus Cristo; não somente com a água, mas com a água e o sangue. É o Espírito que testemunha, porque o Espírito é a verdade."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 7,
+  "texto": "Pois são três os que testemunham:"
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 8,
+  "texto": "o Espírito, a água e o sangue; e os três concordam como um só."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 9,
+  "texto": "Se recebemos o testemunho dos homens, o testemunho de Deus é maior; pois este é o testemunho de Deus, que Ele testemunhou a respeito do Seu Filho."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 10,
+  "texto": "Quem crê no Filho de Deus tem o testemunho em si mesmo. Quem não crê em Deus O fez mentiroso, porque não creu no testemunho que Deus deu a respeito do Seu Filho."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 11,
+  "texto": "O testemunho é este: que Deus nos deu vida eterna, e esta vida está no Seu Filho."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 12,
+  "texto": "Quem tem o Filho tem a vida. Quem não tem o Filho de Deus não tem a vida."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 13,
+  "texto": "Escrevi estas coisas a vocês que creem no nome do Filho de Deus, para que saibam que têm vida eterna, e para que continuem a crer no nome do Filho de Deus."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 14,
+  "texto": "Esta é a confiança que temos Nele: que, se pedirmos alguma coisa conforme a Sua vontade, Ele nos ouve."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 15,
+  "texto": "E se sabemos que Ele nos ouve, tudo o que pedirmos, sabemos que temos os pedidos que Lhe fizemos."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 16,
+  "texto": "Se alguém vê o seu irmão cometendo um pecado que não leva à morte, pedirá, e Deus lhe dará vida, para os que cometem pecado que não leva à morte. Existe pecado que leva à morte. Não digo que ele faça um pedido a respeito deste."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 17,
+  "texto": "Toda injustiça é pecado, e existe pecado que não leva à morte."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 18,
+  "texto": "Sabemos que quem nasceu de Deus não peca, mas aquele que nasceu de Deus se guarda, e o maligno não o toca."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 19,
+  "texto": "Sabemos que somos de Deus, e o mundo inteiro está no poder do maligno."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 20,
+  "texto": "Sabemos que o Filho de Deus veio e nos deu entendimento, para que conheçamos Aquele que é verdadeiro; e estamos Naquele que é verdadeiro, no Seu Filho Jesus Cristo. Este é o Deus verdadeiro e a vida eterna."
+ },
+ {
+  "livro": "1 João",
+  "cap": 5,
+  "vers": 21,
+  "texto": "Filhinhos, guardem-se dos ídolos."
+ }
+]
