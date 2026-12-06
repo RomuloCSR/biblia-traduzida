@@ -1,0 +1,6 @@
+# Zips do site (saem em releases-site/) e arquivos gerados que não vão para o git
+*.zip
+releases-site/
+__pycache__/
+site/prints/
+site/_docs/verificacao.txt

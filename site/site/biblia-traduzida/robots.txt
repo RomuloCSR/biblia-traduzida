@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.biblialivre.app.br/biblia-traduzida/sitemap.xml
