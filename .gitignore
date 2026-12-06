@@ -1,0 +1,5 @@
+# Arquivos prontos e capturas: ficam fora do git
+releases-1.0/
+_capturas/
+app/windows/build/
+app/linux/build/
