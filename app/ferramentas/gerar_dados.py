@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bíblia Traduzida - apps 1.0: gera app/ui/dados/biblia.js a partir dos 66 JSON.
 
-Fonte única (só leitura): Documents/biblia-traduzida/texto/json/NN-LIVRO.json
+Fonte única (só leitura): texto/json/NN-LIVRO.json, neste mesmo repositório
 (campos livro, cap, vers, texto). O texto é copiado como está, sem nenhuma mudança.
 Uso (WSL):  python3 app/ferramentas/gerar_dados.py [pasta-dos-json]
 Depois rode conferir_dados.py (tem que dar "RESULTADO: OK, iguais").
@@ -16,7 +16,7 @@ import unicodedata
 AQUI = os.path.dirname(os.path.abspath(__file__))
 APP = os.path.dirname(AQUI)
 DOCS = os.path.dirname(os.path.dirname(APP))  # .../Documents
-FONTE_PADRAO = os.path.join(DOCS, "biblia-traduzida", "texto", "json")
+FONTE_PADRAO = os.path.join(os.path.dirname(APP), "texto", "json")  # o texto deste mesmo repositorio
 SAIDA = os.path.join(APP, "ui", "dados", "biblia.js")
 
 

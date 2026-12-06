@@ -12,9 +12,9 @@ import sys
 AQUI = os.path.dirname(os.path.abspath(__file__))
 APP = os.path.dirname(AQUI)
 DOCS = os.path.dirname(os.path.dirname(APP))
-FONTE_PADRAO = os.path.join(DOCS, "biblia-traduzida", "texto", "json")
+FONTE_PADRAO = os.path.join(os.path.dirname(APP), "texto", "json")  # o texto deste mesmo repositorio
 DADOS = os.path.join(APP, "ui", "dados", "biblia.js")
-URLS_SITE = os.path.join(DOCS, "biblia-traduzida-site", "_docs", "livros-urls.tsv")
+URLS_SITE = os.path.join(AQUI, "livros-urls.tsv")  # copia dentro do projeto
 
 
 def main():

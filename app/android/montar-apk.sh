@@ -6,7 +6,7 @@
 # Uso (PowerShell):
 #   wsl -e bash /mnt/c/Users/Shalom/Documents/biblia-traduzida-apps/app/android/montar-apk.sh
 set -euo pipefail
-RAIZ=/mnt/c/Users/Shalom/Documents/biblia-traduzida-apps
+RAIZ="$(cd "$(dirname "RAIZ=/mnt/c/Users/Shalom/Documents/biblia-traduzida-apps")/../.." && pwd)"  # raiz deste projeto, onde quer que esteja
 ORIGEM="$RAIZ/app"
 COPIA="$HOME/kc-traduzida-apk"
 SAIDA="$RAIZ/${1:-releases-1.0}"
