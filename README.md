@@ -35,6 +35,17 @@ As regras completas estão em [GLOSSARIO.md](GLOSSARIO.md).
 
 Os arquivos vão de `01-GENESIS` a `66-APOCALIPSE`. O [índice](texto/INDICE.md) tem os links de cada livro.
 
+| Pasta | O que tem |
+|---|---|
+| [texto](texto) | os dados: o texto da Bíblia (json, txt, md) |
+| [site](site) | o site: gerador (`scripts`), `assets`, `atualizar-site.ps1` e o site pronto em `site/site/biblia-traduzida` |
+| [app](app) | os aplicativos Android, Windows e Linux (a mesma tela em `app/ui`) |
+| [ferramentas](ferramentas) | o exportador dos formatos de texto |
+
+O site e os aplicativos leem só `texto/json` deste repositório.
+Para refazer o site: `powershell -ExecutionPolicy Bypass -File site\atualizar-site.ps1`. O zip sai em `releases-site/` (fora do git).
+O gerador do site veio da pasta separada `biblia-traduzida-site` em 06/12/2026.
+
 ## Achou um erro?
 
 Avise **somente pelo GitHub**, na aba [Issues](https://github.com/RomuloCSR/biblia-traduzida/issues). Diga o livro, o capítulo, o versículo e o que está errado.
