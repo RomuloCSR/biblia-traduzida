@@ -707,10 +707,10 @@ Bíblia Traduzida – Versão 12.2026
 **9** por isso, veja, abrirei o flanco de Moabe, tirando as cidades, as suas cidades que estão nas suas fronteiras, a glória do país, Bete-Jesimote, Baal-Meom e Quiriataim,  
 **10** para os filhos do oriente, para irem contra os filhos de Amom; e os darei como possessão, para que os filhos de Amom não sejam lembrados entre as nações.  
 **11** Executarei julgamentos sobre Moabe. Então saberão que eu sou o SENHOR.”  
-**12** “‘O Senhor DEUS diz: “Porque Edom agiu contra a casa de Judá, tomando vingança, e ofendeu gravemente, e se vingou deles,”  
+**12** “‘O Senhor DEUS diz: “Porque Edom agiu contra a casa de Judá, tomando vingança, e ofendeu gravemente, e se vingou deles”,  
 **13** por isso o Senhor DEUS diz: “Estenderei a minha mão sobre Edom, e eliminarei dela homem e animal; e a tornarei desolada desde Temã. Cairão pela espada até Dedã.  
 **14** Porei a minha vingança sobre Edom pela mão do meu povo Israel. Farão em Edom segundo o meu furor e segundo a minha ira. Então conhecerão a minha vingança”, diz o Senhor DEUS.  
-**15** “‘O Senhor DEUS diz: “Porque os filisteus se vingaram e tomaram vingança com desprezo da alma, para destruir com hostilidade perpétua,”  
+**15** “‘O Senhor DEUS diz: “Porque os filisteus se vingaram e tomaram vingança com desprezo da alma, para destruir com hostilidade perpétua”,  
 **16** por isso o Senhor DEUS diz: “Veja, estenderei a minha mão sobre os filisteus, e eliminarei os quereteus e destruirei o resto da costa do mar.  
 **17** Executarei grande vingança sobre eles com repreensões de ira. Então saberão que eu sou o SENHOR, quando eu puser a minha vingança sobre eles.”’”  
 

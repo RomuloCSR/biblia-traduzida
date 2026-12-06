@@ -39,7 +39,7 @@ Bíblia Traduzida – Versão 12.2026
 **4** Venham a Ele, uma pedra viva, de fato rejeitada pelos homens, mas escolhida por Deus, preciosa.  
 **5** Vocês também, como pedras vivas, são edificados como casa espiritual, para serem um sacerdócio santo, para oferecerem sacrifícios espirituais, aceitáveis a Deus por meio de Jesus Cristo.  
 **6** Porque está contido na Escritura: “Olhe, eu coloco em Sião uma pedra angular principal, escolhida e preciosa. Quem crê Nele não será desapontado.”  
-**7** Para vocês que creem, portanto, está a honra; mas para os que são desobedientes: “A pedra que os construtores rejeitaram se tornou a pedra angular principal,”  
+**7** Para vocês que creem, portanto, está a honra; mas para os que são desobedientes: “A pedra que os construtores rejeitaram se tornou a pedra angular principal”,  
 **8** e: “uma pedra de tropeço e uma rocha de ofensa.” Pois eles tropeçam na palavra, sendo desobedientes, para o que também foram designados.  
 **9** Mas vocês são uma raça escolhida, um sacerdócio real, uma nação santa, um povo para a posse de Deus, para que proclamem a excelência Daquele que os chamou das trevas para a Sua maravilhosa luz.  
 **10** No passado, vocês não eram um povo, mas agora são o povo de Deus; vocês, que não tinham obtido misericórdia, mas agora obtiveram misericórdia.  

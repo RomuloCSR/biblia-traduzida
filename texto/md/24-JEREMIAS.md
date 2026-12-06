@@ -29,7 +29,7 @@ Bíblia Traduzida – Versão 12.2026
 
 **1** A palavra do SENHOR veio a mim, dizendo:  
 **2** “Vá e proclame aos ouvidos de Jerusalém, dizendo: ‘O SENHOR diz: “Eu me lembro, a seu favor, da bondade da sua juventude, do seu amor de noiva, de como você foi atrás de mim no deserto, numa terra que não era semeada.  
-**3** Israel era santidade para o SENHOR, os primeiros frutos da Sua colheita. Todos os que o devoram serão considerados culpados. O mal virá sobre eles,”’ diz o SENHOR.”  
+**3** Israel era santidade para o SENHOR, os primeiros frutos da Sua colheita. Todos os que o devoram serão considerados culpados. O mal virá sobre eles”’, diz o SENHOR.”  
 **4** Ouçam a palavra do SENHOR, ó casa de Jacó, e todas as famílias da casa de Israel!  
 **5** O SENHOR diz: “Que injustiça os pais de vocês acharam em mim, para que se afastassem de mim, andassem atrás da vaidade inútil e se tornassem inúteis?  
 **6** Eles não disseram: ‘Onde está o SENHOR, que nos fez subir da terra do Egito, que nos conduziu pelo deserto, por uma terra de desertos e de covas, por uma terra de seca e de sombra da morte, por uma terra por onde ninguém passou, e onde nenhum homem morou?’  
@@ -808,7 +808,7 @@ Bíblia Traduzida – Versão 12.2026
 **28** porque ele enviou a nós na Babilônia, dizendo: O cativeiro é longo. Construam casas e habitem nelas. Plantem jardins e comam os seus frutos?”’”  
 **29** O sacerdote Sofonias leu esta carta aos ouvidos do profeta Jeremias.  
 **30** Então a palavra do SENHOR veio a Jeremias, dizendo:  
-**31** “Envie a todos os cativos, dizendo: ‘O SENHOR diz a respeito de Semaías, o neelamita: “Porque Semaías profetizou a vocês, e eu não o enviei, e ele fez vocês confiarem numa mentira,”  
+**31** “Envie a todos os cativos, dizendo: ‘O SENHOR diz a respeito de Semaías, o neelamita: “Porque Semaías profetizou a vocês, e eu não o enviei, e ele fez vocês confiarem numa mentira”,  
 **32** por isso o SENHOR diz: “Veja, eu castigarei Semaías, o neelamita, e a sua descendência. Ele não terá um homem que habite entre este povo. Ele não verá o bem que farei ao meu povo”, diz o SENHOR, “porque falou rebelião contra o SENHOR.”’”  
 
 ## Jeremias 30

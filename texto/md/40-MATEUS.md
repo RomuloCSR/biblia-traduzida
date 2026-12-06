@@ -540,7 +540,7 @@ Bíblia Traduzida – Versão 12.2026
 **2** “Por que os Teus discípulos desobedecem à tradição dos anciãos? Pois eles não lavam as mãos quando comem pão.”  
 **3** Ele respondeu a eles: “Por que vocês também desobedecem ao mandamento de Deus por causa da tradição de vocês?  
 **4** Pois Deus ordenou: ‘Honre seu pai e sua mãe,’ e: ‘Quem falar mal de pai ou de mãe, que seja morto.’  
-**5** Mas vocês dizem: ‘Quem disser a seu pai ou a sua mãe: “Qualquer ajuda que você poderia ter recebido de mim é um presente dedicado a Deus,”  
+**5** Mas vocês dizem: ‘Quem disser a seu pai ou a sua mãe: “Qualquer ajuda que você poderia ter recebido de mim é um presente dedicado a Deus”,  
 **6** ele não honrará seu pai ou sua mãe.’ Vocês anularam o mandamento de Deus por causa da tradição de vocês.  
 **7** Hipócritas! Bem profetizou Isaías sobre vocês, dizendo:  
 **8** ‘Este povo se aproxima de mim com a sua boca e me honra com os seus lábios; mas o coração deles está longe de mim.  
@@ -1100,7 +1100,7 @@ Bíblia Traduzida – Versão 12.2026
 **30** Cuspiram Nele, pegaram o caniço e bateram na Sua cabeça.  
 **31** Quando zombaram Dele, tiraram o manto Dele, vestiram as roupas Nele e O levaram embora para crucificá-Lo.  
 **32** Quando saíam, encontraram um homem de Cirene, chamado Simão, e o obrigaram a ir com eles, para que carregasse a Sua cruz.  
-**33** Quando chegaram a um lugar chamado “Gólgota”, isto é, “O lugar de uma caveira,”  
+**33** Quando chegaram a um lugar chamado “Gólgota”, isto é, “O lugar de uma caveira”,  
 **34** deram a Ele vinho azedo para beber misturado com fel. Quando o provou, não quis beber.  
 **35** Quando O crucificaram, dividiram a Sua roupa entre eles, lançando sortes,  
 **36** e se sentaram e O vigiaram ali.  

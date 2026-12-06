@@ -894,7 +894,7 @@ Bíblia Traduzida – Versão 12.2026
 **16** (pois vocês sabem como vivemos na terra do Egito e como passamos pelo meio das nações pelas quais vocês passaram;  
 **17** e vocês viram as abominações deles e os seus ídolos de madeira, pedra, prata e ouro, que estavam entre eles);  
 **18** para que não haja entre vocês homem, mulher, família ou tribo cujo coração hoje se afaste do SENHOR, nosso Deus, para ir servir aos deuses daquelas nações; para que não haja entre vocês uma raiz que produza veneno amargo;  
-**19** e aconteça que, quando ele ouvir as palavras desta maldição, ele se abençoe no seu coração, dizendo: “Terei paz, ainda que eu ande na teimosia do meu coração,” para destruir o úmido com o seco.  
+**19** e aconteça que, quando ele ouvir as palavras desta maldição, ele se abençoe no seu coração, dizendo: “Terei paz, ainda que eu ande na teimosia do meu coração”, para destruir o úmido com o seco.  
 **20** O SENHOR não o perdoará, mas então o furor do SENHOR e o Seu ciúme fumegarão contra aquele homem, e toda a maldição que está escrita neste livro cairá sobre ele, e o SENHOR apagará o nome dele de debaixo do céu.  
 **21** O SENHOR o separará para o mal de todas as tribos de Israel, conforme todas as maldições da aliança escritas neste livro da lei.  
 **22** A geração que virá — os filhos de vocês que se levantarem depois de vocês, e o estrangeiro que vier de uma terra distante — dirá, quando virem as pragas daquela terra e as doenças com que o SENHOR a fez adoecer,  

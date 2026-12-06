@@ -7,7 +7,7 @@ Bíblia Traduzida – Versão 12.2026
 
 **1** No princípio, Deus criou os céus e a terra.  
 **2** A terra era sem forma e vazia. A escuridão estava sobre a superfície do abismo, e o Espírito de Deus pairava sobre a superfície das águas.  
-**3** Deus disse: “Haja luz,” e houve luz.  
+**3** Deus disse: “Haja luz”, e houve luz.  
 **4** Deus viu a luz, e viu que era boa. Deus separou a luz da escuridão.  
 **5** Deus chamou a luz de “dia”, e à escuridão Ele chamou de “noite”. Houve fim da tarde e houve manhã, o primeiro dia.  
 **6** Deus disse: “Haja uma extensão no meio das águas, e que ela separe as águas das águas.”  
