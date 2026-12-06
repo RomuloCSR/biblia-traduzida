@@ -2,7 +2,7 @@
 # Teste no WSLg: extrai o pacote, abre o biblia-traduzida, salva o print de cada tela e fecha sozinho.
 # Uso (PowerShell): wsl -e bash /mnt/c/Users/Shalom/Documents/biblia-traduzida-apps/app/linux/testar-wslg.sh
 set -e
-RAIZ="$(cd "$(dirname "RAIZ=/mnt/c/Users/Shalom/Documents/biblia-traduzida-apps")/../.." && pwd)"  # raiz deste projeto, onde quer que esteja
+RAIZ="$(cd "$(dirname "$0")/../.." && pwd)"  # raiz deste projeto, onde quer que esteja
 CAP="$RAIZ/_capturas"
 T="$HOME/kc-traduzida-linux-teste"
 rm -rf "$T"; mkdir -p "$T" "$CAP"

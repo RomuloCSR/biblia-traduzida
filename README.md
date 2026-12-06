@@ -39,9 +39,10 @@ Os arquivos vão de `01-GENESIS` a `66-APOCALIPSE`. O [índice](texto/INDICE.md)
 |---|---|
 | [texto](texto) | os dados: o texto da Bíblia (json, txt, md) |
 | [site](site) | o site: gerador (`scripts`), `assets`, `atualizar-site.ps1` e o site pronto em `site/site/biblia-traduzida` |
+| [app](app) | os aplicativos Android, Windows e Linux (a mesma tela em `app/ui`) |
 | [ferramentas](ferramentas) | o exportador dos formatos de texto |
 
-Este projeto ainda não tem app próprio. O site lê só `texto/json` deste repositório.
+O site e os aplicativos leem só `texto/json` deste repositório.
 Para refazer o site: `powershell -ExecutionPolicy Bypass -File site\atualizar-site.ps1`. O zip sai em `releases-site/` (fora do git).
 O gerador do site veio da pasta separada `biblia-traduzida-site` em 06/12/2026.
 
