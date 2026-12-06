@@ -1,0 +1,156 @@
+/* Bíblia Traduzida - apps 1.0 (Android, Windows, Linux): uma tela só, sem internet.
+   Cores e medidas copiadas do site da Bíblia Traduzida (biblia-traduzida-site/assets/css/estilo.css),
+   que segue o visual do Android APK da ARC-1911: topo #2C3E50, linha amarela #F7DC6F,
+   barras #EAECEE, papel #FAF8F5, texto #1C2833, botões #6200EE (escuro: #BB86FC com letra preta).
+   Botões pílula, 44 px de toque, foco visível. Para mudar cores, mude só as variáveis abaixo. */
+:root {
+  --topo: #2C3E50;
+  --cor: #6200EE; --cor-texto: #FFFFFF; --cor-forte: #3700B3; --cor-hover: #4B00C2;
+  --ouro: #F7DC6F; --topo-sub: #EAECEE;
+  --barra: #EAECEE; --papel: #FAF8F5; --painel: #FFFFFF; --texto: #1C2833; --destaque: #6200EE;
+  --sombra: rgba(0, 0, 0, 0.18); --foco: #1C2833; --marca: rgba(98, 0, 238, 0.12);
+  --fonte-base: 18px;
+  --fonte-ui: Roboto, "Segoe UI", "Noto Sans", "Ubuntu", system-ui, sans-serif;
+}
+[data-cor="azul"]  { --topo: #0D47A1; --cor: #0D47A1; --cor-forte: #002171; --cor-hover: #0A3A85; --destaque: #0D47A1; --marca: rgba(13, 71, 161, 0.12); }
+[data-cor="vinho"] { --topo: #7B1E3C; --cor: #7B1E3C; --cor-forte: #4F0F25; --cor-hover: #651830; --destaque: #7B1E3C; --marca: rgba(123, 30, 60, 0.12); }
+[data-cor="verde"] { --topo: #1B5E20; --cor: #1B5E20; --cor-forte: #003300; --cor-hover: #164D1A; --destaque: #1B5E20; --marca: rgba(27, 94, 32, 0.12); }
+
+[data-modo="escuro"] {
+  --barra: #24272C; --papel: #1B1D21; --painel: #24272C; --texto: #E6E6E6; --sombra: rgba(0, 0, 0, 0.5);
+  --foco: #F7DC6F; --cor-texto: #000000;
+  --cor: #BB86FC; --cor-hover: #D3B3FD; --cor-forte: #3700B3; --destaque: #BB86FC;
+  --marca: rgba(187, 134, 252, 0.18);
+}
+[data-modo="escuro"][data-cor="azul"]  { --cor: #90CAF9; --cor-hover: #BBDEFB; --cor-forte: #0D47A1; --destaque: #90CAF9; --marca: rgba(144, 202, 249, 0.18); }
+[data-modo="escuro"][data-cor="vinho"] { --cor: #F2A7BD; --cor-hover: #F8C8D6; --cor-forte: #7B1E3C; --destaque: #F2A7BD; --marca: rgba(242, 167, 189, 0.18); }
+[data-modo="escuro"][data-cor="verde"] { --cor: #A5D6A7; --cor-hover: #C8E6C9; --cor-forte: #1B5E20; --destaque: #A5D6A7; --marca: rgba(165, 214, 167, 0.18); }
+
+@media (min-width: 700px) { :root { --fonte-base: 20px; } }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden;
+  font-family: var(--fonte-ui); background: var(--papel); color: var(--texto); line-height: 1.5;
+  -webkit-tap-highlight-color: transparent;
+}
+p { margin: 0; }
+:focus { outline: none; }
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; }
+.topo :focus-visible, .cab :focus-visible { outline-color: var(--ouro); }
+
+/* ---------- Topo ---------- */
+.topo {
+  flex: none; display: flex; align-items: center; gap: 8px;
+  background: var(--topo); color: #FFFFFF; padding: 12px 10px 12px 14px;
+  padding-top: max(12px, env(safe-area-inset-top));
+}
+.topo .logo { flex: none; display: block; width: 44px; height: 44px; border-radius: 10px; }
+.topo .info { flex: 1; min-width: 0; }
+.topo .marca { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.3; }
+.topo .edicao { color: var(--ouro); font-size: 12px; font-weight: 700; margin-top: 2px; }
+.topo .onde { color: var(--topo-sub); font-size: 13px; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.topo .icone {
+  background: rgba(255, 255, 255, 0.16); color: #FFFFFF;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+.topo .icone:hover { background: rgba(255, 255, 255, 0.28); }
+[data-cor="padrao"] .topo .icone { background: var(--cor); color: var(--cor-texto); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3); }
+[data-cor="padrao"] .topo .icone:hover { background: var(--cor-hover); }
+.amostra {
+  display: inline-block; width: 20px; height: 20px; border-radius: 50%; border: 2px solid #FFFFFF;
+  background: conic-gradient(#6200EE 0 25%, #0D47A1 0 50%, #7B1E3C 0 75%, #1B5E20 0);
+}
+.info-i {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 22px; height: 22px; border: 2px solid currentColor; border-radius: 50%;
+  font-size: 14px; font-weight: 700; font-family: Georgia, serif; line-height: 1;
+}
+
+/* ---------- Botões pílula (44 px de toque) ---------- */
+button, .botao {
+  font: inherit; border: 0; cursor: pointer; border-radius: 999px;
+  background: var(--cor); color: var(--cor-texto); text-decoration: none;
+  min-height: 44px; min-width: 44px; padding: 0 12px; font-weight: 700; letter-spacing: .4px;
+  font-size: 13px; box-shadow: 0 1px 3px var(--sombra);
+  display: inline-flex; align-items: center; justify-content: center; text-align: center; gap: .4em;
+  transition: background .12s, transform .06s;
+}
+button:hover, .botao:hover { background: var(--cor-hover); }
+button:active, .botao:active { transform: scale(.97); }
+button:disabled { opacity: .4; cursor: default; box-shadow: none; transform: none; background: var(--cor); }
+button.contorno { background: transparent; color: var(--destaque); box-shadow: inset 0 0 0 2px var(--destaque); }
+button.contorno:hover { background: var(--marca); }
+.icone { width: 44px; padding: 0; font-size: 19px; flex: none; }
+
+/* ---------- Barras (AT | Livro | Cap. em cima; Ant. A− A+ Copiar Enviar Próx. embaixo) ---------- */
+.seletores, .barra-baixo { flex: none; display: flex; gap: 6px; background: var(--barra); }
+.seletores { padding: 8px; }
+.seletores button { flex: 1; min-width: 0; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.seletores button:nth-child(1) { flex: .75; }
+.seletores button:nth-child(2) { flex: 1.85; }
+.barra-baixo { padding: 6px; padding-bottom: max(6px, env(safe-area-inset-bottom)); gap: 4px; }
+.barra-baixo button { flex: 1; min-width: 0; padding: 0 2px; font-size: 12px; text-transform: uppercase; white-space: nowrap; }
+.barra-baixo .ant, .barra-baixo .prox { flex: 1.15; }
+.barra-baixo .meio { flex: .75; }
+
+/* ---------- Leitura ---------- */
+main { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.papel { max-width: 52em; margin: 0 auto; padding: 14px 18px 28px; }
+.referencia { color: var(--destaque); font-size: 1.3rem; margin: 2px 0 12px; }
+.texto { font-size: var(--fonte, var(--fonte-base)); line-height: 1.35; -webkit-user-select: text; user-select: text; }
+.texto p { margin: 0 0 1em; padding: 2px 6px; border-radius: 6px; cursor: pointer; }
+.texto p.marcado { background: var(--marca); box-shadow: -4px 0 0 var(--destaque); }
+.texto .num { font-weight: 400; }
+.texto .nota { font-style: italic; opacity: .75; }
+
+/* ---------- Painéis (livros, capítulos, Sobre) ---------- */
+.fundo {
+  position: fixed; inset: 0; z-index: 10; background: rgba(0, 0, 0, .45);
+  display: flex; align-items: center; justify-content: center; padding: 12px;
+}
+.fundo[hidden] { display: none; }
+.painel {
+  background: var(--painel); color: var(--texto); border-radius: 16px;
+  width: min(900px, 100%); max-height: 100%; display: flex; flex-direction: column;
+  box-shadow: 0 10px 40px var(--sombra); overflow: hidden;
+}
+.painel.estreito { width: min(560px, 100%); }
+.cab { flex: none; display: flex; align-items: center; gap: 8px; padding: 10px 12px 10px 16px; background: var(--topo); color: #FFFFFF; }
+.cab h2 { flex: 1; margin: 0; font-size: 17px; }
+.cab .icone { background: rgba(255, 255, 255, 0.16); color: #FFFFFF; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35); }
+.abas { flex: none; display: flex; gap: 6px; padding: 10px 14px 0; }
+.abas button { flex: 1; background: var(--barra); color: var(--texto); box-shadow: none; }
+.abas button[aria-pressed="true"] { background: var(--cor); color: var(--cor-texto); }
+.grade { display: grid; gap: 8px; padding: 14px; overflow-y: auto; }
+.grade.livros { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+.grade.caps { grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); }
+.grade button { font-size: 14px; letter-spacing: .2px; padding: 0 8px; }
+.grade button.atual { outline: 3px solid var(--ouro); outline-offset: -3px; }
+[data-modo="claro"] .grade button.atual { outline-color: var(--texto); }
+.sobre { padding: 16px 20px 20px; line-height: 1.6; font-size: 15.5px; overflow-y: auto; }
+.sobre p { margin: 0 0 12px; }
+.sobre h3 { font-size: 1.05rem; margin: 16px 0 8px; color: var(--destaque); }
+.sobre a:not(.botao) { color: var(--destaque); word-break: break-all; }
+.sobre .versao-app { opacity: .9; }
+.acoes { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.acoes .botao, .acoes button { padding: 0 18px; }
+
+/* ---------- Aviso rápido "Copiado" ---------- */
+#aviso {
+  position: fixed; left: 50%; bottom: 76px; transform: translateX(-50%); z-index: 20;
+  background: #1C2833; color: #FFFFFF; padding: 10px 18px; border-radius: 999px; max-width: 92vw; text-align: center;
+  font-size: 14px; opacity: 0; transition: opacity .2s; pointer-events: none;
+}
+#aviso.visivel { opacity: .95; }
+
+@media (max-width: 520px) {
+  button, .botao { font-size: 12px; padding: 0 6px; letter-spacing: .3px; }
+  .topo { gap: 6px; padding-left: 10px; padding-right: 8px; }
+  .topo .marca { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  button, .botao, #aviso { transition: none; }
+}

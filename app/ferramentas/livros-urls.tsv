@@ -1,0 +1,67 @@
+arquivo	nome	pasta	pagina_do_livro	capitulos	primeiro_capitulo
+01-GENESIS.json	Gênesis	genesis/	livro-de-genesis.html	50	genesis1.html
+02-EXODO.json	Êxodo	exodo/	livro-de-exodo.html	40	exodo1.html
+03-LEVITICO.json	Levítico	levitico/	livro-de-levitico.html	27	levitico1.html
+04-NUMEROS.json	Números	numeros/	livro-de-numeros.html	36	numeros1.html
+05-DEUTERONOMIO.json	Deuteronômio	deuteronomio/	livro-de-deuteronomio.html	34	deuteronomio1.html
+06-JOSUE.json	Josué	josue/	livro-de-josue.html	24	josue1.html
+07-JUIZES.json	Juízes	juizes/	livro-de-juizes.html	21	juizes1.html
+08-RUTE.json	Rute	rute/	livro-de-rute.html	4	rute1.html
+09-1SAMUEL.json	1 Samuel	1-samuel/	livro-de-1-samuel.html	31	1-samuel1.html
+10-2SAMUEL.json	2 Samuel	2-samuel/	livro-de-2-samuel.html	24	2-samuel1.html
+11-1REIS.json	1 Reis	1-reis/	livro-de-1-reis.html	22	1-reis1.html
+12-2REIS.json	2 Reis	2-reis/	livro-de-2-reis.html	25	2-reis1.html
+13-1CRONICAS.json	1 Crônicas	1-cronicas/	livro-de-1-cronicas.html	29	1-cronicas1.html
+14-2CRONICAS.json	2 Crônicas	2-cronicas/	livro-de-2-cronicas.html	36	2-cronicas1.html
+15-ESDRAS.json	Esdras	esdras/	livro-de-esdras.html	10	esdras1.html
+16-NEEMIAS.json	Neemias	neemias/	livro-de-neemias.html	13	neemias1.html
+17-ESTER.json	Ester	ester/	livro-de-ester.html	10	ester1.html
+18-JO.json	Jó	jo/	livro-de-jo.html	42	jo1.html
+19-SALMOS.json	Salmos	salmos/	livro-de-salmos.html	150	salmos1.html
+20-PROVERBIOS.json	Provérbios	proverbios/	livro-de-proverbios.html	31	proverbios1.html
+21-ECLESIASTES.json	Eclesiastes	eclesiastes/	livro-de-eclesiastes.html	12	eclesiastes1.html
+22-CANTICOS.json	Cânticos	canticos/	livro-de-canticos.html	8	canticos1.html
+23-ISAIAS.json	Isaías	isaias/	livro-de-isaias.html	66	isaias1.html
+24-JEREMIAS.json	Jeremias	jeremias/	livro-de-jeremias.html	52	jeremias1.html
+25-LAMENTACOES.json	Lamentações	lamentacoes/	livro-de-lamentacoes.html	5	lamentacoes1.html
+26-EZEQUIEL.json	Ezequiel	ezequiel/	livro-de-ezequiel.html	48	ezequiel1.html
+27-DANIEL.json	Daniel	daniel/	livro-de-daniel.html	12	daniel1.html
+28-OSEIAS.json	Oseias	oseias/	livro-de-oseias.html	14	oseias1.html
+29-JOEL.json	Joel	joel/	livro-de-joel.html	3	joel1.html
+30-AMOS.json	Amós	amos/	livro-de-amos.html	9	amos1.html
+31-OBADIAS.json	Obadias	obadias/	livro-de-obadias.html	1	obadias1.html
+32-JONAS.json	Jonas	jonas/	livro-de-jonas.html	4	jonas1.html
+33-MIQUEIAS.json	Miqueias	miqueias/	livro-de-miqueias.html	7	miqueias1.html
+34-NAUM.json	Naum	naum/	livro-de-naum.html	3	naum1.html
+35-HABACUQUE.json	Habacuque	habacuque/	livro-de-habacuque.html	3	habacuque1.html
+36-SOFONIAS.json	Sofonias	sofonias/	livro-de-sofonias.html	3	sofonias1.html
+37-AGEU.json	Ageu	ageu/	livro-de-ageu.html	2	ageu1.html
+38-ZACARIAS.json	Zacarias	zacarias/	livro-de-zacarias.html	14	zacarias1.html
+39-MALAQUIAS.json	Malaquias	malaquias/	livro-de-malaquias.html	4	malaquias1.html
+40-MATEUS.json	Mateus	mateus/	livro-de-mateus.html	28	mateus1.html
+41-MARCOS.json	Marcos	marcos/	livro-de-marcos.html	16	marcos1.html
+42-LUCAS.json	Lucas	lucas/	livro-de-lucas.html	24	lucas1.html
+43-JOAO.json	João	joao/	livro-de-joao.html	21	joao1.html
+44-ATOS.json	Atos	atos/	livro-de-atos.html	28	atos1.html
+45-ROMANOS.json	Romanos	romanos/	livro-de-romanos.html	16	romanos1.html
+46-1CORINTIOS.json	1 Coríntios	1-corintios/	livro-de-1-corintios.html	16	1-corintios1.html
+47-2CORINTIOS.json	2 Coríntios	2-corintios/	livro-de-2-corintios.html	13	2-corintios1.html
+48-GALATAS.json	Gálatas	galatas/	livro-de-galatas.html	6	galatas1.html
+49-EFESIOS.json	Efésios	efesios/	livro-de-efesios.html	6	efesios1.html
+50-FILIPENSES.json	Filipenses	filipenses/	livro-de-filipenses.html	4	filipenses1.html
+51-COLOSSENSES.json	Colossenses	colossenses/	livro-de-colossenses.html	4	colossenses1.html
+52-1TESSALONICENSES.json	1 Tessalonicenses	1-tessalonicenses/	livro-de-1-tessalonicenses.html	5	1-tessalonicenses1.html
+53-2TESSALONICENSES.json	2 Tessalonicenses	2-tessalonicenses/	livro-de-2-tessalonicenses.html	3	2-tessalonicenses1.html
+54-1TIMOTEO.json	1 Timóteo	1-timoteo/	livro-de-1-timoteo.html	6	1-timoteo1.html
+55-2TIMOTEO.json	2 Timóteo	2-timoteo/	livro-de-2-timoteo.html	4	2-timoteo1.html
+56-TITO.json	Tito	tito/	livro-de-tito.html	3	tito1.html
+57-FILEMOM.json	Filemom	filemom/	livro-de-filemom.html	1	filemom1.html
+58-HEBREUS.json	Hebreus	hebreus/	livro-de-hebreus.html	13	hebreus1.html
+59-TIAGO.json	Tiago	tiago/	livro-de-tiago.html	5	tiago1.html
+60-1PEDRO.json	1 Pedro	1-pedro/	livro-de-1-pedro.html	5	1-pedro1.html
+61-2PEDRO.json	2 Pedro	2-pedro/	livro-de-2-pedro.html	3	2-pedro1.html
+62-1JOAO.json	1 João	1-joao/	livro-de-1-joao.html	5	1-joao1.html
+63-2JOAO.json	2 João	2-joao/	livro-de-2-joao.html	1	2-joao1.html
+64-3JOAO.json	3 João	3-joao/	livro-de-3-joao.html	1	3-joao1.html
+65-JUDAS.json	Judas	judas/	livro-de-judas.html	1	judas1.html
+66-APOCALIPSE.json	Apocalipse	apocalipse/	livro-de-apocalipse.html	22	apocalipse1.html

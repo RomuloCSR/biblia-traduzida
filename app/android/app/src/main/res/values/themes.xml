@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Barra de status e de navegação na cor do topo (#2C3E50), fundo do papel #FAF8F5. -->
+    <style name="Theme.BibliaTraduzida" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FF2C3E50</item>
+        <item name="android:navigationBarColor">#FF2C3E50</item>
+        <item name="android:windowBackground">@color/papel</item>
+        <item name="android:colorPrimary">#FF2C3E50</item>
+        <item name="android:colorAccent">#FF6200EE</item>
+    </style>
+    <color name="papel">#FFFAF8F5</color>
+    <!-- Fundo do ícone adaptativo (Android 8+): o marrom do ícone do site -->
+    <color name="ic_biblia_fundo">#FF5B3418</color>
+</resources>
