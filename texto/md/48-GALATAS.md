@@ -68,7 +68,7 @@ Bíblia Traduzida – Versão 12.2026
 **10** Pois todos os que são das obras da Lei estão debaixo de maldição. Pois está escrito: “Maldito todo aquele que não permanece em todas as coisas que estão escritas no livro da Lei, para fazê-las.”  
 **11** Ora, que nenhum homem é justificado pela Lei diante de Deus é evidente, pois: “O justo viverá pela fé.”  
 **12** A Lei não é da fé, mas: “O homem que as praticar viverá por elas.”  
-**13** Cristo nos resgatou da maldição da Lei, tornando-Se maldição por nós. Pois está escrito: “Maldito todo aquele que é pendurado num madeiro,”  
+**13** Cristo nos resgatou da maldição da Lei, tornando-Se maldição por nós. Pois está escrito: “Maldito todo aquele que é pendurado num madeiro”,  
 **14** para que a bênção de Abraão chegasse aos gentios por meio de Cristo Jesus, para que recebêssemos a promessa do Espírito pela fé.  
 **15** Irmãos, falando em termos humanos, embora seja apenas a aliança de um homem, quando ela foi confirmada, ninguém a anula nem acrescenta a ela.  
 **16** Ora, as promessas foram ditas a Abraão e à sua descendência. Ele não diz: “Aos descendentes”, como de muitos, mas como de um só: “À sua descendência”, que é Cristo.  

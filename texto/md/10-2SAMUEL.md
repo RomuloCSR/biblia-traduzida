@@ -132,7 +132,7 @@ Bíblia Traduzida – Versão 12.2026
 **3** Assim todos os anciãos de Israel vieram ao rei, a Hebrom, e o rei Davi fez uma aliança com eles em Hebrom diante do SENHOR; e ungiram Davi rei sobre Israel.  
 **4** Davi tinha trinta anos quando começou a reinar, e reinou quarenta anos.  
 **5** Em Hebrom reinou sobre Judá sete anos e seis meses, e em Jerusalém reinou trinta e três anos sobre todo o Israel e Judá.  
-**6** O rei e os seus homens foram a Jerusalém contra os jebuseus, os habitantes da terra, que falaram a Davi, dizendo: “Os cegos e os aleijados vão manter você fora daqui,” pensando: “Davi não pode entrar aqui.”  
+**6** O rei e os seus homens foram a Jerusalém contra os jebuseus, os habitantes da terra, que falaram a Davi, dizendo: “Os cegos e os aleijados vão manter você fora daqui”, pensando: “Davi não pode entrar aqui.”  
 **7** No entanto, Davi tomou a fortaleza de Sião. Esta é a cidade de Davi.  
 **8** Davi disse naquele dia: “Quem ferir os jebuseus, que suba pelo canal de água e fira esses aleijados e cegos, que são odiados pela alma de Davi.” Por isso dizem: “Os cegos e os aleijados não podem entrar na casa.”  
 **9** Davi morou na fortaleza, e a chamou de cidade de Davi. Davi construiu em volta, desde Milo para dentro.  

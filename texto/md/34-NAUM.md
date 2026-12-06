@@ -35,7 +35,7 @@ Bíblia Traduzida – Versão 12.2026
 **10** Ela está vazia, deserta e devastada. O coração derrete, os joelhos se chocam, os corpos e os rostos deles ficaram pálidos.  
 **11** Onde está a toca dos leões, e o lugar de alimentação dos leões jovens, onde o leão e a leoa andavam com os filhotes do leão, e ninguém os fazia ter medo?  
 **12** O leão despedaçou o bastante para os seus filhotes, e estrangulou presa para as suas leoas, e encheu as suas cavernas com o que matou e as suas tocas com a presa.  
-**13** “Veja, eu estou contra você,” diz o SENHOR dos Exércitos, “e queimarei os carros dela na fumaça, e a espada devorará os seus leões jovens; e eliminarei a sua presa da terra, e a voz dos seus mensageiros não será mais ouvida.”  
+**13** “Veja, eu estou contra você”, diz o SENHOR dos Exércitos, “e queimarei os carros dela na fumaça, e a espada devorará os seus leões jovens; e eliminarei a sua presa da terra, e a voz dos seus mensageiros não será mais ouvida.”  
 
 ## Naum 3
 
@@ -43,7 +43,7 @@ Bíblia Traduzida – Versão 12.2026
 **2** O barulho do chicote, o barulho do ranger de rodas, cavalos que empinam e carros que saltam,  
 **3** o cavaleiro avançando, e a espada reluzente, a lança brilhante, e uma multidão de mortos, e um grande monte de cadáveres, e não há fim para os corpos. Eles tropeçam nos seus corpos  
 **4** por causa da multidão das prostituições da sedutora prostituta, a senhora da feitiçaria, que vende nações pela sua prostituição, e famílias pela sua feitiçaria.  
-**5** “Veja, eu estou contra você,” diz o SENHOR dos Exércitos, “e levantarei a sua saia sobre o seu rosto. Mostrarei às nações a sua nudez, e aos reinos a sua vergonha.  
+**5** “Veja, eu estou contra você”, diz o SENHOR dos Exércitos, “e levantarei a sua saia sobre o seu rosto. Mostrarei às nações a sua nudez, e aos reinos a sua vergonha.  
 **6** Lançarei sobre você imundície abominável e farei de você uma coisa vil, e farei de você um espetáculo.  
 **7** Acontecerá que todos os que olharem para você fugirão de você, e dirão: ‘Nínive está devastada! Quem lamentará por ela?’ Onde buscarei consoladores para você?”  
 **8** Você é melhor do que No-Amom, que estava situada entre os rios, que tinha as águas ao redor dela, cuja muralha era o mar, e o seu muro era do mar?  

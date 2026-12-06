@@ -635,7 +635,7 @@ Bíblia Traduzida – Versão 12.2026
 **15** Lembrem-se para sempre da Sua aliança, da palavra que Ele ordenou a mil gerações,  
 **16** da aliança que Ele fez com Abraão, do Seu juramento a Isaque.  
 **17** Ele a confirmou a Jacó como estatuto, e a Israel como aliança eterna,  
-**18** dizendo: “Eu darei a você a terra de Canaã, a porção da sua herança,”  
+**18** dizendo: “Eu darei a você a terra de Canaã, a porção da sua herança”,  
 **19** quando vocês eram apenas poucos homens em número, sim, pouquíssimos, e estrangeiros nela.  
 **20** Eles andaram de nação em nação, de um reino para outro povo.  
 **21** Ele não permitiu que homem nenhum lhes fizesse mal. Sim, repreendeu reis por causa deles,  

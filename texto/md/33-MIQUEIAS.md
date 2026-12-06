@@ -34,7 +34,7 @@ Bíblia Traduzida – Versão 12.2026
 **8** Mas ultimamente o meu povo se levantou como inimigo. Vocês tiram o manto e a roupa dos que passam sem preocupação, voltando da batalha.  
 **9** Vocês expulsam as mulheres do meu povo das suas casas agradáveis; dos filhos pequenos delas vocês tiram a minha bênção para sempre.  
 **10** Levantem-se e partam! Pois este não é o lugar de descanso de vocês, por causa da impureza que destrói, até com uma destruição grave.  
-**11** Se um homem que anda num espírito de falsidade mente, dizendo: “Eu profetizarei a você sobre vinho e bebida forte,” ele seria o profeta deste povo.  
+**11** Se um homem que anda num espírito de falsidade mente, dizendo: “Eu profetizarei a você sobre vinho e bebida forte”, ele seria o profeta deste povo.  
 **12** Eu certamente reunirei todos vocês, Jacó. Certamente juntarei o remanescente de Israel. Eu os colocarei juntos como as ovelhas de Bozra, como um rebanho no meio do seu pasto. Eles fervilharão de gente.  
 **13** Aquele que abre o caminho sobe diante deles. Eles abrem passagem pelo portão, e saem. O rei deles passa adiante deles, com o SENHOR à frente deles.  
 
@@ -60,7 +60,7 @@ Bíblia Traduzida – Versão 12.2026
 **3** e Ele julgará entre muitos povos, e decidirá a respeito de nações fortes que estão longe. Eles martelarão as suas espadas em arados, e as suas lanças em podadeiras. Nação não levantará espada contra nação, nem aprenderão mais a guerra.  
 **4** Mas cada homem se sentará debaixo da sua videira e debaixo da sua figueira. Ninguém os fará ter medo, pois a boca do SENHOR dos Exércitos falou.  
 **5** De fato todas as nações podem andar em nome dos seus deuses, mas nós andaremos em nome do SENHOR, nosso Deus, para todo o sempre.  
-**6** “Naquele dia,” diz o SENHOR, “eu reunirei o que é manco, e juntarei o que foi expulso, e o que eu afligi;  
+**6** “Naquele dia”, diz o SENHOR, “eu reunirei o que é manco, e juntarei o que foi expulso, e o que eu afligi;  
 **7** e farei do que era manco um remanescente, e do que foi lançado para longe uma nação forte: e o SENHOR reinará sobre eles no monte Sião, desde então, até para sempre.”  
 **8** Você, torre do rebanho, a colina da filha de Sião, a você virá. Sim, o primeiro domínio virá, o reino da filha de Jerusalém.  
 **9** Agora, por que você grita em voz alta? Não há rei em você? O seu conselheiro pereceu, para que dores tomem você como uma mulher em trabalho de parto?  

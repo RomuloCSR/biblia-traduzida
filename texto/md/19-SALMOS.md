@@ -2729,7 +2729,7 @@ Bíblia Traduzida – Versão 12.2026
 **8** Se eu subir ao céu, Tu estás lá. Se eu fizer a minha cama no Sheol, eis que Tu estás lá!  
 **9** Se eu tomar as asas da aurora, e me estabelecer nos confins do mar,  
 **10** até ali a Tua mão me guiará, e a Tua mão direita me segurará.  
-**11** Se eu disser: “Com certeza a escuridão me cobrirá. A luz ao meu redor será noite,”  
+**11** Se eu disser: “Com certeza a escuridão me cobrirá. A luz ao meu redor será noite”,  
 **12** até a escuridão não se esconde de Ti, mas a noite brilha como o dia. A escuridão é como luz para Ti.  
 **13** Pois Tu formaste o meu íntimo. Tu me teceste no ventre da minha mãe.  
 **14** Eu Te darei graças, pois fui feito de modo assombroso e maravilhoso. As Tuas obras são maravilhosas. A minha alma sabe isso muito bem.  
