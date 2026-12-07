@@ -83,6 +83,9 @@
     var texto = ref + "\n\n" + linhas.join("\n\n") + "\n\n" + url +
       "\n\n—\nBíblia Traduzida\nTraduzida do inglês (WEB, domínio público) com ajuda de IA\n" +
       "Projeto aberto: https://github.com/RomuloCSR/biblia-traduzida\n" +
+      "Android (celular): https://github.com/RomuloCSR/biblia-traduzida-celular-android-apk\n" +
+      "Windows (computador): https://github.com/RomuloCSR/biblia-traduzida-windows-app\n" +
+      "Linux (computador): https://github.com/RomuloCSR/biblia-traduzida-aplicativo-linux\n" +
       "Doação espontânea para a obra via PIX: 21980934118";
     return { ref: ref, url: url, texto: texto, versos: marc.length };
   }
