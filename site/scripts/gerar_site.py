@@ -31,12 +31,18 @@ VERSAO = "Versão 12.2026"
 VERSAO_CURTA = "v.12/26"  # topo azul-escuro, mais curto no celular (dono, 04/12/2026)
 LINHA = "Tradução en-USA → pt-BR com IAs."
 N_AT = 39
-VERSAO_CSS = "20261204a"
+VERSAO_CSS = "20261207a"  # muda a cada envio: o navegador busca o CSS/JS novo
 
 APPS = [
     ("App Windows", "https://github.com/RomuloCSR/biblia-almeida-1911-windows-app"),
     ("Android APK", "https://github.com/RomuloCSR/biblia-almeida-1911-celular-android-apk"),
     ("App Linux", "https://github.com/RomuloCSR/biblia-almeida-arc1911-aplicativo-linux"),
+]
+# Botões de download dos apps da Bíblia Traduzida, iguais aos do Quiz Bíblico (dono, 07/12/2026)
+BAIXAR = [
+    ("Android", "arquivo .apk", "https://github.com/RomuloCSR/biblia-traduzida-celular-android-apk/releases/latest/download/BibliaTraduzida.apk"),
+    ("Windows", "arquivo .zip", "https://github.com/RomuloCSR/biblia-traduzida-windows-app/releases/latest/download/BibliaTraduzida-Windows.zip"),
+    ("Linux", "arquivo .tar.gz", "https://github.com/RomuloCSR/biblia-traduzida-aplicativo-linux/releases/latest/download/BibliaTraduzida-Linux.tar.gz"),
 ]
 GITHUB = "https://github.com/RomuloCSR"
 REPO = "https://github.com/RomuloCSR/biblia-traduzida"
@@ -158,6 +164,22 @@ def aviso(prefixo):
         f'<p><a class="botao" href="{ISSUES}" target="_blank" rel="noopener noreferrer">'
         'Avisar um erro no GitHub <span aria-hidden="true">→</span></a></p>\n'
         "</div>\n"
+    )
+
+
+def baixar(idt):
+    """Seção 'Baixe a Bíblia Traduzida grátis' (mesma forma do Quiz Bíblico). Só no Início e no Sobre."""
+    botoes = "".join(
+        f'<li><a class="botao" href="{u}" rel="noopener">{n}<small>{E(sub)}</small></a></li>\n'
+        for n, sub, u in BAIXAR
+    )
+    return (
+        f'<section class="bloco-baixar" aria-labelledby="{idt}">\n'
+        f'<h2 id="{idt}">Baixe a Bíblia Traduzida grátis</h2>\n'
+        "<p>Os apps têm o mesmo texto, funcionam sem internet e não têm anúncios.</p>\n"
+        f'<ul class="baixar-apps">\n{botoes}</ul>\n'
+        '<p class="nota-pequena">Android: baixe o arquivo .apk e toque para instalar.</p>\n'
+        "</section>\n"
     )
 
 
@@ -305,6 +327,7 @@ def pagina_inicio(livros):
         + f'<h1 class="so-leitor">{E(NOME)} | {VERSAO}</h1>\n'
         + f'<section id="at" aria-labelledby="t-at">\n<h2 id="t-at">Antigo Testamento</h2>\n<ul class="grade livros">\n{grade(1)}</ul>\n</section>\n'
         + f'<section id="nt" aria-labelledby="t-nt">\n<h2 id="t-nt">Novo Testamento</h2>\n<ul class="grade livros">\n{grade(2)}</ul>\n</section>\n'
+        + baixar("t-baixar")
         + "</main>\n"
         + rodape(pre)
     )
@@ -329,7 +352,9 @@ def pagina_sobre():
         + "<p>Achou um erro? Avise somente pelo GitHub, na aba Issues.</p>\n"
         + f"<p>Doação espontânea para a obra via PIX: {PIX}</p>\n"
         + f'<div class="acoes">\n<a class="botao" href="{REPO}" target="_blank" rel="noopener noreferrer">Abrir GitHub</a>\n'
-        + '</div>\n</main>\n'
+        + '</div>\n'
+        + baixar("t-baixar")
+        + '</main>\n'
         + rodape(pre)
     )
 

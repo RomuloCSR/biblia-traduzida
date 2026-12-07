@@ -186,6 +186,22 @@ h2 { font-size: 1.1rem; margin: 20px 0 10px; }
 .sobre p, .sobre ul { margin: 0 0 14px; line-height: 1.6; }
 .acoes { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 16px; }
 
+/* ---------- Baixe a Bíblia Traduzida grátis (Início e Sobre; igual ao Quiz Bíblico, 07/12/2026) ---------- */
+.bloco-baixar { margin-top: 24px; }
+.bloco-baixar p { margin: 0 0 10px; }
+.baixar-apps {
+  list-style: none; margin: 4px 0 12px; padding: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+}
+.sobre ul.baixar-apps { margin: 4px 0 12px; }
+.baixar-apps .botao {
+  width: 100%; min-height: 56px; padding: 6px 8px; font-size: 16px;
+  flex-direction: column; gap: 0; line-height: 1.2;
+}
+.baixar-apps small { font-weight: 600; font-size: 13px; opacity: .9; letter-spacing: 0; }
+@media (max-width: 340px) { .baixar-apps { grid-template-columns: 1fr; } }
+.nota-pequena { font-size: 15px; opacity: .85; }
+
 /* ---------- Rodapé (padrão dos sites do dono: só os apps ARC-1911) ---------- */
 .rodape {
   background: var(--barra); padding: 18px 16px 22px; text-align: center;
